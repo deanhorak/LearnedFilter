@@ -16,8 +16,8 @@ jobs:
       OMP_NUM_THREADS: '1'
       MKL_NUM_THREADS: '1'
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
         with:
           python-version: '${{ matrix.python-version }}'
       - run: sudo apt-get update && sudo apt-get install -y libopenblas-dev
@@ -33,7 +33,7 @@ jobs:
   native-sanitizers:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - run: cmake -S . -B build/debug -DCMAKE_BUILD_TYPE=Debug -DLEARNEDFILTER_USE_BLAS=OFF -DLEARNEDFILTER_SANITIZERS=ON
       - run: cmake --build build/debug --parallel 2
       - run: ctest --test-dir build/debug --output-on-failure
