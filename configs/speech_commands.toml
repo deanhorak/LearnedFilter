@@ -1,0 +1,51 @@
+# Executable training/threshold settings plus the preregistration for later milestones.
+# Frontend constants are frozen in features.py; protocol changes require code + tests.
+schema_version = 1
+experiment = "speech_commands_v0.02_35_class"
+
+[model]
+input_features = 40
+hidden_sizes = [64, 128]
+classes = 35
+leak = 0.5
+precision = "float32"
+threads = 1
+
+[training]
+seeds = [11, 23, 47]
+optimizer = "Adam"
+learning_rate = 0.001
+batch_size = 64
+gradient_norm_clip = 1.0
+max_epochs = 30
+early_stopping_patience = 5
+
+[thresholds]
+lambdas = [0.0, 0.05, 0.1, 0.2, 0.4]
+scale_split = "train"
+constant_channel_scale = 1.0
+# No guessed crossover: native-kernel measurement on validation must choose it.
+
+# The following sections are protocol declarations, not implemented benchmark commands.
+[measurement]
+primary_mode = "paced"
+secondary_mode = "fast"
+clip_period_seconds = 1.0
+frame_hop_seconds = 0.01
+first_frame_available_seconds = 0.025
+minimum_paired_blocks = 10
+minimum_run_seconds = 180
+energy_boundary = "tower_ac_input_excluding_display"
+
+[decision]
+accuracy_loss_upper_95_bound = 0.01
+p99_frame_seconds = 0.01
+gross_paced_energy_ratio_upper_95_bound = 0.80
+require_all_training_seeds = true
+accuracy_bootstrap_unit = "speaker"
+energy_bootstrap_unit = "paired_run_block"
+
+[stress]
+noise_snr_db = 10.0
+attenuation_gain = 0.25
+noise_seed = 20261206
