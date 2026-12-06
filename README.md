@@ -9,6 +9,12 @@ coordinates change enough, while preserving recognition. Biological efficiency
 motivates the project; minimizing this PC's electrical consumption is not its goal.
 Separate supervised training is used first. Continuous adaptation is future work.
 
+**New to this work?** Start with the [plain-language introduction](docs/introduction.md)
+and [documentation guide](docs/README.md). They explain how sound becomes a word,
+how the network learns, and how a cached weighted sum can be updated incrementally.
+The [algorithm walkthrough](docs/algorithms.md) includes a worked numerical example;
+the [model guide](docs/using-models.md) explains commands and output fields.
+
 **First local experiment complete.** Across three training seeds, the C++
 incremental recognizer achieved **89.39–90.24% accuracy** on 11,005 held-out clips
 while omitting **59.68–60.15% of coordinate updates**. Every seed passed the
@@ -123,9 +129,11 @@ Paced/fast replay, timing, activity sweeps and power-measurement hooks remain
 available for later studies. No energy savings are inferred from update counts
 or runtime. There is no wall meter in the current experiment.
 
-See [protocol](docs/protocol.md), [architecture](docs/architecture.md),
-[measurement](docs/measurement.md), [roadmap](docs/roadmap.md), and
-[source attribution](docs/source.md).
+See the [documentation index](docs/README.md) for reading paths, the
+[training and evaluation guide](docs/training-and-evaluation.md),
+[architecture](docs/architecture.md), [glossary](docs/glossary.md),
+[protocol](docs/protocol.md), [measurement](docs/measurement.md),
+[roadmap](docs/roadmap.md), and [source attribution](docs/source.md).
 
 MIT-licensed project code; see [third-party notices](THIRD_PARTY_NOTICES.md).
 The dataset and white paper retain their own rights and are not redistributed.

@@ -51,4 +51,6 @@ without an archive and are explicitly marked `archive_verified=false`.
 Feature preparation and training are offline work. Prepared features must not
 replace the PCM frontend in the end-to-end energy comparison. Full trace export
 can occupy hundreds of MB per model; use `--save-traces` intentionally. Raw audio,
-models, traces, run outputs, and prepared data are ignored by Git.
+models, traces, run outputs, and prepared data in the working directories are
+ignored by Git. The curated [published results](../results/2026-12-06-local/README.md)
+include selected models and evidence, while excluding the audio archive and clips.
