@@ -32,5 +32,15 @@ Supporting implementation sources:
 - [PyTorch gradient clipping](https://docs.pytorch.org/docs/stable/generated/torch.nn.utils.clip_grad_norm_.html)
 
 The paper also motivates Delta Networks, FastGRNN, optional spiking models and
-Linux power counters. Those references guide later work; this repository does
-not claim to reproduce their results or reuse their source code.
+Linux power counters. The recurrent repair implements the full-rank FastGRNN
+equations and initialization described by
+[Microsoft EdgeML](https://github.com/microsoft/EdgeML/blob/master/pytorch/edgeml_pytorch/graph/rnn.py)
+(MIT-licensed), adding an optional temporal mean readout. This is not a claim to
+reproduce the authors' benchmark results.
+
+The owner clarified that the least-power principle is biological motivation,
+not a request to minimize this PC's electrical consumption. Friston's
+[free-energy formulation](https://discovery.ucl.ac.uk/id/eprint/10085950/3/Friston%20Free%20energy%20chapter.pdf)
+concerns a variational statistical objective; it is not interchangeable with
+watts measured at a power socket. The current supervised recurrent experiment
+does not itself implement active inference or test the free-energy principle.

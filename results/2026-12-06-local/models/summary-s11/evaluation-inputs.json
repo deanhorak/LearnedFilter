@@ -1,0 +1,9 @@
+{
+  "corpora_sha256": {
+    "train": "b0e1d0869f41f078d76f016fa1bafd34241b4d114defd18b6294b77ab258c9ce",
+    "validation": "e7ab70a37f33a1b1a6cdb7b9f2969da0cec90ab073995803b1f2c2ea699ba63e"
+  },
+  "native_executable_sha256": "6788e9f7cd4e3c266f385abbf2eb3e0af7c303632b9fe2926b1cb8afcf17e285",
+  "prepared_metadata_sha256": "3f7c5e7cf9ad0bc8ff19810c1e4a15d6e9e612aa5d4f76380308e62c07c40353",
+  "weights_sha256": "ddac3526a9da7187ab1db32b83e4e0faa40ffdf0ab259753fba00f12e87bd980"
+}

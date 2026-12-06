@@ -1,0 +1,34 @@
+{
+  "absolute_tolerance": 1e-05,
+  "audit_sha256": "18c9808ea26a2be93daaf1210fceda4750bc9b76ffd999eb8fdcb20a56760238",
+  "corpus_sha256": "e7ab70a37f33a1b1a6cdb7b9f2969da0cec90ab073995803b1f2c2ea699ba63e",
+  "model_sha256": "52c4716283612a4a99a871b210d2b6790fd082880ce5417a5a708448caabee3d",
+  "modes": {
+    "accepted": {
+      "max_invariant_error": 4.029543195116503e-06,
+      "max_logit_error": 1.0425827223770057e-05,
+      "max_state_error": 6.852053805732339e-06
+    },
+    "dense": {
+      "max_invariant_error": 0.0,
+      "max_logit_error": 1.0425827223770057e-05,
+      "max_state_error": 6.852053805732339e-06
+    },
+    "hybrid": {
+      "max_invariant_error": 4.029543195116503e-06,
+      "max_logit_error": 1.0425827223770057e-05,
+      "max_state_error": 6.852053805732339e-06
+    },
+    "sparse": {
+      "max_invariant_error": 4.518714291634751e-05,
+      "max_logit_error": 1.6015249040268742e-05,
+      "max_state_error": 1.2786645679163655e-05
+    }
+  },
+  "native_executable_sha256": "6788e9f7cd4e3c266f385abbf2eb3e0af7c303632b9fe2926b1cb8afcf17e285",
+  "passed": false,
+  "prediction_disagreements": 0,
+  "rebuild_interval": 8,
+  "scope": "Validation-only numerical diagnostic; primary recognition uses rebuild=0.",
+  "threshold": 0
+}

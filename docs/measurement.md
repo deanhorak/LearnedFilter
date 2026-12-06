@@ -1,9 +1,16 @@
 # Measurement records and publication artifacts
 
-This is the contract for the future benchmark harness, not a currently implemented
-meter integration. A run without measured energy must carry `null` or an explicit
-missing value, never zero. Files under `runs/` stay local until deliberately
-selected for publication.
+Power measurement is an optional future experiment. At the owner's request,
+retain the native timing harness, paired-run driver, RAPL-rate reader, raw-data
+formats and analysis hooks. They are not success criteria for the current
+recognition study and are not run automatically by training or inference.
+
+This is the contract for the full energy campaign. The native paced/fast harness
+and local RAPL-rate adapter are implemented; an integrating AC wall-meter adapter
+is still pending. Current commands and output formats are described in
+[the local campaign guide](local-campaign.md). A run without measured energy must
+carry `null` or an explicit missing value, never zero. Files under `runs/` stay
+local until deliberately selected for publication.
 
 ## Locked run plan
 
@@ -16,8 +23,9 @@ statistical choices and randomization schedule. Record all duplicated weight
 layouts or library packing buffers. Keep the raw environment capture as an
 attachment; machine-specific metadata need not enter source control.
 
-The measurement sections of `configs/speech_commands.toml` are predeclared values
-for this plan. They do not currently configure a native benchmark executable.
+The measurement sections of `configs/speech_commands.toml` declare this plan's
+values. Native measurement commands currently take explicit options; the paired
+driver enforces the minimum block count and duration.
 
 ## Suggested raw tables
 

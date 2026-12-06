@@ -1,0 +1,1439 @@
+{
+  "comparisons": [
+    {
+      "accuracy_loss": 0.0,
+      "bootstrap_samples": 10000,
+      "bootstrap_seed": 20261206,
+      "candidate_accuracy": 0.880145388459791,
+      "clips": 11005,
+      "condition": "gain",
+      "id": "h128-s11-dense-0",
+      "loss_ci95": [
+        0.0,
+        0.0
+      ],
+      "loss_upper_95": 0.0,
+      "prediction_disagreements": 0,
+      "quality_reference": "h128-s11",
+      "reference_accuracy": 0.880145388459791,
+      "speakers": 250
+    },
+    {
+      "accuracy_loss": 0.0,
+      "bootstrap_samples": 10000,
+      "bootstrap_seed": 20261206,
+      "candidate_accuracy": 0.880145388459791,
+      "clips": 11005,
+      "condition": "gain",
+      "id": "h128-s11-accepted-0",
+      "loss_ci95": [
+        0.0,
+        0.0
+      ],
+      "loss_upper_95": 0.0,
+      "prediction_disagreements": 0,
+      "quality_reference": "h128-s11",
+      "reference_accuracy": 0.880145388459791,
+      "speakers": 250
+    },
+    {
+      "accuracy_loss": 0.0,
+      "bootstrap_samples": 10000,
+      "bootstrap_seed": 20261206,
+      "candidate_accuracy": 0.880145388459791,
+      "clips": 11005,
+      "condition": "gain",
+      "id": "h128-s11-accepted-0.05",
+      "loss_ci95": [
+        -0.0015623923305206151,
+        0.0015055540482921527
+      ],
+      "loss_upper_95": 0.0012772770953296234,
+      "prediction_disagreements": 88,
+      "quality_reference": "h128-s11",
+      "reference_accuracy": 0.880145388459791,
+      "speakers": 250
+    },
+    {
+      "accuracy_loss": 0.0009086778736937755,
+      "bootstrap_samples": 10000,
+      "bootstrap_seed": 20261206,
+      "candidate_accuracy": 0.8792367105860972,
+      "clips": 11005,
+      "condition": "gain",
+      "id": "h128-s11-accepted-0.1",
+      "loss_ci95": [
+        -0.0013423239720767846,
+        0.0031734612096306542
+      ],
+      "loss_upper_95": 0.0028264375769539935,
+      "prediction_disagreements": 234,
+      "quality_reference": "h128-s11",
+      "reference_accuracy": 0.880145388459791,
+      "speakers": 250
+    },
+    {
+      "accuracy_loss": 0.006996819627442072,
+      "bootstrap_samples": 10000,
+      "bootstrap_seed": 20261206,
+      "candidate_accuracy": 0.8731485688323489,
+      "clips": 11005,
+      "condition": "gain",
+      "id": "h128-s11-accepted-0.2",
+      "loss_ci95": [
+        0.0033590313636069715,
+        0.01064108578976226
+      ],
+      "loss_upper_95": 0.010043037649384034,
+      "prediction_disagreements": 550,
+      "quality_reference": "h128-s11",
+      "reference_accuracy": 0.880145388459791,
+      "speakers": 250
+    },
+    {
+      "accuracy_loss": 0.04143571104043617,
+      "bootstrap_samples": 10000,
+      "bootstrap_seed": 20261206,
+      "candidate_accuracy": 0.8387096774193549,
+      "clips": 11005,
+      "condition": "gain",
+      "id": "h128-s11-accepted-0.4",
+      "loss_ci95": [
+        0.03505937466561382,
+        0.04786998669685522
+      ],
+      "loss_upper_95": 0.04672706408116607,
+      "prediction_disagreements": 1275,
+      "quality_reference": "h128-s11",
+      "reference_accuracy": 0.880145388459791,
+      "speakers": 250
+    },
+    {
+      "accuracy_loss": 0.0,
+      "bootstrap_samples": 10000,
+      "bootstrap_seed": 20261206,
+      "candidate_accuracy": 0.880145388459791,
+      "clips": 11005,
+      "condition": "gain",
+      "id": "h128-s11-sparse-0",
+      "loss_ci95": [
+        0.0,
+        0.0
+      ],
+      "loss_upper_95": 0.0,
+      "prediction_disagreements": 0,
+      "quality_reference": "h128-s11",
+      "reference_accuracy": 0.880145388459791,
+      "speakers": 250
+    },
+    {
+      "accuracy_loss": 0.0,
+      "bootstrap_samples": 10000,
+      "bootstrap_seed": 20261206,
+      "candidate_accuracy": 0.880145388459791,
+      "clips": 11005,
+      "condition": "gain",
+      "id": "h128-s11-sparse-0.05",
+      "loss_ci95": [
+        -0.0015623923305206151,
+        0.0015055540482921527
+      ],
+      "loss_upper_95": 0.0012772770953296234,
+      "prediction_disagreements": 88,
+      "quality_reference": "h128-s11",
+      "reference_accuracy": 0.880145388459791,
+      "speakers": 250
+    },
+    {
+      "accuracy_loss": 0.0009086778736937755,
+      "bootstrap_samples": 10000,
+      "bootstrap_seed": 20261206,
+      "candidate_accuracy": 0.8792367105860972,
+      "clips": 11005,
+      "condition": "gain",
+      "id": "h128-s11-sparse-0.1",
+      "loss_ci95": [
+        -0.0013423239720767846,
+        0.0031734612096306542
+      ],
+      "loss_upper_95": 0.0028264375769539935,
+      "prediction_disagreements": 234,
+      "quality_reference": "h128-s11",
+      "reference_accuracy": 0.880145388459791,
+      "speakers": 250
+    },
+    {
+      "accuracy_loss": 0.00708768741481145,
+      "bootstrap_samples": 10000,
+      "bootstrap_seed": 20261206,
+      "candidate_accuracy": 0.8730577010449796,
+      "clips": 11005,
+      "condition": "gain",
+      "id": "h128-s11-sparse-0.2",
+      "loss_ci95": [
+        0.0034597894022106654,
+        0.0107377824175025
+      ],
+      "loss_upper_95": 0.010151451661703514,
+      "prediction_disagreements": 551,
+      "quality_reference": "h128-s11",
+      "reference_accuracy": 0.880145388459791,
+      "speakers": 250
+    },
+    {
+      "accuracy_loss": 0.04161744661517492,
+      "bootstrap_samples": 10000,
+      "bootstrap_seed": 20261206,
+      "candidate_accuracy": 0.8385279418446161,
+      "clips": 11005,
+      "condition": "gain",
+      "id": "h128-s11-sparse-0.4",
+      "loss_ci95": [
+        0.035168049488927565,
+        0.04808119415277367
+      ],
+      "loss_upper_95": 0.04693392886665372,
+      "prediction_disagreements": 1279,
+      "quality_reference": "h128-s11",
+      "reference_accuracy": 0.880145388459791,
+      "speakers": 250
+    },
+    {
+      "accuracy_loss": 0.4871422080872331,
+      "bootstrap_samples": 10000,
+      "bootstrap_seed": 20261206,
+      "candidate_accuracy": 0.39300318037255794,
+      "clips": 11005,
+      "condition": "gain",
+      "id": "summary-s11-summary-0",
+      "loss_ci95": [
+        0.4693036844042453,
+        0.5047687692127092
+      ],
+      "loss_upper_95": 0.502115956579748,
+      "prediction_disagreements": 6723,
+      "quality_reference": "h128-s11",
+      "reference_accuracy": 0.880145388459791,
+      "speakers": 250
+    },
+    {
+      "accuracy_loss": 0.05997273966378919,
+      "bootstrap_samples": 10000,
+      "bootstrap_seed": 20261206,
+      "candidate_accuracy": 0.8201726487960018,
+      "clips": 11005,
+      "condition": "gain",
+      "id": "cnn-s11-cnn-0",
+      "loss_ci95": [
+        0.04785510847932257,
+        0.07281684024479002
+      ],
+      "loss_upper_95": 0.07046027211494837,
+      "prediction_disagreements": 2219,
+      "quality_reference": "h128-s11",
+      "reference_accuracy": 0.880145388459791,
+      "speakers": 250
+    },
+    {
+      "accuracy_loss": 0.0,
+      "bootstrap_samples": 10000,
+      "bootstrap_seed": 20261206,
+      "candidate_accuracy": 0.8785097682871422,
+      "clips": 11005,
+      "condition": "gain",
+      "id": "h128-s23-dense-0",
+      "loss_ci95": [
+        0.0,
+        0.0
+      ],
+      "loss_upper_95": 0.0,
+      "prediction_disagreements": 0,
+      "quality_reference": "h128-s23",
+      "reference_accuracy": 0.8785097682871422,
+      "speakers": 250
+    },
+    {
+      "accuracy_loss": 0.0,
+      "bootstrap_samples": 10000,
+      "bootstrap_seed": 20261206,
+      "candidate_accuracy": 0.8785097682871422,
+      "clips": 11005,
+      "condition": "gain",
+      "id": "h128-s23-accepted-0",
+      "loss_ci95": [
+        0.0,
+        0.0
+      ],
+      "loss_upper_95": 0.0,
+      "prediction_disagreements": 0,
+      "quality_reference": "h128-s23",
+      "reference_accuracy": 0.8785097682871422,
+      "speakers": 250
+    },
+    {
+      "accuracy_loss": 0.00027260336210813266,
+      "bootstrap_samples": 10000,
+      "bootstrap_seed": 20261206,
+      "candidate_accuracy": 0.8782371649250341,
+      "clips": 11005,
+      "condition": "gain",
+      "id": "h128-s23-accepted-0.05",
+      "loss_ci95": [
+        -0.0013266980577972213,
+        0.0018479104274333968
+      ],
+      "loss_upper_95": 0.0016046688073154123,
+      "prediction_disagreements": 96,
+      "quality_reference": "h128-s23",
+      "reference_accuracy": 0.8785097682871422,
+      "speakers": 250
+    },
+    {
+      "accuracy_loss": 0.003271240345297592,
+      "bootstrap_samples": 10000,
+      "bootstrap_seed": 20261206,
+      "candidate_accuracy": 0.8752385279418446,
+      "clips": 11005,
+      "condition": "gain",
+      "id": "h128-s23-accepted-0.1",
+      "loss_ci95": [
+        0.0007431819556146823,
+        0.005861028769404227
+      ],
+      "loss_upper_95": 0.005430604287222991,
+      "prediction_disagreements": 251,
+      "quality_reference": "h128-s23",
+      "reference_accuracy": 0.8785097682871422,
+      "speakers": 250
+    },
+    {
+      "accuracy_loss": 0.010813266696955929,
+      "bootstrap_samples": 10000,
+      "bootstrap_seed": 20261206,
+      "candidate_accuracy": 0.8676965015901863,
+      "clips": 11005,
+      "condition": "gain",
+      "id": "h128-s23-accepted-0.2",
+      "loss_ci95": [
+        0.006548596482963302,
+        0.015252094375955372
+      ],
+      "loss_upper_95": 0.014495596485789039,
+      "prediction_disagreements": 574,
+      "quality_reference": "h128-s23",
+      "reference_accuracy": 0.8785097682871422,
+      "speakers": 250
+    },
+    {
+      "accuracy_loss": 0.05206724216265334,
+      "bootstrap_samples": 10000,
+      "bootstrap_seed": 20261206,
+      "candidate_accuracy": 0.8264425261244889,
+      "clips": 11005,
+      "condition": "gain",
+      "id": "h128-s23-accepted-0.4",
+      "loss_ci95": [
+        0.04449714576881125,
+        0.059878981633568834
+      ],
+      "loss_upper_95": 0.05858009434557792,
+      "prediction_disagreements": 1392,
+      "quality_reference": "h128-s23",
+      "reference_accuracy": 0.8785097682871422,
+      "speakers": 250
+    },
+    {
+      "accuracy_loss": 0.0,
+      "bootstrap_samples": 10000,
+      "bootstrap_seed": 20261206,
+      "candidate_accuracy": 0.8785097682871422,
+      "clips": 11005,
+      "condition": "gain",
+      "id": "h128-s23-sparse-0",
+      "loss_ci95": [
+        0.0,
+        0.0
+      ],
+      "loss_upper_95": 0.0,
+      "prediction_disagreements": 0,
+      "quality_reference": "h128-s23",
+      "reference_accuracy": 0.8785097682871422,
+      "speakers": 250
+    },
+    {
+      "accuracy_loss": 0.00027260336210813266,
+      "bootstrap_samples": 10000,
+      "bootstrap_seed": 20261206,
+      "candidate_accuracy": 0.8782371649250341,
+      "clips": 11005,
+      "condition": "gain",
+      "id": "h128-s23-sparse-0.05",
+      "loss_ci95": [
+        -0.0013266980577972213,
+        0.0018479104274333968
+      ],
+      "loss_upper_95": 0.0016046688073154123,
+      "prediction_disagreements": 96,
+      "quality_reference": "h128-s23",
+      "reference_accuracy": 0.8785097682871422,
+      "speakers": 250
+    },
+    {
+      "accuracy_loss": 0.003271240345297592,
+      "bootstrap_samples": 10000,
+      "bootstrap_seed": 20261206,
+      "candidate_accuracy": 0.8752385279418446,
+      "clips": 11005,
+      "condition": "gain",
+      "id": "h128-s23-sparse-0.1",
+      "loss_ci95": [
+        0.0007431819556146823,
+        0.005861028769404227
+      ],
+      "loss_upper_95": 0.005430604287222991,
+      "prediction_disagreements": 251,
+      "quality_reference": "h128-s23",
+      "reference_accuracy": 0.8785097682871422,
+      "speakers": 250
+    },
+    {
+      "accuracy_loss": 0.010813266696955929,
+      "bootstrap_samples": 10000,
+      "bootstrap_seed": 20261206,
+      "candidate_accuracy": 0.8676965015901863,
+      "clips": 11005,
+      "condition": "gain",
+      "id": "h128-s23-sparse-0.2",
+      "loss_ci95": [
+        0.006548596482963302,
+        0.015252094375955372
+      ],
+      "loss_upper_95": 0.014495596485789039,
+      "prediction_disagreements": 575,
+      "quality_reference": "h128-s23",
+      "reference_accuracy": 0.8785097682871422,
+      "speakers": 250
+    },
+    {
+      "accuracy_loss": 0.05206724216265334,
+      "bootstrap_samples": 10000,
+      "bootstrap_seed": 20261206,
+      "candidate_accuracy": 0.8264425261244889,
+      "clips": 11005,
+      "condition": "gain",
+      "id": "h128-s23-sparse-0.4",
+      "loss_ci95": [
+        0.04449714576881125,
+        0.059878981633568834
+      ],
+      "loss_upper_95": 0.05858009434557792,
+      "prediction_disagreements": 1392,
+      "quality_reference": "h128-s23",
+      "reference_accuracy": 0.8785097682871422,
+      "speakers": 250
+    },
+    {
+      "accuracy_loss": 0.49004997728305316,
+      "bootstrap_samples": 10000,
+      "bootstrap_seed": 20261206,
+      "candidate_accuracy": 0.38845979100408906,
+      "clips": 11005,
+      "condition": "gain",
+      "id": "summary-s23-summary-0",
+      "loss_ci95": [
+        0.47238481685198613,
+        0.5076925179987241
+      ],
+      "loss_upper_95": 0.5049214103475187,
+      "prediction_disagreements": 6756,
+      "quality_reference": "h128-s23",
+      "reference_accuracy": 0.8785097682871422,
+      "speakers": 250
+    },
+    {
+      "accuracy_loss": 0.03589277601090413,
+      "bootstrap_samples": 10000,
+      "bootstrap_seed": 20261206,
+      "candidate_accuracy": 0.8426169922762381,
+      "clips": 11005,
+      "condition": "gain",
+      "id": "cnn-s23-cnn-0",
+      "loss_ci95": [
+        0.02651715749246375,
+        0.045185544148256054
+      ],
+      "loss_upper_95": 0.043634592199535686,
+      "prediction_disagreements": 1954,
+      "quality_reference": "h128-s23",
+      "reference_accuracy": 0.8785097682871422,
+      "speakers": 250
+    },
+    {
+      "accuracy_loss": 0.0,
+      "bootstrap_samples": 10000,
+      "bootstrap_seed": 20261206,
+      "candidate_accuracy": 0.8853248523398455,
+      "clips": 11005,
+      "condition": "gain",
+      "id": "h128-s47-dense-0",
+      "loss_ci95": [
+        0.0,
+        0.0
+      ],
+      "loss_upper_95": 0.0,
+      "prediction_disagreements": 0,
+      "quality_reference": "h128-s47",
+      "reference_accuracy": 0.8853248523398455,
+      "speakers": 250
+    },
+    {
+      "accuracy_loss": 0.0,
+      "bootstrap_samples": 10000,
+      "bootstrap_seed": 20261206,
+      "candidate_accuracy": 0.8853248523398455,
+      "clips": 11005,
+      "condition": "gain",
+      "id": "h128-s47-accepted-0",
+      "loss_ci95": [
+        0.0,
+        0.0
+      ],
+      "loss_upper_95": 0.0,
+      "prediction_disagreements": 0,
+      "quality_reference": "h128-s47",
+      "reference_accuracy": 0.8853248523398455,
+      "speakers": 250
+    },
+    {
+      "accuracy_loss": -0.000817810086324398,
+      "bootstrap_samples": 10000,
+      "bootstrap_seed": 20261206,
+      "candidate_accuracy": 0.8861426624261699,
+      "clips": 11005,
+      "condition": "gain",
+      "id": "h128-s47-accepted-0.05",
+      "loss_ci95": [
+        -0.0027519341060061133,
+        0.0009595688636303105
+      ],
+      "loss_upper_95": 0.0006944474587878963,
+      "prediction_disagreements": 99,
+      "quality_reference": "h128-s47",
+      "reference_accuracy": 0.8853248523398455,
+      "speakers": 250
+    },
+    {
+      "accuracy_loss": 0.0001817355747387551,
+      "bootstrap_samples": 10000,
+      "bootstrap_seed": 20261206,
+      "candidate_accuracy": 0.8851431167651068,
+      "clips": 11005,
+      "condition": "gain",
+      "id": "h128-s47-accepted-0.1",
+      "loss_ci95": [
+        -0.002102537053821576,
+        0.0024342481383388265
+      ],
+      "loss_upper_95": 0.0020813666271399032,
+      "prediction_disagreements": 232,
+      "quality_reference": "h128-s47",
+      "reference_accuracy": 0.8853248523398455,
+      "speakers": 250
+    },
+    {
+      "accuracy_loss": 0.007178555202180827,
+      "bootstrap_samples": 10000,
+      "bootstrap_seed": 20261206,
+      "candidate_accuracy": 0.8781462971376647,
+      "clips": 11005,
+      "condition": "gain",
+      "id": "h128-s47-accepted-0.2",
+      "loss_ci95": [
+        0.002914016194624504,
+        0.011424300244452889
+      ],
+      "loss_upper_95": 0.010766441296606226,
+      "prediction_disagreements": 577,
+      "quality_reference": "h128-s47",
+      "reference_accuracy": 0.8853248523398455,
+      "speakers": 250
+    },
+    {
+      "accuracy_loss": 0.04861426624261699,
+      "bootstrap_samples": 10000,
+      "bootstrap_seed": 20261206,
+      "candidate_accuracy": 0.8367105860972285,
+      "clips": 11005,
+      "condition": "gain",
+      "id": "h128-s47-accepted-0.4",
+      "loss_ci95": [
+        0.041311653341638895,
+        0.05616294152630611
+      ],
+      "loss_upper_95": 0.05489049774586547,
+      "prediction_disagreements": 1312,
+      "quality_reference": "h128-s47",
+      "reference_accuracy": 0.8853248523398455,
+      "speakers": 250
+    },
+    {
+      "accuracy_loss": 0.0,
+      "bootstrap_samples": 10000,
+      "bootstrap_seed": 20261206,
+      "candidate_accuracy": 0.8853248523398455,
+      "clips": 11005,
+      "condition": "gain",
+      "id": "h128-s47-sparse-0",
+      "loss_ci95": [
+        0.0,
+        0.0
+      ],
+      "loss_upper_95": 0.0,
+      "prediction_disagreements": 0,
+      "quality_reference": "h128-s47",
+      "reference_accuracy": 0.8853248523398455,
+      "speakers": 250
+    },
+    {
+      "accuracy_loss": -0.000817810086324398,
+      "bootstrap_samples": 10000,
+      "bootstrap_seed": 20261206,
+      "candidate_accuracy": 0.8861426624261699,
+      "clips": 11005,
+      "condition": "gain",
+      "id": "h128-s47-sparse-0.05",
+      "loss_ci95": [
+        -0.0027519341060061133,
+        0.0009595688636303105
+      ],
+      "loss_upper_95": 0.0006944474587878963,
+      "prediction_disagreements": 99,
+      "quality_reference": "h128-s47",
+      "reference_accuracy": 0.8853248523398455,
+      "speakers": 250
+    },
+    {
+      "accuracy_loss": 0.0001817355747387551,
+      "bootstrap_samples": 10000,
+      "bootstrap_seed": 20261206,
+      "candidate_accuracy": 0.8851431167651068,
+      "clips": 11005,
+      "condition": "gain",
+      "id": "h128-s47-sparse-0.1",
+      "loss_ci95": [
+        -0.002102537053821576,
+        0.0024342481383388265
+      ],
+      "loss_upper_95": 0.0020813666271399032,
+      "prediction_disagreements": 232,
+      "quality_reference": "h128-s47",
+      "reference_accuracy": 0.8853248523398455,
+      "speakers": 250
+    },
+    {
+      "accuracy_loss": 0.007178555202180827,
+      "bootstrap_samples": 10000,
+      "bootstrap_seed": 20261206,
+      "candidate_accuracy": 0.8781462971376647,
+      "clips": 11005,
+      "condition": "gain",
+      "id": "h128-s47-sparse-0.2",
+      "loss_ci95": [
+        0.0029143831645619383,
+        0.011427055299738918
+      ],
+      "loss_upper_95": 0.01076429765143867,
+      "prediction_disagreements": 575,
+      "quality_reference": "h128-s47",
+      "reference_accuracy": 0.8853248523398455,
+      "speakers": 250
+    },
+    {
+      "accuracy_loss": 0.04852339845524761,
+      "bootstrap_samples": 10000,
+      "bootstrap_seed": 20261206,
+      "candidate_accuracy": 0.8368014538845979,
+      "clips": 11005,
+      "condition": "gain",
+      "id": "h128-s47-sparse-0.4",
+      "loss_ci95": [
+        0.04124502320764784,
+        0.05603318813698015
+      ],
+      "loss_upper_95": 0.054777022035598234,
+      "prediction_disagreements": 1311,
+      "quality_reference": "h128-s47",
+      "reference_accuracy": 0.8853248523398455,
+      "speakers": 250
+    },
+    {
+      "accuracy_loss": 0.5007723761926397,
+      "bootstrap_samples": 10000,
+      "bootstrap_seed": 20261206,
+      "candidate_accuracy": 0.38455247614720584,
+      "clips": 11005,
+      "condition": "gain",
+      "id": "summary-s47-summary-0",
+      "loss_ci95": [
+        0.4818232896504745,
+        0.5191941644642333
+      ],
+      "loss_upper_95": 0.5164407108220733,
+      "prediction_disagreements": 6753,
+      "quality_reference": "h128-s47",
+      "reference_accuracy": 0.8853248523398455,
+      "speakers": 250
+    },
+    {
+      "accuracy_loss": 0.06587914584279873,
+      "bootstrap_samples": 10000,
+      "bootstrap_seed": 20261206,
+      "candidate_accuracy": 0.8194457064970468,
+      "clips": 11005,
+      "condition": "gain",
+      "id": "cnn-s47-cnn-0",
+      "loss_ci95": [
+        0.05404092710543091,
+        0.07850144804442322
+      ],
+      "loss_upper_95": 0.0764353673749342,
+      "prediction_disagreements": 2164,
+      "quality_reference": "h128-s47",
+      "reference_accuracy": 0.8853248523398455,
+      "speakers": 250
+    },
+    {
+      "accuracy_loss": 0.0,
+      "bootstrap_samples": 10000,
+      "bootstrap_seed": 20261206,
+      "candidate_accuracy": 0.5819173103134939,
+      "clips": 11005,
+      "condition": "noise",
+      "id": "h128-s11-dense-0",
+      "loss_ci95": [
+        0.0,
+        0.0
+      ],
+      "loss_upper_95": 0.0,
+      "prediction_disagreements": 0,
+      "quality_reference": "h128-s11",
+      "reference_accuracy": 0.5819173103134939,
+      "speakers": 250
+    },
+    {
+      "accuracy_loss": 0.0,
+      "bootstrap_samples": 10000,
+      "bootstrap_seed": 20261206,
+      "candidate_accuracy": 0.5819173103134939,
+      "clips": 11005,
+      "condition": "noise",
+      "id": "h128-s11-accepted-0",
+      "loss_ci95": [
+        0.0,
+        0.0
+      ],
+      "loss_upper_95": 0.0,
+      "prediction_disagreements": 0,
+      "quality_reference": "h128-s11",
+      "reference_accuracy": 0.5819173103134939,
+      "speakers": 250
+    },
+    {
+      "accuracy_loss": 0.007632894139027715,
+      "bootstrap_samples": 10000,
+      "bootstrap_seed": 20261206,
+      "candidate_accuracy": 0.5742844161744661,
+      "clips": 11005,
+      "condition": "noise",
+      "id": "h128-s11-accepted-0.05",
+      "loss_ci95": [
+        0.004869980220842206,
+        0.01049020143870649
+      ],
+      "loss_upper_95": 0.009978267794215326,
+      "prediction_disagreements": 402,
+      "quality_reference": "h128-s11",
+      "reference_accuracy": 0.5819173103134939,
+      "speakers": 250
+    },
+    {
+      "accuracy_loss": 0.018264425261244888,
+      "bootstrap_samples": 10000,
+      "bootstrap_seed": 20261206,
+      "candidate_accuracy": 0.563652885052249,
+      "clips": 11005,
+      "condition": "noise",
+      "id": "h128-s11-accepted-0.1",
+      "loss_ci95": [
+        0.013763297358279695,
+        0.022727272727272728
+      ],
+      "loss_upper_95": 0.022065872360523344,
+      "prediction_disagreements": 937,
+      "quality_reference": "h128-s11",
+      "reference_accuracy": 0.5819173103134939,
+      "speakers": 250
+    },
+    {
+      "accuracy_loss": 0.04352567014993185,
+      "bootstrap_samples": 10000,
+      "bootstrap_seed": 20261206,
+      "candidate_accuracy": 0.538391640163562,
+      "clips": 11005,
+      "condition": "noise",
+      "id": "h128-s11-accepted-0.2",
+      "loss_ci95": [
+        0.036885533906550264,
+        0.05016268795750359
+      ],
+      "loss_upper_95": 0.04918611484119941,
+      "prediction_disagreements": 2073,
+      "quality_reference": "h128-s11",
+      "reference_accuracy": 0.5819173103134939,
+      "speakers": 250
+    },
+    {
+      "accuracy_loss": 0.15538391640163562,
+      "bootstrap_samples": 10000,
+      "bootstrap_seed": 20261206,
+      "candidate_accuracy": 0.42653339391185824,
+      "clips": 11005,
+      "condition": "noise",
+      "id": "h128-s11-accepted-0.4",
+      "loss_ci95": [
+        0.14495754226012056,
+        0.1664638358465315
+      ],
+      "loss_upper_95": 0.16465013388356967,
+      "prediction_disagreements": 4503,
+      "quality_reference": "h128-s11",
+      "reference_accuracy": 0.5819173103134939,
+      "speakers": 250
+    },
+    {
+      "accuracy_loss": 0.0,
+      "bootstrap_samples": 10000,
+      "bootstrap_seed": 20261206,
+      "candidate_accuracy": 0.5819173103134939,
+      "clips": 11005,
+      "condition": "noise",
+      "id": "h128-s11-sparse-0",
+      "loss_ci95": [
+        0.0,
+        0.0
+      ],
+      "loss_upper_95": 0.0,
+      "prediction_disagreements": 0,
+      "quality_reference": "h128-s11",
+      "reference_accuracy": 0.5819173103134939,
+      "speakers": 250
+    },
+    {
+      "accuracy_loss": 0.007632894139027715,
+      "bootstrap_samples": 10000,
+      "bootstrap_seed": 20261206,
+      "candidate_accuracy": 0.5742844161744661,
+      "clips": 11005,
+      "condition": "noise",
+      "id": "h128-s11-sparse-0.05",
+      "loss_ci95": [
+        0.004883640647024179,
+        0.010453671241449022
+      ],
+      "loss_upper_95": 0.009959443902640874,
+      "prediction_disagreements": 398,
+      "quality_reference": "h128-s11",
+      "reference_accuracy": 0.5819173103134939,
+      "speakers": 250
+    },
+    {
+      "accuracy_loss": 0.018264425261244888,
+      "bootstrap_samples": 10000,
+      "bootstrap_seed": 20261206,
+      "candidate_accuracy": 0.563652885052249,
+      "clips": 11005,
+      "condition": "noise",
+      "id": "h128-s11-sparse-0.1",
+      "loss_ci95": [
+        0.01380359704690008,
+        0.022703193735446707
+      ],
+      "loss_upper_95": 0.02203289358235412,
+      "prediction_disagreements": 937,
+      "quality_reference": "h128-s11",
+      "reference_accuracy": 0.5819173103134939,
+      "speakers": 250
+    },
+    {
+      "accuracy_loss": 0.04361653793730123,
+      "bootstrap_samples": 10000,
+      "bootstrap_seed": 20261206,
+      "candidate_accuracy": 0.5383007723761927,
+      "clips": 11005,
+      "condition": "noise",
+      "id": "h128-s11-sparse-0.2",
+      "loss_ci95": [
+        0.0369485908802963,
+        0.05025368259697539
+      ],
+      "loss_upper_95": 0.049327472133696953,
+      "prediction_disagreements": 2073,
+      "quality_reference": "h128-s11",
+      "reference_accuracy": 0.5819173103134939,
+      "speakers": 250
+    },
+    {
+      "accuracy_loss": 0.15538391640163562,
+      "bootstrap_samples": 10000,
+      "bootstrap_seed": 20261206,
+      "candidate_accuracy": 0.42653339391185824,
+      "clips": 11005,
+      "condition": "noise",
+      "id": "h128-s11-sparse-0.4",
+      "loss_ci95": [
+        0.14495754226012056,
+        0.1664638358465315
+      ],
+      "loss_upper_95": 0.16465013388356967,
+      "prediction_disagreements": 4504,
+      "quality_reference": "h128-s11",
+      "reference_accuracy": 0.5819173103134939,
+      "speakers": 250
+    },
+    {
+      "accuracy_loss": 0.3340299863698319,
+      "bootstrap_samples": 10000,
+      "bootstrap_seed": 20261206,
+      "candidate_accuracy": 0.24788732394366197,
+      "clips": 11005,
+      "condition": "noise",
+      "id": "summary-s11-summary-0",
+      "loss_ci95": [
+        0.3143186770867835,
+        0.3548021619517806
+      ],
+      "loss_upper_95": 0.3513774676922672,
+      "prediction_disagreements": 8100,
+      "quality_reference": "h128-s11",
+      "reference_accuracy": 0.5819173103134939,
+      "speakers": 250
+    },
+    {
+      "accuracy_loss": 0.2999545661063153,
+      "bootstrap_samples": 10000,
+      "bootstrap_seed": 20261206,
+      "candidate_accuracy": 0.28196274420717854,
+      "clips": 11005,
+      "condition": "noise",
+      "id": "cnn-s11-cnn-0",
+      "loss_ci95": [
+        0.2818659676947362,
+        0.31893439815067365
+      ],
+      "loss_upper_95": 0.3158222589798742,
+      "prediction_disagreements": 7781,
+      "quality_reference": "h128-s11",
+      "reference_accuracy": 0.5819173103134939,
+      "speakers": 250
+    },
+    {
+      "accuracy_loss": 0.0,
+      "bootstrap_samples": 10000,
+      "bootstrap_seed": 20261206,
+      "candidate_accuracy": 0.6685143116765107,
+      "clips": 11005,
+      "condition": "noise",
+      "id": "h128-s23-dense-0",
+      "loss_ci95": [
+        0.0,
+        0.0
+      ],
+      "loss_upper_95": 0.0,
+      "prediction_disagreements": 0,
+      "quality_reference": "h128-s23",
+      "reference_accuracy": 0.6685143116765107,
+      "speakers": 250
+    },
+    {
+      "accuracy_loss": 0.0,
+      "bootstrap_samples": 10000,
+      "bootstrap_seed": 20261206,
+      "candidate_accuracy": 0.6685143116765107,
+      "clips": 11005,
+      "condition": "noise",
+      "id": "h128-s23-accepted-0",
+      "loss_ci95": [
+        0.0,
+        0.0
+      ],
+      "loss_upper_95": 0.0,
+      "prediction_disagreements": 0,
+      "quality_reference": "h128-s23",
+      "reference_accuracy": 0.6685143116765107,
+      "speakers": 250
+    },
+    {
+      "accuracy_loss": 0.000817810086324398,
+      "bootstrap_samples": 10000,
+      "bootstrap_seed": 20261206,
+      "candidate_accuracy": 0.6676965015901862,
+      "clips": 11005,
+      "condition": "noise",
+      "id": "h128-s23-accepted-0.05",
+      "loss_ci95": [
+        -0.0016653968109862796,
+        0.0031970361842371523
+      ],
+      "loss_upper_95": 0.002810246866741496,
+      "prediction_disagreements": 278,
+      "quality_reference": "h128-s23",
+      "reference_accuracy": 0.6685143116765107,
+      "speakers": 250
+    },
+    {
+      "accuracy_loss": 0.006542480690595184,
+      "bootstrap_samples": 10000,
+      "bootstrap_seed": 20261206,
+      "candidate_accuracy": 0.6619718309859155,
+      "clips": 11005,
+      "condition": "noise",
+      "id": "h128-s23-accepted-0.1",
+      "loss_ci95": [
+        0.0023625442293696963,
+        0.01068578606107329
+      ],
+      "loss_upper_95": 0.010029838888598635,
+      "prediction_disagreements": 784,
+      "quality_reference": "h128-s23",
+      "reference_accuracy": 0.6685143116765107,
+      "speakers": 250
+    },
+    {
+      "accuracy_loss": 0.032803271240345294,
+      "bootstrap_samples": 10000,
+      "bootstrap_seed": 20261206,
+      "candidate_accuracy": 0.6357110404361653,
+      "clips": 11005,
+      "condition": "noise",
+      "id": "h128-s23-accepted-0.2",
+      "loss_ci95": [
+        0.025802946667525306,
+        0.03960021903612854
+      ],
+      "loss_upper_95": 0.03852522926052927,
+      "prediction_disagreements": 1852,
+      "quality_reference": "h128-s23",
+      "reference_accuracy": 0.6685143116765107,
+      "speakers": 250
+    },
+    {
+      "accuracy_loss": 0.14484325306678783,
+      "bootstrap_samples": 10000,
+      "bootstrap_seed": 20261206,
+      "candidate_accuracy": 0.5236710586097229,
+      "clips": 11005,
+      "condition": "noise",
+      "id": "h128-s23-accepted-0.4",
+      "loss_ci95": [
+        0.13344470332177114,
+        0.1559672381629703
+      ],
+      "loss_upper_95": 0.15406604769263507,
+      "prediction_disagreements": 4080,
+      "quality_reference": "h128-s23",
+      "reference_accuracy": 0.6685143116765107,
+      "speakers": 250
+    },
+    {
+      "accuracy_loss": 0.0,
+      "bootstrap_samples": 10000,
+      "bootstrap_seed": 20261206,
+      "candidate_accuracy": 0.6685143116765107,
+      "clips": 11005,
+      "condition": "noise",
+      "id": "h128-s23-sparse-0",
+      "loss_ci95": [
+        0.0,
+        0.0
+      ],
+      "loss_upper_95": 0.0,
+      "prediction_disagreements": 0,
+      "quality_reference": "h128-s23",
+      "reference_accuracy": 0.6685143116765107,
+      "speakers": 250
+    },
+    {
+      "accuracy_loss": 0.000817810086324398,
+      "bootstrap_samples": 10000,
+      "bootstrap_seed": 20261206,
+      "candidate_accuracy": 0.6676965015901862,
+      "clips": 11005,
+      "condition": "noise",
+      "id": "h128-s23-sparse-0.05",
+      "loss_ci95": [
+        -0.0016653968109862796,
+        0.0031970361842371523
+      ],
+      "loss_upper_95": 0.002810246866741496,
+      "prediction_disagreements": 278,
+      "quality_reference": "h128-s23",
+      "reference_accuracy": 0.6685143116765107,
+      "speakers": 250
+    },
+    {
+      "accuracy_loss": 0.006633348477964562,
+      "bootstrap_samples": 10000,
+      "bootstrap_seed": 20261206,
+      "candidate_accuracy": 0.6618809631985462,
+      "clips": 11005,
+      "condition": "noise",
+      "id": "h128-s23-sparse-0.1",
+      "loss_ci95": [
+        0.0024535537223355874,
+        0.01077346462728012
+      ],
+      "loss_upper_95": 0.010105825204001351,
+      "prediction_disagreements": 782,
+      "quality_reference": "h128-s23",
+      "reference_accuracy": 0.6685143116765107,
+      "speakers": 250
+    },
+    {
+      "accuracy_loss": 0.03262153566560654,
+      "bootstrap_samples": 10000,
+      "bootstrap_seed": 20261206,
+      "candidate_accuracy": 0.6358927760109041,
+      "clips": 11005,
+      "condition": "noise",
+      "id": "h128-s23-sparse-0.2",
+      "loss_ci95": [
+        0.025585293840593125,
+        0.03945170134753098
+      ],
+      "loss_upper_95": 0.03836358680934095,
+      "prediction_disagreements": 1850,
+      "quality_reference": "h128-s23",
+      "reference_accuracy": 0.6685143116765107,
+      "speakers": 250
+    },
+    {
+      "accuracy_loss": 0.14475238527941844,
+      "bootstrap_samples": 10000,
+      "bootstrap_seed": 20261206,
+      "candidate_accuracy": 0.5237619263970922,
+      "clips": 11005,
+      "condition": "noise",
+      "id": "h128-s23-sparse-0.4",
+      "loss_ci95": [
+        0.13335937286625707,
+        0.15588696481233294
+      ],
+      "loss_upper_95": 0.15398315623864128,
+      "prediction_disagreements": 4080,
+      "quality_reference": "h128-s23",
+      "reference_accuracy": 0.6685143116765107,
+      "speakers": 250
+    },
+    {
+      "accuracy_loss": 0.42607905497501136,
+      "bootstrap_samples": 10000,
+      "bootstrap_seed": 20261206,
+      "candidate_accuracy": 0.24243525670149932,
+      "clips": 11005,
+      "condition": "noise",
+      "id": "summary-s23-summary-0",
+      "loss_ci95": [
+        0.40147522356758825,
+        0.45099737299075376
+      ],
+      "loss_upper_95": 0.44680451180305925,
+      "prediction_disagreements": 8191,
+      "quality_reference": "h128-s23",
+      "reference_accuracy": 0.6685143116765107,
+      "speakers": 250
+    },
+    {
+      "accuracy_loss": 0.1571104043616538,
+      "bootstrap_samples": 10000,
+      "bootstrap_seed": 20261206,
+      "candidate_accuracy": 0.5114039073148569,
+      "clips": 11005,
+      "condition": "noise",
+      "id": "cnn-s23-cnn-0",
+      "loss_ci95": [
+        0.1405172330891382,
+        0.17384864053199445
+      ],
+      "loss_upper_95": 0.17090886252251375,
+      "prediction_disagreements": 5784,
+      "quality_reference": "h128-s23",
+      "reference_accuracy": 0.6685143116765107,
+      "speakers": 250
+    },
+    {
+      "accuracy_loss": 0.0,
+      "bootstrap_samples": 10000,
+      "bootstrap_seed": 20261206,
+      "candidate_accuracy": 0.6095411176737846,
+      "clips": 11005,
+      "condition": "noise",
+      "id": "h128-s47-dense-0",
+      "loss_ci95": [
+        0.0,
+        0.0
+      ],
+      "loss_upper_95": 0.0,
+      "prediction_disagreements": 0,
+      "quality_reference": "h128-s47",
+      "reference_accuracy": 0.6095411176737846,
+      "speakers": 250
+    },
+    {
+      "accuracy_loss": 0.0,
+      "bootstrap_samples": 10000,
+      "bootstrap_seed": 20261206,
+      "candidate_accuracy": 0.6095411176737846,
+      "clips": 11005,
+      "condition": "noise",
+      "id": "h128-s47-accepted-0",
+      "loss_ci95": [
+        0.0,
+        0.0
+      ],
+      "loss_upper_95": 0.0,
+      "prediction_disagreements": 0,
+      "quality_reference": "h128-s47",
+      "reference_accuracy": 0.6095411176737846,
+      "speakers": 250
+    },
+    {
+      "accuracy_loss": 0.0009086778736937755,
+      "bootstrap_samples": 10000,
+      "bootstrap_seed": 20261206,
+      "candidate_accuracy": 0.6086324398000909,
+      "clips": 11005,
+      "condition": "noise",
+      "id": "h128-s47-accepted-0.05",
+      "loss_ci95": [
+        -0.0012903404290762841,
+        0.0031630904560406565
+      ],
+      "loss_upper_95": 0.0027916259680479754,
+      "prediction_disagreements": 293,
+      "quality_reference": "h128-s47",
+      "reference_accuracy": 0.6095411176737846,
+      "speakers": 250
+    },
+    {
+      "accuracy_loss": 0.008995910949568378,
+      "bootstrap_samples": 10000,
+      "bootstrap_seed": 20261206,
+      "candidate_accuracy": 0.6005452067242163,
+      "clips": 11005,
+      "condition": "noise",
+      "id": "h128-s47-accepted-0.1",
+      "loss_ci95": [
+        0.005332028413860669,
+        0.012636475484620035
+      ],
+      "loss_upper_95": 0.012003493895562475,
+      "prediction_disagreements": 723,
+      "quality_reference": "h128-s47",
+      "reference_accuracy": 0.6095411176737846,
+      "speakers": 250
+    },
+    {
+      "accuracy_loss": 0.03298500681508405,
+      "bootstrap_samples": 10000,
+      "bootstrap_seed": 20261206,
+      "candidate_accuracy": 0.5765561108587006,
+      "clips": 11005,
+      "condition": "noise",
+      "id": "h128-s47-accepted-0.2",
+      "loss_ci95": [
+        0.026795536050072528,
+        0.03919308174977718
+      ],
+      "loss_upper_95": 0.03817904036718515,
+      "prediction_disagreements": 1813,
+      "quality_reference": "h128-s47",
+      "reference_accuracy": 0.6095411176737846,
+      "speakers": 250
+    },
+    {
+      "accuracy_loss": 0.13412085415720126,
+      "bootstrap_samples": 10000,
+      "bootstrap_seed": 20261206,
+      "candidate_accuracy": 0.4754202635165834,
+      "clips": 11005,
+      "condition": "noise",
+      "id": "h128-s47-accepted-0.4",
+      "loss_ci95": [
+        0.12429423852977639,
+        0.1441204377087959
+      ],
+      "loss_upper_95": 0.1425484852037453,
+      "prediction_disagreements": 3914,
+      "quality_reference": "h128-s47",
+      "reference_accuracy": 0.6095411176737846,
+      "speakers": 250
+    },
+    {
+      "accuracy_loss": 0.0,
+      "bootstrap_samples": 10000,
+      "bootstrap_seed": 20261206,
+      "candidate_accuracy": 0.6095411176737846,
+      "clips": 11005,
+      "condition": "noise",
+      "id": "h128-s47-sparse-0",
+      "loss_ci95": [
+        0.0,
+        0.0
+      ],
+      "loss_upper_95": 0.0,
+      "prediction_disagreements": 0,
+      "quality_reference": "h128-s47",
+      "reference_accuracy": 0.6095411176737846,
+      "speakers": 250
+    },
+    {
+      "accuracy_loss": 0.0009995456610631531,
+      "bootstrap_samples": 10000,
+      "bootstrap_seed": 20261206,
+      "candidate_accuracy": 0.6085415720127215,
+      "clips": 11005,
+      "condition": "noise",
+      "id": "h128-s47-sparse-0.05",
+      "loss_ci95": [
+        -0.0012235627953335053,
+        0.003252667236112616
+      ],
+      "loss_upper_95": 0.0028847801207029047,
+      "prediction_disagreements": 292,
+      "quality_reference": "h128-s47",
+      "reference_accuracy": 0.6095411176737846,
+      "speakers": 250
+    },
+    {
+      "accuracy_loss": 0.008995910949568378,
+      "bootstrap_samples": 10000,
+      "bootstrap_seed": 20261206,
+      "candidate_accuracy": 0.6005452067242163,
+      "clips": 11005,
+      "condition": "noise",
+      "id": "h128-s47-sparse-0.1",
+      "loss_ci95": [
+        0.005302964058809619,
+        0.01265383203138979
+      ],
+      "loss_upper_95": 0.012028597453982059,
+      "prediction_disagreements": 726,
+      "quality_reference": "h128-s47",
+      "reference_accuracy": 0.6095411176737846,
+      "speakers": 250
+    },
+    {
+      "accuracy_loss": 0.032894139027714674,
+      "bootstrap_samples": 10000,
+      "bootstrap_seed": 20261206,
+      "candidate_accuracy": 0.57664697864607,
+      "clips": 11005,
+      "condition": "noise",
+      "id": "h128-s47-sparse-0.2",
+      "loss_ci95": [
+        0.02672983953643569,
+        0.039100550354898816
+      ],
+      "loss_upper_95": 0.03806210665249158,
+      "prediction_disagreements": 1813,
+      "quality_reference": "h128-s47",
+      "reference_accuracy": 0.6095411176737846,
+      "speakers": 250
+    },
+    {
+      "accuracy_loss": 0.13421172194457065,
+      "bootstrap_samples": 10000,
+      "bootstrap_seed": 20261206,
+      "candidate_accuracy": 0.475329395729214,
+      "clips": 11005,
+      "condition": "noise",
+      "id": "h128-s47-sparse-0.4",
+      "loss_ci95": [
+        0.12435128785241907,
+        0.1442178521593412
+      ],
+      "loss_upper_95": 0.14261635252019522,
+      "prediction_disagreements": 3915,
+      "quality_reference": "h128-s47",
+      "reference_accuracy": 0.6095411176737846,
+      "speakers": 250
+    },
+    {
+      "accuracy_loss": 0.3723761926397092,
+      "bootstrap_samples": 10000,
+      "bootstrap_seed": 20261206,
+      "candidate_accuracy": 0.2371649250340754,
+      "clips": 11005,
+      "condition": "noise",
+      "id": "summary-s47-summary-0",
+      "loss_ci95": [
+        0.35101603900802364,
+        0.3946060288066732
+      ],
+      "loss_upper_95": 0.3911997349883752,
+      "prediction_disagreements": 7927,
+      "quality_reference": "h128-s47",
+      "reference_accuracy": 0.6095411176737846,
+      "speakers": 250
+    },
+    {
+      "accuracy_loss": 0.07069513857337574,
+      "bootstrap_samples": 10000,
+      "bootstrap_seed": 20261206,
+      "candidate_accuracy": 0.5388459791004089,
+      "clips": 11005,
+      "condition": "noise",
+      "id": "cnn-s47-cnn-0",
+      "loss_ci95": [
+        0.053748195417548404,
+        0.08807271131035542
+      ],
+      "loss_upper_95": 0.085241368592081,
+      "prediction_disagreements": 5460,
+      "quality_reference": "h128-s47",
+      "reference_accuracy": 0.6095411176737846,
+      "speakers": 250
+    }
+  ],
+  "conditions": {
+    "gain": {
+      "clips": 11005,
+      "clips_metadata_sha256": "2bb6527060362dc4eb5cbadc475ce248dddc0aa1f89d9c3470e2317a2c965781",
+      "condition": "gain",
+      "format": "LFCORP01",
+      "gain": 0.25,
+      "noise": "Gaussian, padded RMS, 10 dB expected SNR, clip [-1,1], no requantization",
+      "prepared_metadata_sha256": "3f7c5e7cf9ad0bc8ff19810c1e4a15d6e9e612aa5d4f76380308e62c07c40353",
+      "seed": 20261206,
+      "sha256": "c9268a6573878749020e3a19212d99c3425681eba89ed3eb6a57daf393d03602",
+      "silent_policy": "zero-RMS clips remain silent",
+      "split": "test"
+    },
+    "noise": {
+      "clips": 11005,
+      "clips_metadata_sha256": "2bb6527060362dc4eb5cbadc475ce248dddc0aa1f89d9c3470e2317a2c965781",
+      "condition": "noise",
+      "format": "LFCORP01",
+      "gain": 0.25,
+      "noise": "Gaussian, padded RMS, 10 dB expected SNR, clip [-1,1], no requantization",
+      "prepared_metadata_sha256": "3f7c5e7cf9ad0bc8ff19810c1e4a15d6e9e612aa5d4f76380308e62c07c40353",
+      "seed": 20261206,
+      "sha256": "8b07d7014ee1ac5522092f9c5adc5f4402d95d11835828d48bb753dfc74b330f",
+      "silent_policy": "zero-RMS clips remain silent",
+      "split": "test"
+    }
+  },
+  "frozen_selection_sha256": "b170ffde5a6ccba0b9d005b7862bf17e4ad976d6c8438bfa2a7b8c5a468e08a0",
+  "local_evaluation_workers": 4,
+  "scope": "secondary stress; no selection or tuning on these scores"
+}

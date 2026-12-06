@@ -1,0 +1,15 @@
+{
+  "cpu_cuda_cpu_resume": true,
+  "max_parameter_errors": {
+    "affine.bias": 0.0,
+    "affine.weight": 1.4901161193847656e-08,
+    "gate_bias": 0.0,
+    "nu": 0.0,
+    "readout.bias": 3.725290298461914e-09,
+    "readout.weight": 7.450580596923828e-09,
+    "zeta": 0.0
+  },
+  "passed": true,
+  "same_shuffle_state": true,
+  "short_batch_included": true
+}

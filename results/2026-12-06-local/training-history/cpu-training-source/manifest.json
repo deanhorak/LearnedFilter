@@ -1,0 +1,25 @@
+{
+  "files": [
+    {
+      "archived": "model.py.txt",
+      "original": "model.py",
+      "sha256": "2a4ae6cf09c6f3a3c9a7f86981cc9e0f20a9db5f1cae45878f5a1da2e33d4719"
+    },
+    {
+      "archived": "recurrent_repair.toml",
+      "original": "recurrent_repair.toml",
+      "sha256": "9e133bfa01848ae55118d22f6bf4d2ccb2edf1bf00fb8c552f5013c7780e0510"
+    },
+    {
+      "archived": "train_recurrent_variant.py.txt",
+      "original": "train_recurrent_variant.py",
+      "sha256": "5b7d7d7864285721603deb8549165971462cfd7d2821cfc27f5a163cd26a92f8"
+    },
+    {
+      "archived": "training.py.txt",
+      "original": "training.py",
+      "sha256": "32555259136fa1f5355b96a0d71c66b55ecaa79bbe77cc17746b9a852a6b473d"
+    }
+  ],
+  "scope": "CPU repair source snapshot before formatting. Pilot workers loaded this version; replication workers loaded a formatting-equivalent version. The preserved handoff checkpoints are the exact continuation inputs."
+}

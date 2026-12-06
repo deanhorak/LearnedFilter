@@ -1,0 +1,20 @@
+schema_version = 1
+experiment = "speech_commands_v0.02_35_class_recurrent_repair"
+
+[model]
+input_features = 40
+hidden_sizes = [64, 128]
+classes = 35
+leak = 0.5
+precision = "float32"
+threads = 1
+
+[training]
+seeds = [11, 23, 47]
+optimizer = "Adam"
+learning_rate = 0.001
+batch_size = 64
+gradient_norm_clip = 1.0
+max_epochs = 30
+early_stopping_patience = 8
+torchscript = true

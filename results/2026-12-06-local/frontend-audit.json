@@ -1,0 +1,237 @@
+{
+  "atol": 3e-06,
+  "bundle_sha256": "52c4716283612a4a99a871b210d2b6790fd082880ce5417a5a708448caabee3d",
+  "cases": [
+    {
+      "clip_sha256": "9bc9fecdb531da6812313dc9b5384c67f52744ece6cc9e73bc47cf4a04a2977f",
+      "max_absolute_error": 4.974365142018655e-09,
+      "passed": true,
+      "path": "tree/c24d96eb_nohash_0.wav",
+      "validation_index": 8124
+    },
+    {
+      "clip_sha256": "5a1cb7ec0241db5b784c49389d2356f5c1699b195987e54229d223f2f180e621",
+      "max_absolute_error": 4.974060052731488e-09,
+      "passed": true,
+      "path": "six/ae927455_nohash_1.wav",
+      "validation_index": 7184
+    },
+    {
+      "clip_sha256": "7f1801de4068e48694d893a5476609a9a5a982d7046fcee53ec2c66cf9da2365",
+      "max_absolute_error": 4.978332412974851e-09,
+      "passed": true,
+      "path": "stop/439c84f4_nohash_2.wav",
+      "validation_index": 7418
+    },
+    {
+      "clip_sha256": "b58ed2af6fea25658e39b8e69ec0c97ae4e8df650fc6c8939fd0dc5065d073e5",
+      "max_absolute_error": 4.98992913655627e-09,
+      "passed": true,
+      "path": "bird/8a5acefd_nohash_0.wav",
+      "validation_index": 460
+    },
+    {
+      "clip_sha256": "554c761f0655a80574568365dcd36fdc9fd204410ac062a58b88564922ec018d",
+      "max_absolute_error": 4.9978636784686614e-09,
+      "passed": true,
+      "path": "seven/f5e5e8b0_nohash_0.wav",
+      "validation_index": 6704
+    },
+    {
+      "clip_sha256": "b9153c7b91d8dcfce295329526f2c565aa6a66c11046f13f94659a51b077e030",
+      "max_absolute_error": 4.97894281359379e-09,
+      "passed": true,
+      "path": "four/8335f893_nohash_0.wav",
+      "validation_index": 2488
+    },
+    {
+      "clip_sha256": "b4146b134bc039fd1684d352710284406514a935cd3fc415329d1198b8868011",
+      "max_absolute_error": 4.999694880325478e-09,
+      "passed": true,
+      "path": "happy/3837f3f3_nohash_0.wav",
+      "validation_index": 3077
+    },
+    {
+      "clip_sha256": "12473c31ce5df444dfd4d05d7d32cb4d5915ab136c62a2d2e79d8be6bb904308",
+      "max_absolute_error": 4.998168989800433e-09,
+      "passed": true,
+      "path": "two/56eb74ae_nohash_4.wav",
+      "validation_index": 8294
+    },
+    {
+      "clip_sha256": "655e972df6a346ceb53a61183212cce4ff6b1abcb41d22ea30c07e19adb0ecd1",
+      "max_absolute_error": 4.996337787943617e-09,
+      "passed": true,
+      "path": "wow/c50225fa_nohash_1.wav",
+      "validation_index": 9165
+    },
+    {
+      "clip_sha256": "8024fa7b19d91da1ba2e299af91f332731364e0dcdf4262afb93e5e26da6d0cb",
+      "max_absolute_error": 4.999084479706539e-09,
+      "passed": true,
+      "path": "learn/ef77b778_nohash_2.wav",
+      "validation_index": 3563
+    },
+    {
+      "clip_sha256": "e7c0a6c0d976d9248fa168892d26f9bd2e4eb7884bf4e2f6221b8027262b005e",
+      "max_absolute_error": 4.983520707213529e-09,
+      "passed": true,
+      "path": "three/bdee441c_nohash_4.wav",
+      "validation_index": 7911
+    },
+    {
+      "clip_sha256": "4e8e553a22e96e4f2ed3507b83cc1f709623d984788595e175b179e2183631cd",
+      "max_absolute_error": 4.995422298037511e-09,
+      "passed": true,
+      "path": "go/8dc18a75_nohash_1.wav",
+      "validation_index": 2871
+    },
+    {
+      "clip_sha256": "35e632c8c03c81093efe1f7939a8a1637a86ea4a5922d3314c41863fac0e9cdb",
+      "max_absolute_error": 4.990844626462376e-09,
+      "passed": true,
+      "path": "yes/1e02ffc5_nohash_0.wav",
+      "validation_index": 9233
+    },
+    {
+      "clip_sha256": "0b927bd7ec4efefb2c6bcb321af18940c2b5d6e685e14beee10be9a18c74bde5",
+      "max_absolute_error": 4.9890136466501644e-09,
+      "passed": true,
+      "path": "four/c6ee87a7_nohash_0.wav",
+      "validation_index": 2570
+    },
+    {
+      "clip_sha256": "c8a9e6c701fb19e068ae1fa58fd5f2846e93d6d3203ee4b76b0be361e6259467",
+      "max_absolute_error": 4.999694880325478e-09,
+      "passed": true,
+      "path": "go/ad63d93c_nohash_1.wav",
+      "validation_index": 2899
+    },
+    {
+      "clip_sha256": "d36e0c0a49e0052a9def87a7660c8059d05bdfa923485d2d763e9d27c27cfb86",
+      "max_absolute_error": 4.9127197865317385e-09,
+      "passed": true,
+      "path": "eight/a69b9b3e_nohash_0.wav",
+      "validation_index": 1511
+    },
+    {
+      "clip_sha256": "6032f0b5c7a91166fd0dc377f0ce26a39c3a465138a6c599e516f21fbbc2a547",
+      "max_absolute_error": 4.995117208750344e-09,
+      "passed": true,
+      "path": "five/e71a9381_nohash_1.wav",
+      "validation_index": 1980
+    },
+    {
+      "clip_sha256": "27d756ad7144f6267a5b3477cbb2ee1c8f12090d3b3b0d8b897f6f96844a8667",
+      "max_absolute_error": 4.9978636784686614e-09,
+      "passed": true,
+      "path": "four/6c0f6493_nohash_3.wav",
+      "validation_index": 2452
+    },
+    {
+      "clip_sha256": "93cc92cd4644a0d022c5853aec16254750df16320820685e0617f19ab60e4dee",
+      "max_absolute_error": 4.9572754790006e-09,
+      "passed": true,
+      "path": "eight/9190045a_nohash_0.wav",
+      "validation_index": 1497
+    },
+    {
+      "clip_sha256": "d421b377def24527cfddc63689f241cd72359c3b3daeafac9068922a77201e44",
+      "max_absolute_error": 4.998779390419372e-09,
+      "passed": true,
+      "path": "on/bdee441c_nohash_3.wav",
+      "validation_index": 5520
+    },
+    {
+      "clip_sha256": "f4ac5be89b6e3583d5f16c1915f995a251cd0f7bb78685d7081320c37e3ab812",
+      "max_absolute_error": 4.9969481885625555e-09,
+      "passed": true,
+      "path": "six/8dc18a75_nohash_1.wav",
+      "validation_index": 7148
+    },
+    {
+      "clip_sha256": "68d64aedd009a6c81ecfc8d1e1cd4ee3b0299829c74a5b959e5d85821976ebf7",
+      "max_absolute_error": 4.986267176931847e-09,
+      "passed": true,
+      "path": "off/525eaa62_nohash_2.wav",
+      "validation_index": 5016
+    },
+    {
+      "clip_sha256": "b6939d530e6319f2ed0a02e7fa63eab2425092e7304614dac7ee2ce63155dfe1",
+      "max_absolute_error": 4.999999969612645e-09,
+      "passed": true,
+      "path": "go/264f471d_nohash_4.wav",
+      "validation_index": 2719
+    },
+    {
+      "clip_sha256": "e675a777c51ac90510b84c0c960cf81fab8ae5f30e0637461d70c22d0bdf1469",
+      "max_absolute_error": 4.991455027081315e-09,
+      "passed": true,
+      "path": "three/7195ffa6_nohash_1.wav",
+      "validation_index": 7806
+    },
+    {
+      "clip_sha256": "0803919851ae7d1064809f6e18f74ac87ac1b2c52d6a01c5fd7907a2a11415c9",
+      "max_absolute_error": 4.9792481249255616e-09,
+      "passed": true,
+      "path": "down/2e0d80f7_nohash_0.wav",
+      "validation_index": 983
+    },
+    {
+      "clip_sha256": "68469e7a7d574fa5544714771ddd04c035955c5a2d288fd8e6ed0e343d67ba61",
+      "max_absolute_error": 4.999694880325478e-09,
+      "passed": true,
+      "path": "forward/e71a9381_nohash_2.wav",
+      "validation_index": 2274
+    },
+    {
+      "clip_sha256": "55f7da827e9f0d451b254725726034b4a2b70eaed58e592aa9e823f2e8afbf41",
+      "max_absolute_error": 4.976196343875472e-09,
+      "passed": true,
+      "path": "stop/541120c7_nohash_0.wav",
+      "validation_index": 7445
+    },
+    {
+      "clip_sha256": "947152f066288378fe56a390b92ce01e1019f1e618619ffe0da5441463192083",
+      "max_absolute_error": 4.995727609369283e-09,
+      "passed": true,
+      "path": "two/e71a9381_nohash_1.wav",
+      "validation_index": 8479
+    },
+    {
+      "clip_sha256": "a37559fdbd15b5ffcb8395e2fbd7ae14f686fe7d903b6224b22bf8c9ac9d6967",
+      "max_absolute_error": 4.9795532142127286e-09,
+      "passed": true,
+      "path": "left/9190045a_nohash_0.wav",
+      "validation_index": 3782
+    },
+    {
+      "clip_sha256": "3c81f8c25068b78d6b2675b0f7f8db7577ba50668f463e206dc4b045ea4e3998",
+      "max_absolute_error": 4.9975585891814944e-09,
+      "passed": true,
+      "path": "four/3a929277_nohash_3.wav",
+      "validation_index": 2365
+    },
+    {
+      "clip_sha256": "2b24a1a5671a859302b191c18191de8b2e0c7ed33150a802d8fc93764ef2dd9b",
+      "max_absolute_error": 4.99603269865645e-09,
+      "passed": true,
+      "path": "three/45692b02_nohash_2.wav",
+      "validation_index": 7752
+    },
+    {
+      "clip_sha256": "e7c0a6c0d976d9248fa168892d26f9bd2e4eb7884bf4e2f6221b8027262b005e",
+      "max_absolute_error": 4.983520707213529e-09,
+      "passed": true,
+      "path": "three/bdee441c_nohash_0.wav",
+      "validation_index": 7907
+    }
+  ],
+  "native_executable_sha256": "bfc32626ee78e6e62c53b0f116ee76f7575d836b8229d7e46df9adc8ea45e54b",
+  "passed": true,
+  "prepared_metadata_sha256": "3f7c5e7cf9ad0bc8ff19810c1e4a15d6e9e612aa5d4f76380308e62c07c40353",
+  "python_frontend_sha256": "36945761595c4fd396e256b9582792fb687c02d4e5e434674dd476be347ea265",
+  "rtol": 1e-06,
+  "seed": 20261206,
+  "split": "validation"
+}

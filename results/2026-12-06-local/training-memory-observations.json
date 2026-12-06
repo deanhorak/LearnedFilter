@@ -1,0 +1,47 @@
+{
+  "h64-s11": {
+    "pid": 232837,
+    "observed_peak_rss_kib": 2104092,
+    "last_observed_unix": 1796578243.6983273
+  },
+  "h64-s23": {
+    "pid": 232838,
+    "observed_peak_rss_kib": 2104084,
+    "last_observed_unix": 1796578423.9910388
+  },
+  "h64-s47": {
+    "pid": 232839,
+    "observed_peak_rss_kib": 2103532,
+    "last_observed_unix": 1796578574.2313244
+  },
+  "h128-s11": {
+    "pid": 232840,
+    "observed_peak_rss_kib": 2110168,
+    "last_observed_unix": 1796579626.253171
+  },
+  "h128-s23": {
+    "pid": 232841,
+    "observed_peak_rss_kib": 2110432,
+    "last_observed_unix": 1796579746.5200655
+  },
+  "h128-s47": {
+    "pid": 232842,
+    "observed_peak_rss_kib": 2110440,
+    "last_observed_unix": 1796580708.2686965
+  },
+  "cnn-s47": {
+    "pid": 254932,
+    "observed_peak_rss_kib": 2122868,
+    "last_observed_unix": 1796578033.3522494
+  },
+  "cnn-s23": {
+    "pid": 254935,
+    "observed_peak_rss_kib": 2120628,
+    "last_observed_unix": 1796578153.5472248
+  },
+  "cnn-s11": {
+    "pid": 254980,
+    "observed_peak_rss_kib": 2122320,
+    "last_observed_unix": 1796578123.4955614
+  }
+}

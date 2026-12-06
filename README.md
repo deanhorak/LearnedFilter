@@ -1,25 +1,32 @@
 # LearnedFilter
 
-C++ experiments in energy-efficient recurrent inference on an ordinary CPU.
+C++ experiments in recurrent learned filters and incremental speech recognition,
+based on [A learned filter for a standard PC](https://drive.google.com/file/d/1b8DwH6WYjKXo9hqXewyhRhuuGL2ptPFm/view).
 
-LearnedFilter implements the experimental foundation for
-[A learned filter for a standard PC](https://drive.google.com/file/d/1b8DwH6WYjKXo9hqXewyhRhuuGL2ptPFm/view)
-(December 2026). The first task is 35-class, one-second speech recognition using
-Speech Commands v0.02. The question is whether updating cached weighted sums only
-when inputs or hidden states change can save **whole-PC energy**, while preserving
-accuracy and frame deadlines.
+The first experiment learns to recognize 35 spoken words from one-second audio.
+It tests whether cached weighted sums can be updated only when input or hidden
+coordinates change enough, while preserving recognition. Biological efficiency
+motivates the project; minimizing this PC's electrical consumption is not its goal.
+Separate supervised training is used first. Continuous adaptation is future work.
 
-**Status: runnable research foundation; no trained speech result or energy claim.**
-The primary inference implementation is C++20. Python/PyTorch supplies offline
-training, dataset audits, trace analysis, model export, and an independent oracle.
-The full benchmark campaign is staged in [the roadmap](docs/roadmap.md).
+**First local experiment complete.** Across three training seeds, the C++
+incremental recognizer achieved **89.39–90.24% accuracy** on 11,005 held-out clips
+while omitting **59.68–60.15% of coordinate updates**. Every seed passed the
+prespecified accuracy-preservation criterion: the upper 95% bound on loss against
+its dense model was below one percentage point (worst bound: **0.333 points**).
+
+The [full report](results/2026-12-06-local/README.md) includes trained models,
+all predictions, controls and unsuccessful training attempts. Added noise remains
+a substantial weakness, and fitted-model FP32 audits exceed the original `1e-5`
+absolute tolerance. Recognition preservation does not establish exact numerical
+equivalence, faster execution or energy savings. All experimental processing ran
+on the local machine.
 
 ## Build the C++ runtime
 
-Requirements: C++20 compiler, CMake 3.22+, an LP64 BLAS library with CBLAS headers.
-On Debian/Ubuntu, the development packages are `build-essential`, `cmake`, and
-`libopenblas-dev`. No GPU is needed.
-Run the following commands from the repository root.
+Requirements: a C++20 compiler, CMake 3.22+, and an LP64 BLAS library with CBLAS
+headers. Ubuntu packages are `build-essential`, `cmake`, and `libopenblas-dev`.
+No GPU or Python is needed for inference. Run commands from the repository root.
 
 ```bash
 cmake -S . -B build/release -DCMAKE_BUILD_TYPE=Release
@@ -29,99 +36,96 @@ OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 \
 ```
 
 For a dependency-free correctness build, add `-DLEARNEDFILTER_USE_BLAS=OFF`.
-Its portable dense loop is not an eligible optimized baseline for performance
-claims. `-DLEARNEDFILTER_NATIVE=ON` enables the local CPU instruction set; record
-that choice and do not distribute that binary as a portable build. Fast-math is
-not enabled. All inference comparisons start with one thread.
+Its portable dense loop is not an optimized performance baseline.
+`-DLEARNEDFILTER_NATIVE=ON` enables this CPU's instruction set; binaries built
+that way are not portable. Fast-math is disabled. Inference uses one BLAS thread.
 
-## Set up the offline tools
+## Recognize a WAV file
 
-Python 3.11+ is required only for preparation, training, and analysis.
+Published model bundles are under `results/2026-12-06-local/models/`.
+A bundle includes the weights, frontend arrays, training normalization and
+calibrated thresholds. The native executable performs the complete WAV-to-label
+path:
+
+```bash
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 build/release/learnedfilter infer \
+  results/2026-12-06-local/models/h128-s11/model.lf path/to/word.wav \
+  --mode dense --labels results/2026-12-06-local/models/labels.txt
+```
+
+For the validation-selected incremental configuration, replace `--mode dense`
+with `--mode sparse --lambda 0.1`. Seeds 23 and 47 have their own bundles beside
+seed 11; no seed was selected using test accuracy.
+
+Input is mono 16 kHz, 16-bit PCM WAV, padded or truncated to one second. The
+output is JSON with the word, logits, frame counts and state-buffer size. This
+is closed-set isolated-word recognition: it always chooses one of the 35 words.
+It is not a general dictation system or a speech/silence detector.
+
+Execution modes share the same learned weights:
+
+- `dense`: recompute on every current input and hidden state.
+- `accepted`: recompute using the most recently accepted coordinate values.
+- `sparse`: update only changed weight columns; set `--lambda VALUE`.
+- `hybrid`: choose dense fallback above an explicit `--crossover N`.
+
+`--rebuild N` optionally rebuilds the accumulator every N frames. Hidden state
+continues to evolve on quiet frames, and each clip resets all recurrent and
+pooling state. Choose thresholds on validation; measure a crossover before
+claiming a speed benefit.
+
+## Reproduce the experiment
+
+Python 3.11+ supplies offline training, preparation, analysis and an independent
+numeric oracle. PyTorch 2.8+ is used for training; a GPU is optional.
 
 ```bash
 python3 -m venv .venv
 source .venv/bin/activate
 python -m pip install --upgrade pip
-python -m pip install -e '.[train,dev]'
+python -m pip install -e '.[train,dev,analysis]'
 export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1
-python -m learnedfilter verify --out artifacts/oracle.json
+python -m learnedfilter verify
 LEARNEDFILTER_NATIVE_BIN="$PWD/build/release/learnedfilter" python -m pytest -q
 ```
 
-`.[dev]` suffices for the NumPy/core tests; training tests skip when PyTorch is
-absent. C++/Python parity tests skip unless `LEARNEDFILTER_NATIVE_BIN` is set.
-The synthetic checks establish implementation correctness only. They do not
-establish speech accuracy, latency, or energy efficiency.
-
-## First experiment workflow
-
-Download and extract the **original full v0.02 archive**, following
-[the dataset instructions](docs/data.md). The separate test-set archive and the
-12-class keyword/silence/unknown task are different protocols.
+Obtain the original full Speech Commands v0.02 archive following
+[the dataset instructions](docs/data.md), then audit and prepare it:
 
 ```bash
-python -m learnedfilter manifest \
-  --data data/speech_commands_v0.02 \
+python -m learnedfilter manifest --data data/speech_commands_v0.02 \
   --archive data/speech_commands_v0.02.tar.gz --out artifacts/dataset.json
-python -m learnedfilter prepare \
-  --data data/speech_commands_v0.02 --manifest artifacts/dataset.json \
-  --out data/prepared
-python -m learnedfilter train --prepared data/prepared \
-  --hidden 128 --seed 11 --out runs/h128-s11
-python -m learnedfilter calibrate --prepared data/prepared \
-  --model runs/h128-s11 --out runs/h128-s11-calibration
-python -m learnedfilter validate --prepared data/prepared \
-  --model runs/h128-s11 --calibration runs/h128-s11-calibration \
-  --save-traces --out runs/h128-s11-validation
-python -m learnedfilter export --prepared data/prepared \
-  --model runs/h128-s11 --calibration runs/h128-s11-calibration \
-  --out artifacts/h128-s11.lf
+python -m learnedfilter prepare --data data/speech_commands_v0.02 \
+  --manifest artifacts/dataset.json --out data/prepared
 ```
 
-Train widths 64 and 128 with each seed 11, 23, and 47, using separate output
-directories. The configuration is [speech_commands.toml](configs/speech_commands.toml).
-An `--epochs 1` run is a development check, not a completed fit.
-No command automatically downloads the multi-gigabyte dataset or starts training.
-Preparation fits normalization on training clips only. Calibration uses dense
-training traces. Threshold exploration opens validation features only. The
-held-out test set is reserved for the later locked evaluation.
+Follow the [local campaign guide](docs/local-campaign.md) to train the recurrent
+variants and controls, calibrate on training traces, select on validation, freeze
+hashes and evaluate held-out speakers. The initial final-frame leaky recipe was
+inadequate; its fits remain diagnostic records. The
+[repair plan](results/2026-12-06-local/REPAIR_PLAN.md) compares shared-affine
+FastGRNN with final-frame and mean readouts across seeds 11, 23 and 47.
 
-Run a clip entirely through C++ (replace the path with an actual dataset clip):
+The preservation criterion is an upper 95% paired speaker-bootstrap bound of at
+most one percentage point accuracy loss, for every seed. Clean speech is primary;
+fixed gain and additive-noise conditions test robustness. Model weights, per-clip
+predictions, failed attempts and training costs accompany the results.
 
-```bash
-build/release/learnedfilter infer artifacts/h128-s11.lf path/to/clip.wav --mode dense
-build/release/learnedfilter infer artifacts/h128-s11.lf path/to/clip.wav \
-  --mode sparse --lambda 0.1
-```
+## Implementation and scope
 
-`accepted` always recomputes on accepted values; `hybrid` additionally requires
-an explicit `--crossover N`. Measure that value before using hybrid results as
-evidence. The label index maps to the exported bundle's `.json` sidecar. This
-single-clip CLI is a correctness/integration tool; it is not the paced energy
-benchmark harness.
+The runtime includes leaky and gated recurrence, temporal pooling, contiguous
+FP32 weight columns, CBLAS dense/readout kernels, preallocated buffers, a native
+FFT/log-mel frontend, and summary-linear and causal CNN controls. Audits compare
+native execution with Python and FP64 oracles. Synthetic tests establish code
+behavior; fitted-model audits and held-out results establish empirical behavior.
 
-## What is implemented
-
-- C++ WAV-to-logits inference: preallocated recurrent buffers, contiguous FP32
-  weight columns, CBLAS dense/readout kernels, sparse updates, hybrid dispatch,
-  clip resets, and optional periodic accumulator rebuilds through the library API.
-- A native 512-point FFT/frontend sharing the exported mel filters, Hann window,
-  and normalization with Python; no Python runs inside native inference.
-- Official partition audits, speaker separation, archive/clip/artifact hashes,
-  training-only normalization, dense training, threshold calibration, validation
-  activity histograms, and optional dense input/state traces.
-- Float64 oracle checks, native tests, C++/Python parity tests, CI, and artifact
-  conventions. Training joules remain `null` until actually measured.
-
-## The decision we will test
-
-The paper proposes an upper 95% confidence bound of at most **1 percentage point**
-accuracy loss, p99 frame processing at most **10 ms**, and an upper 95% bound of
-at most **0.80** on gross paced energy relative to the cheapest eligible baseline.
-All three training seeds must agree for an unqualified claim. A dense-baseline
-win or an inconclusive result is a valid outcome.
+Paced/fast replay, timing, activity sweeps and power-measurement hooks remain
+available for later studies. No energy savings are inferred from update counts
+or runtime. There is no wall meter in the current experiment.
 
 See [protocol](docs/protocol.md), [architecture](docs/architecture.md),
-[measurement record](docs/measurement.md), and [roadmap](docs/roadmap.md).
-MIT-licensed project code; the dataset and linked white paper retain their own
-rights and are not redistributed here.
+[measurement](docs/measurement.md), [roadmap](docs/roadmap.md), and
+[source attribution](docs/source.md).
+
+MIT-licensed project code; see [third-party notices](THIRD_PARTY_NOTICES.md).
+The dataset and white paper retain their own rights and are not redistributed.

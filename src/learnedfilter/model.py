@@ -13,6 +13,10 @@ class Weights:
     readout: np.ndarray
     readout_bias: np.ndarray
     leak: float = 0.5
+    pooling: str = "last"
+    gate_bias: np.ndarray | None = None
+    zeta: float = 1.0
+    nu: float = 0.0
 
     def __post_init__(self) -> None:
         self.matrix = np.asfortranarray(self.matrix)
@@ -22,6 +26,17 @@ class Weights:
         if self.matrix.ndim != 2 or self.readout.ndim != 2:
             raise ValueError("Weight matrices must be two-dimensional")
         hidden, joined = self.matrix.shape
+        if self.pooling not in {"last", "mean"}:
+            raise ValueError("Unknown temporal pooling")
+        if self.gate_bias is not None:
+            self.gate_bias = np.asarray(self.gate_bias, dtype=self.matrix.dtype)
+            if (
+                self.gate_bias.shape != (hidden,)
+                or not np.isfinite(self.gate_bias).all()
+                or not 0 <= self.zeta <= 1
+                or not 0 <= self.nu <= 1
+            ):
+                raise ValueError("Invalid FastGRNN gates")
         classes, readout_hidden = self.readout.shape
         if (
             joined <= hidden
@@ -45,6 +60,10 @@ class Weights:
         return Weights(
             *(x.astype(dtype) for x in (self.matrix, self.bias, self.readout, self.readout_bias)),
             leak=self.leak,
+            pooling=self.pooling,
+            gate_bias=None if self.gate_bias is None else self.gate_bias.astype(dtype),
+            zeta=self.zeta,
+            nu=self.nu,
         )
 
     def save(self, path: str | Path) -> None:
@@ -55,6 +74,10 @@ class Weights:
             readout=self.readout,
             readout_bias=self.readout_bias,
             leak=self.leak,
+            pooling=self.pooling,
+            gate_bias=np.array([]) if self.gate_bias is None else self.gate_bias,
+            zeta=self.zeta,
+            nu=self.nu,
         )
 
     @classmethod
@@ -66,6 +89,10 @@ class Weights:
                 data["readout"],
                 data["readout_bias"],
                 float(data["leak"]),
+                str(data["pooling"]) if "pooling" in data else "last",
+                data["gate_bias"] if "gate_bias" in data and data["gate_bias"].size else None,
+                float(data["zeta"]) if "zeta" in data else 1.0,
+                float(data["nu"]) if "nu" in data else 0.0,
             )
 
 
@@ -102,6 +129,7 @@ class RecurrentFilter:
     def reset(self) -> None:
         w = self.weights
         self.hidden = np.zeros(w.matrix.shape[0], dtype=w.matrix.dtype)
+        self.hidden_sum = self.hidden.copy()
         self.accepted = np.zeros(w.matrix.shape[1], dtype=w.matrix.dtype)
         self.accumulator = w.bias.copy()
         self.joined = self.accepted.copy()
@@ -138,11 +166,21 @@ class RecurrentFilter:
             else:
                 for j in changed:  # Ascending, contiguous columns (Fortran layout).
                     self.accumulator += w.matrix[:, j] * delta[j]
-        self.hidden = (1 - w.leak) * self.hidden + w.leak * np.tanh(self.accumulator)
+        if w.gate_bias is None:
+            self.hidden = (1 - w.leak) * self.hidden + w.leak * np.tanh(self.accumulator)
+        else:
+            gate = 1 / (1 + np.exp(-(self.accumulator + w.gate_bias - w.bias)))
+            self.hidden = gate * self.hidden + (w.zeta * (1 - gate) + w.nu) * np.tanh(
+                self.accumulator
+            )
+        self.hidden_sum += self.hidden
         return self.hidden.copy()
 
     def logits(self) -> np.ndarray:
-        return self.weights.readout @ self.hidden + self.weights.readout_bias
+        state = (
+            self.hidden_sum / max(1, self.frames) if self.weights.pooling == "mean" else self.hidden
+        )
+        return self.weights.readout @ state + self.weights.readout_bias
 
     def run(self, features: np.ndarray) -> np.ndarray:
         if len(features) == 0:

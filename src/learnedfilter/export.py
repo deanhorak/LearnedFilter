@@ -35,12 +35,32 @@ def write_bundle(weights: Weights, frontend: dict, scales: np.ndarray, path: Pat
     if np.any(frontend["scale"] <= 0) or np.any(scales <= 0):
         raise ValueError("Scales must be positive")
     path.parent.mkdir(parents=True, exist_ok=True)
+    version2 = weights.pooling != "last" or weights.gate_bias is not None
     with path.open("xb") as stream:
         stream.write(
-            struct.pack("<8sIIIf", b"LFLT0001", weights.input_size, hidden, classes, weights.leak)
+            struct.pack(
+                "<8sIIIf",
+                b"LFLT0002" if version2 else b"LFLT0001",
+                weights.input_size,
+                hidden,
+                classes,
+                weights.leak,
+            )
         )
+        if version2:
+            stream.write(
+                struct.pack(
+                    "<IIff",
+                    int(weights.gate_bias is not None),
+                    int(weights.pooling == "mean"),
+                    weights.zeta,
+                    weights.nu,
+                )
+            )
         for array in arrays:
             stream.write(np.asarray(array, dtype="<f4").tobytes())
+        if weights.gate_bias is not None:
+            stream.write(np.asarray(weights.gate_bias, dtype="<f4").tobytes())
 
 
 def export_native(prepared: Path, model_dir: Path, calibration: Path, output: Path) -> None:
@@ -63,7 +83,9 @@ def export_native(prepared: Path, model_dir: Path, calibration: Path, output: Pa
     write_json(
         output.with_suffix(".json"),
         {
-            "format": "LFLT0001",
+            "format": "LFLT0002"
+            if weights.pooling != "last" or weights.gate_bias is not None
+            else "LFLT0001",
             "bundle_sha256": sha256(output),
             "weights_sha256": metadata["weights_sha256"],
             "calibration_sha256": sha256(calibration / "calibration.json"),

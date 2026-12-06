@@ -1,9 +1,25 @@
 # Speech experiment protocol
 
+**Scope clarification, 2026-12-06:** the project owner clarified that the objective
+is to demonstrate a working learned filter, motivated by biological principles,
+not to optimize electrical power on this particular machine. Recognition,
+learning, recurrent stability and fidelity of incremental execution are now the
+primary outcomes. Electrical measurements below describe an optional extension;
+they are not completion gates for this campaign. No wall-power campaign is planned.
+
+The owner's river analogy motivates two coupled timescales: rapid activity follows
+the current recurrent structure, while experience gradually reshapes that structure.
+Here hidden-state evolution is the fast process and supervised weight training is
+the slow process. The present train/freeze/evaluate experiment tests learned
+responses and incremental execution. It does not yet test continuous deployment-time
+plasticity, unsupervised self-organization, or Friston's free-energy objective.
+The owner explicitly confirmed that a separate training phase is acceptable for
+this first experiment. Continuous adaptation is a later, separately tested arm.
+
 This document translates sections 3-6 of the linked white paper into an
 implementation contract. It is a proposed experiment, not a record of findings.
-The executable foundation is described in the README; unfinished measurement
-and baseline work is tracked in the roadmap.
+The executable implementation is described in the README; experiment status and
+deferred extensions are tracked in the roadmap.
 
 ## Workload and signal path
 
@@ -36,6 +52,11 @@ improvement. Select highest validation accuracy, breaking ties with lower
 validation cross-entropy. That tie rule is an explicit implementation choice.
 Training seeds are 11, 23, and 47.
 
+The first final-frame fits proved inadequate on validation. The subsequent
+[validation repair plan](../results/2026-12-06-local/REPAIR_PLAN.md) tests temporal
+pooling and shared-affine FastGRNN before freezing held-out evaluation. The initial
+fits remain diagnostic evidence, not a test of the usefulness of learned filters.
+
 With weights frozen, estimate population SD for each coordinate of `[x; h_previous]`
 from dense training traces. Constant coordinates use scale 1. Thresholds are
 lambda times these SDs, for lambda in {0, 0.05, 0.1, 0.2, 0.4}. Calibrate on
@@ -58,12 +79,14 @@ for kernel development.
 | Compact temporal CNN | Causal depthwise-separable convolutions, pooling and buffers counted |
 | LIF spiking arm | Secondary; same dynamics for clock-driven/event-driven implementations |
 
-The simple recurrent training path and native modes exist now. Summary-linear,
-CNN, INT8, and LIF implementations are pending. Do not make a best-baseline claim
-before the required primary families have recorded validation tuning allowances
-and optimized native inference. FastGRNN is an optional comparator if the simple
-recurrence is insufficient. All families share data exposure and epoch budgets;
-record total tuning expense separately.
+Recurrent FP32, summary-linear and causal CNN training/native inference are
+implemented. The first local campaign fixes the auxiliary architectures in its
+[analysis plan](../results/2026-12-06-local/PLAN.md), with no architecture search.
+INT8 and LIF remain pending. Do not claim the cheapest eligible baseline before
+the required primary families and energy boundary have been measured. FastGRNN
+is an optional comparator if the simple recurrence is insufficient. All families
+share the maximum data-exposure and epoch budgets; actual early stopping and
+total tuning expense must be reported separately.
 
 ## Correctness gates before timing
 
@@ -81,7 +104,10 @@ reset. Preserve these checks for each new compiler/kernel/build mode. The local
 exact-arithmetic bound `abs(M(u-q))[i] <= sum_j abs(M[i,j]) * threshold[j]` is
 not a bound on recurrent trajectory error or classification accuracy.
 
-## Deployment modes and energy boundary
+## Optional deployment timing and energy study
+
+The following boundary is retained for future use. It is not part of the current
+recognition study's success criteria.
 
 Primary: timestamp-paced replay with one-second clip periods. Frame availability
 is at 25 ms + t*10 ms for t=0..97 relative to each clip start. Use the same clock,
@@ -117,6 +143,17 @@ uncertainty. Idle draw remains part of primary gross paced energy. Never infer
 energy savings from MAC counts, CPU time, or the fast-mode result alone.
 
 ## Frozen selection and decision
+
+For the current recognition study, use the
+[recognition analysis plan](../results/2026-12-06-local/RECOGNITION_PLAN.md): select
+the recurrent family by validation, choose the largest common sparse threshold
+whose upper 95% accuracy-loss bound is at most one percentage point across seeds,
+freeze every artifact/configuration, then evaluate the held-out speakers. Report
+the selected candidate separately from the complete threshold ablations. The
+accuracy criterion is tested across all three seeds. Numerical audit failures
+remain explicit; no timing or energy claim follows merely from recognition.
+
+The remaining decision contract applies **only to a future energy study**:
 
 Before opening test scores, choose the best dense FP32 validation quality reference.
 For each family choose the lowest-energy validation configuration within one

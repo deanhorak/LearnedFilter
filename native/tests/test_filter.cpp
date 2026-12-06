@@ -91,6 +91,17 @@ void threshold_cases() {
     const float first = quiet.hidden()[0];
     quiet.step(std::vector<float>{0, 0});
     require(quiet.changed_count() == 0 && quiet.hidden()[0] > first, "Quiet evolution failed");
+    lf::Filter quiet_reference(w, lf::Mode::Accepted, std::vector<float>{100, 100, 100});
+    quiet.reset();
+    for (std::size_t i = 0; i < 98; ++i) {
+        quiet.step(std::vector<float>{0, 0});
+        quiet_reference.step(std::vector<float>{0, 0});
+        close(quiet.hidden()[0], quiet_reference.hidden()[0], 0);
+    }
+    // An external affine update must invalidate the cached nonlinearity too.
+    quiet.update_affine(std::vector<float>{101, 0, 0});
+    quiet.step(std::vector<float>{101, 0});
+    require(quiet.hidden()[0] > 0.7F, "Stale cached activation after affine update");
     lf::Filter rebuild(w, lf::Mode::Sparse, thresholds, 0, 2);
     rebuild.step(std::vector<float>{1, 0});
     require(!rebuild.used_dense(), "Unexpected rebuild");
@@ -98,9 +109,31 @@ void threshold_cases() {
     require(rebuild.used_dense(), "Periodic rebuild failed");
 }
 
+void gated_pooling_cases() {
+    lf::Weights w{2, 1, 1, 0.5F, {1, 2, 0}, {.5F}, {1}, {0}};
+    w.gate_bias = {1.F}; w.zeta = .73F; w.nu = .018F; w.mean_pooling = true;
+    lf::Filter sparse(w, lf::Mode::Sparse, std::vector<float>{100, 100, 100});
+    lf::Filter accepted(w, lf::Mode::Accepted, std::vector<float>{100, 100, 100});
+    double state = 0, sum = 0;
+    const double gate = 1. / (1. + std::exp(-1.));
+    for (int t = 1; t <= 98; ++t) {
+        sparse.step(std::vector<float>{0, 0}); accepted.step(std::vector<float>{0, 0});
+        state = gate * state + (w.zeta * (1. - gate) + w.nu) * std::tanh(.5);
+        sum += state;
+        close(sparse.hidden()[0], state);
+        close(sparse.logits()[0], sum / t);
+        close(sparse.hidden()[0], accepted.hidden()[0], 0);
+        require(sparse.changed_count() == 0, "Quiet gated affine unexpectedly changed");
+    }
+    sparse.reset();
+    close(sparse.logits()[0], 0, 0);
+    sparse.step(std::vector<float>{0, 0});
+    close(sparse.logits()[0], (w.zeta * (1. - gate) + w.nu) * std::tanh(.5));
+}
+
 int main() {
     try {
-        oracle_cases(); threshold_cases();
+        oracle_cases(); threshold_cases(); gated_pooling_cases();
         std::cout << "Native oracle, invariant, threshold, fallback, quiet-state and reset checks passed; "
                   << lf::dense_backend() << '\n';
     } catch (const std::exception& error) {

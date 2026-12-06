@@ -1,0 +1,20 @@
+{
+  "compile_mode": "reduce-overhead",
+  "cublas_workspace_config": ":4096:8",
+  "deterministic_algorithms": true,
+  "documentation": "https://docs.pytorch.org/docs/2.8/generated/torch.compile.html",
+  "dynamic_shapes": false,
+  "gpu": "NVIDIA GeForce RTX 3050",
+  "installed_userspace_driver": "580.196.07",
+  "loaded_kernel_driver": "580.178.04",
+  "local_only": true,
+  "memory_bytes": 8589934592,
+  "package_sha256": "ca6c90bd99ecb40ab8f336b7b2084c5c169b924c1793f17c148e6e8821da12db",
+  "package_url": "https://launchpad.net/ubuntu/+archive/primary/+files/libnvidia-compute-580_580.178.04-0ubuntu0.24.04.1_amd64.deb",
+  "precision": "float32",
+  "probe_scope": "Synthetic 64x98x40 FastGRNN128 mean forward/backward/Adam; 15 timed steady batches after warmup. Not speech inference timing or an energy measurement.",
+  "synthetic_probe_steady_batch_seconds": 0.005368889092157284,
+  "tf32": false,
+  "torch": "2.8.0+cu128",
+  "workaround": "Extract matching official Ubuntu compute package to /tmp; set LD_LIBRARY_PATH for experiment processes only. No package installation or system driver changes."
+}

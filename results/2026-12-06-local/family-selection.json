@@ -1,0 +1,84 @@
+{
+  "groups": [
+    {
+      "family": "fastgrnn_mean",
+      "mean_best_validation_accuracy": 0.9029155395250976,
+      "mean_best_validation_loss": 0.35600431821885775,
+      "seeds": [
+        {
+          "device": "cuda",
+          "epoch": 29,
+          "epoch_seconds": 19.491170259658247,
+          "seed": 11,
+          "selected_epoch": 29,
+          "train_loss": 0.28536782368768027,
+          "validation_accuracy": 0.905019537120529,
+          "validation_loss": 0.34182846714204923
+        },
+        {
+          "device": "cuda",
+          "epoch": 26,
+          "epoch_seconds": 19.68958319723606,
+          "seed": 23,
+          "selected_epoch": 26,
+          "train_loss": 0.3031766939371578,
+          "validation_accuracy": 0.9022142069932872,
+          "validation_loss": 0.3641220999840756
+        },
+        {
+          "device": "cuda",
+          "epoch": 27,
+          "epoch_seconds": 18.64675116771832,
+          "seed": 47,
+          "selected_epoch": 27,
+          "train_loss": 0.29779572944532756,
+          "validation_accuracy": 0.9015128744614768,
+          "validation_loss": 0.3620623875304485
+        }
+      ]
+    },
+    {
+      "family": "fastgrnn_last",
+      "mean_best_validation_accuracy": 0.9103296262899508,
+      "mean_best_validation_loss": 0.3212310758452335,
+      "seeds": [
+        {
+          "device": "cuda",
+          "epoch": 29,
+          "epoch_seconds": 19.745561530347914,
+          "seed": 11,
+          "selected_epoch": 29,
+          "train_loss": 0.2571083830356831,
+          "validation_accuracy": 0.9097284841198277,
+          "validation_loss": 0.32623689145808255
+        },
+        {
+          "device": "cuda",
+          "epoch": 30,
+          "epoch_seconds": 22.114226073026657,
+          "seed": 23,
+          "selected_epoch": 30,
+          "train_loss": 0.2545988625117787,
+          "validation_accuracy": 0.9110309588217613,
+          "validation_loss": 0.31771708893824907
+        },
+        {
+          "device": "cuda",
+          "epoch": 27,
+          "epoch_seconds": 18.316450241021812,
+          "seed": 47,
+          "selected_epoch": 27,
+          "train_loss": 0.2722807301670355,
+          "validation_accuracy": 0.9102294359282637,
+          "validation_loss": 0.31973924713936897
+        }
+      ]
+    }
+  ],
+  "rule": "Highest three-seed mean best-checkpoint validation accuracy, then lowest mean cross-entropy; exact tie uses family name.",
+  "script_sha256": "535542f9b9159a0cfd4149c1fc1980dfab328f77ed620e975ae2aff1765f1934",
+  "selected_family": "fastgrnn_last",
+  "selection_plan_sha256": "6706fa40ee4c83810a2f0b136133d6f0900005caf06af865f1892e783b87147a",
+  "selection_split": "validation",
+  "utc": "2026-12-06T18:47:09.068650+00:00"
+}

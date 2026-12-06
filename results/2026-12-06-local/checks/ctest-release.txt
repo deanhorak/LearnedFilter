@@ -1,0 +1,19 @@
+Start testing: Dec 06 12:21 CST
+----------------------------------------------------------
+1/1 Testing: native_correctness
+1/1 Test: native_correctness
+Command: "/home/dean/Documents/ChatGPT/LearnedFilter/build/release/native_tests"
+Directory: /home/dean/Documents/ChatGPT/LearnedFilter/build/release
+"native_correctness" start time: Dec 06 12:21 CST
+Output:
+----------------------------------------------------------
+Native oracle, invariant, threshold, fallback, quiet-state and reset checks passed; cblas_sgemv
+<end of output>
+Test time =   0.13 sec
+----------------------------------------------------------
+Test Passed.
+"native_correctness" end time: Dec 06 12:21 CST
+"native_correctness" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Dec 06 12:21 CST

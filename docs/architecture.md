@@ -14,7 +14,7 @@ Original WAV archive -> split/speaker/hash audit -> frozen log-mel preparation
                                                     |
               C++ resident PCM -> frontend -> recurrent kernel -> final logits
                                                     |
-                        future paced/fast harness -> wall-meter study
+                        native evaluation -> recognition and update fidelity
 ```
 
 ## Recurrent invariant
@@ -38,8 +38,43 @@ frame, so accumulated small changes eventually trigger an update.
 
 Dense fallback must use q. Using u there would change the predictor. Hidden state
 advances on every frame, even if no coordinate is accepted. Clip reset sets h/q
-to zero and a to b. The library supports periodic rebuild from q for longer
-streams; one-second clip resets already bound drift in the primary task.
+to zero and a to b. The library supports periodic rebuild from q. Clip resets bound
+the accumulation length, but do not guarantee a numerical tolerance: fitted weights
+and real clips must pass the oracle audit. Rebuild cost belongs in measured work.
+
+Sparse/hybrid execution caches `tanh(a)` when no coordinate changes and no dense
+rebuild occurs. This is an exact reuse of the unchanged affine value; hidden state
+continues to evolve every frame. Any affine update or reset invalidates the cache.
+The activation buffer is included in reported state bytes.
+
+## Recurrent repair variants
+
+The leaky cell can pool every hidden state: `r = sum_t h_t / T`, then `V r + c`.
+This preserves information from earlier speech frames without requiring the final
+state to remember everything through trailing silence. Pooling adds preallocated
+sum/readout buffers and is reset independently for each clip.
+
+The full-rank FastGRNN variant shares the same `a = b_h + M q` accumulator:
+
+```
+z = sigmoid(a + b_z - b_h)
+h = z * h_previous + (zeta * (1-z) + nu) * tanh(a)
+```
+
+`zeta` and `nu` are trained scalar sigmoid parameters, exported after sigmoid.
+The gate and candidate share M, so there is still one cached affine update.
+Both nonlinearities may be reused on quiet frames, while h and temporal pooling
+must advance. The exported gate bias is absolute b_z, not its difference from b_h.
+These are supervised discriminative models, not active-inference implementations.
+
+The river analogy separates fast activity from slower changes to the structure.
+The first experiment learns M and the other parameters offline, then freezes them
+while h evolves. A future plasticity arm must also update the affine cache when
+weights change: holding q fixed, `a_new = a + delta_b + delta_M * q`. Rebuilding
+`b_new + M_new * q` is another valid option. Changing weights while keeping the
+old cache would violate the invariant; cached nonlinearities must be invalidated
+as well. An online learning rule and its stability/forgetting tests are separate
+from the current experiment.
 
 The matrix is stored once, column major. Readout is row major. Native per-frame
 operations reuse allocated buffers; the library contains no per-frame vector
@@ -90,15 +125,21 @@ SHA-256 with the sidecar when moving artifacts. Export refuses to overwrite an
 existing bundle. The format contains threshold scales, not a tuned lambda or
 crossover: those belong to the later frozen run configuration.
 
+`LFLT0002` extends this format for temporal pooling and FastGRNN. Its header is
+40 bytes: the version-1 fields followed by uint32 cell (0=leaky, 1=FastGRNN), uint32
+pooling (0=last, 1=mean), and float32 zeta/nu. The version-1 payload follows, then
+H gate-bias floats for cell 1 only. The loader accepts both versions, validates
+flags, scalar ranges and exact byte count, and rejects non-finite values.
+
 ## Directory map
 
 | Path | Responsibility |
 | --- | --- |
 | `native/include/learnedfilter/` | C++ public inference API |
-| `native/src/` | C++ recurrent kernels, audio, model I/O, CLI |
+| `native/src/` | C++ recurrent/baseline kernels, audio, model/corpus I/O and measurement CLI |
 | `native/tests/` | Release-active native oracle and invariant checks |
 | `src/learnedfilter/` | Offline training, artifacts, dataset and NumPy oracle |
-| `tests/` | Data isolation, training smoke, frontend and cross-language parity |
-| `configs/` | Executable fitting settings and declared future protocol |
+| `tests/` | Data isolation, exact training resume, parity, frozen workflow and analysis checks |
+| `configs/` | Executable fitting settings and declared measurement protocol |
 | `docs/` | Protocol, architecture, staged implementation and measurement records |
 | `artifacts/`, `data/`, `runs/` | Generated local outputs, ignored by Git |

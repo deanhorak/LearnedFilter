@@ -1,0 +1,14 @@
+{
+  "best_epoch": 5,
+  "best_weights_sha256": "4f619b6fac48c0bedc698ddb9fa1fd0058f21295de1507859774e441381fc293",
+  "checkpoint_sha256": "27096456f9da5a180ffcca5bfa844213fe5425db15ffbba3db1711b904367865",
+  "completed_cpu_epoch": 5,
+  "cpu_fit_elapsed_seconds": 1166.5693471636623,
+  "cpu_process_elapsed_seconds": 1178.660000000149,
+  "cpu_process_seconds": 1177.74,
+  "from": "CPU TorchScript",
+  "note": "Process stopped just after atomic epoch publication. CPU source snapshot preserved at campaign training-source/. GPU arithmetic may differ.",
+  "to": "local RTX 3050 torch.compile FP32",
+  "uncheckpointed_tail_elapsed_upper_seconds": 0.1741313934326172,
+  "utc": "2026-12-06T18:18:59.730914+00:00"
+}

@@ -39,6 +39,9 @@ def main() -> None:
     fit.add_argument("--hidden", type=int, choices=(64, 128), default=128)
     fit.add_argument("--seed", type=int, choices=(11, 23, 47), default=11)
     fit.add_argument("--epochs", type=int, help="Override only for shorter development runs")
+    fit.add_argument(
+        "--resume", action="store_true", help="Resume a trusted local epoch checkpoint"
+    )
     fit.add_argument("--out", type=Path, required=True)
     calibration = sub.add_parser(
         "calibrate", help="Fit threshold scales from dense training traces"
@@ -73,7 +76,7 @@ def main() -> None:
 
         with args.config.open("rb") as stream:
             config = tomllib.load(stream)
-        train(args.prepared, args.out, config, args.hidden, args.seed, args.epochs)
+        train(args.prepared, args.out, config, args.hidden, args.seed, args.epochs, args.resume)
     elif args.command == "calibrate":
         calibrate(args.prepared, args.model, args.out)
     elif args.command == "export":

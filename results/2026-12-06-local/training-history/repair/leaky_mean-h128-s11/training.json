@@ -1,0 +1,322 @@
+{
+  "best_epoch": 26,
+  "config": {
+    "experiment": "speech_commands_v0.02_35_class_recurrent_repair",
+    "model": {
+      "classes": 35,
+      "hidden_sizes": [
+        64,
+        128
+      ],
+      "input_features": 40,
+      "leak": 0.5,
+      "precision": "float32",
+      "threads": 1
+    },
+    "schema_version": 1,
+    "training": {
+      "batch_size": 64,
+      "early_stopping_patience": 8,
+      "gradient_norm_clip": 1.0,
+      "learning_rate": 0.001,
+      "max_epochs": 30,
+      "optimizer": "Adam",
+      "seeds": [
+        11,
+        23,
+        47
+      ],
+      "torchscript": true
+    }
+  },
+  "duration_seconds": 1948.6821251632646,
+  "energy_status": "not measured",
+  "environment": {
+    "affinity": [
+      6,
+      7
+    ],
+    "git_dirty": true,
+    "git_revision": "2ba73b990ceb7af1d895bdccc6738e12423eddd6",
+    "lscpu": "{\n   \"lscpu\": [\n      {\n         \"field\": \"Architecture:\",\n         \"data\": \"x86_64\"\n      },{\n         \"field\": \"CPU op-mode(s):\",\n         \"data\": \"32-bit, 64-bit\"\n      },{\n         \"field\": \"Address sizes:\",\n         \"data\": \"46 bits physical, 48 bits virtual\"\n      },{\n         \"field\": \"Byte Order:\",\n         \"data\": \"Little Endian\"\n      },{\n         \"field\": \"CPU(s):\",\n         \"data\": \"24\"\n      },{\n         \"field\": \"On-line CPU(s) list:\",\n         \"data\": \"0-23\"\n      },{\n         \"field\": \"Vendor ID:\",\n         \"data\": \"GenuineIntel\"\n      },{\n         \"field\": \"Model name:\",\n         \"data\": \"Intel(R) Xeon(R) CPU E5-2695 v2 @ 2.40GHz\"\n      },{\n         \"field\": \"CPU family:\",\n         \"data\": \"6\"\n      },{\n         \"field\": \"Model:\",\n         \"data\": \"62\"\n      },{\n         \"field\": \"Thread(s) per core:\",\n         \"data\": \"2\"\n      },{\n         \"field\": \"Core(s) per socket:\",\n         \"data\": \"12\"\n      },{\n         \"field\": \"Socket(s):\",\n         \"data\": \"1\"\n      },{\n         \"field\": \"Stepping:\",\n         \"data\": \"4\"\n      },{\n         \"field\": \"CPU(s) scaling MHz:\",\n         \"data\": \"69%\"\n      },{\n         \"field\": \"CPU max MHz:\",\n         \"data\": \"3200.0000\"\n      },{\n         \"field\": \"CPU min MHz:\",\n         \"data\": \"1200.0000\"\n      },{\n         \"field\": \"BogoMIPS:\",\n         \"data\": \"4788.83\"\n      },{\n         \"field\": \"Flags:\",\n         \"data\": \"fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts acpi mmx fxsr sse sse2 ss ht tm pbe syscall nx pdpe1gb rdtscp lm constant_tsc arch_perfmon pebs bts rep_good nopl xtopology nonstop_tsc cpuid aperfmperf pni pclmulqdq dtes64 monitor ds_cpl vmx smx est tm2 ssse3 cx16 xtpr pdcm pcid dca sse4_1 sse4_2 x2apic popcnt tsc_deadline_timer aes xsave avx f16c rdrand lahf_lm cpuid_fault epb pti ssbd ibrs ibpb stibp tpr_shadow flexpriority ept vpid fsgsbase smep erms xsaveopt dtherm ida arat pln pts vnmi md_clear flush_l1d ibpb_exit_to_user\"\n      },{\n         \"field\": \"Virtualization:\",\n         \"data\": \"VT-x\"\n      },{\n         \"field\": \"L1d cache:\",\n         \"data\": \"384 KiB (12 instances)\"\n      },{\n         \"field\": \"L1i cache:\",\n         \"data\": \"384 KiB (12 instances)\"\n      },{\n         \"field\": \"L2 cache:\",\n         \"data\": \"3 MiB (12 instances)\"\n      },{\n         \"field\": \"L3 cache:\",\n         \"data\": \"30 MiB (1 instance)\"\n      },{\n         \"field\": \"NUMA node(s):\",\n         \"data\": \"1\"\n      },{\n         \"field\": \"NUMA node0 CPU(s):\",\n         \"data\": \"0-23\"\n      },{\n         \"field\": \"Vulnerability Gather data sampling:\",\n         \"data\": \"Not affected\"\n      },{\n         \"field\": \"Vulnerability Indirect target selection:\",\n         \"data\": \"Not affected\"\n      },{\n         \"field\": \"Vulnerability Itlb multihit:\",\n         \"data\": \"KVM: Mitigation: VMX disabled\"\n      },{\n         \"field\": \"Vulnerability L1tf:\",\n         \"data\": \"Mitigation; PTE Inversion; VMX conditional cache flushes, SMT vulnerable\"\n      },{\n         \"field\": \"Vulnerability Mds:\",\n         \"data\": \"Mitigation; Clear CPU buffers; SMT vulnerable\"\n      },{\n         \"field\": \"Vulnerability Meltdown:\",\n         \"data\": \"Mitigation; PTI\"\n      },{\n         \"field\": \"Vulnerability Mmio stale data:\",\n         \"data\": \"Unknown: No mitigations\"\n      },{\n         \"field\": \"Vulnerability Reg file data sampling:\",\n         \"data\": \"Not affected\"\n      },{\n         \"field\": \"Vulnerability Retbleed:\",\n         \"data\": \"Not affected\"\n      },{\n         \"field\": \"Vulnerability Spec rstack overflow:\",\n         \"data\": \"Not affected\"\n      },{\n         \"field\": \"Vulnerability Spec store bypass:\",\n         \"data\": \"Mitigation; Speculative Store Bypass disabled via prctl\"\n      },{\n         \"field\": \"Vulnerability Spectre v1:\",\n         \"data\": \"Mitigation; usercopy/swapgs barriers and __user pointer sanitization\"\n      },{\n         \"field\": \"Vulnerability Spectre v2:\",\n         \"data\": \"Mitigation; Retpolines; IBPB conditional; IBRS_FW; STIBP conditional; RSB filling; PBRSB-eIBRS Not affected; BHI Not affected\"\n      },{\n         \"field\": \"Vulnerability Srbds:\",\n         \"data\": \"Not affected\"\n      },{\n         \"field\": \"Vulnerability Tsa:\",\n         \"data\": \"Not affected\"\n      },{\n         \"field\": \"Vulnerability Tsx async abort:\",\n         \"data\": \"Not affected\"\n      },{\n         \"field\": \"Vulnerability Vmscape:\",\n         \"data\": \"Mitigation; IBPB before exit to userspace\"\n      }\n   ]\n}\n",
+    "numpy_version": "1.26.4",
+    "packages": {
+      "learnedfilter": "0.1.0",
+      "numpy": "1.26.4",
+      "torch": "2.8.0"
+    },
+    "platform": "Linux-6.8.0-147-generic-x86_64-with-glibc2.39",
+    "python": "3.11.5 (main, Sep 11 2023, 13:54:46) [GCC 11.2.0]",
+    "thread_settings": {
+      "MKL_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1"
+    }
+  },
+  "family": "leaky_mean",
+  "frontend_sha256": "8e5c2e184755cad64e79a6e037d158e18e4e2ed55ed89ebab8599bf733b705d5",
+  "hidden": 128,
+  "history": [
+    {
+      "epoch": 1,
+      "epoch_seconds": 227.13109873700887,
+      "train_loss": 2.5686919876753636,
+      "validation_accuracy": 0.4299168419997996,
+      "validation_loss": 2.1365503753405655
+    },
+    {
+      "epoch": 2,
+      "epoch_seconds": 189.05764813907444,
+      "train_loss": 1.869567430380619,
+      "validation_accuracy": 0.567979160404769,
+      "validation_loss": 1.6097766154276538
+    },
+    {
+      "epoch": 3,
+      "epoch_seconds": 166.21437739487737,
+      "train_loss": 1.5342850606239704,
+      "validation_accuracy": 0.6414186955214908,
+      "validation_loss": 1.3622029746549782
+    },
+    {
+      "epoch": 4,
+      "epoch_seconds": 163.95899893669412,
+      "train_loss": 1.320550809545238,
+      "validation_accuracy": 0.6995291053000702,
+      "validation_loss": 1.1592068130477207
+    },
+    {
+      "epoch": 5,
+      "epoch_seconds": 166.84887707186863,
+      "train_loss": 1.1797077778018183,
+      "validation_accuracy": 0.7306883077847911,
+      "validation_loss": 1.0096678604894287
+    },
+    {
+      "epoch": 6,
+      "epoch_seconds": 163.7336698421277,
+      "train_loss": 1.068556541236277,
+      "validation_accuracy": 0.7313896403166016,
+      "validation_loss": 1.007101821755792
+    },
+    {
+      "epoch": 7,
+      "epoch_seconds": 167.0980086219497,
+      "train_loss": 0.9929473751211724,
+      "validation_accuracy": 0.7525298066326019,
+      "validation_loss": 0.8997438136775966
+    },
+    {
+      "epoch": 8,
+      "epoch_seconds": 164.88829740835354,
+      "train_loss": 0.9340898982797908,
+      "validation_accuracy": 0.7765754934375313,
+      "validation_loss": 0.842830047436867
+    },
+    {
+      "device": "cuda",
+      "epoch": 9,
+      "epoch_seconds": 118.83229222334921,
+      "train_loss": 0.8842555308856793,
+      "validation_accuracy": 0.7781785392245266,
+      "validation_loss": 0.8066448797450827
+    },
+    {
+      "device": "cuda",
+      "epoch": 10,
+      "epoch_seconds": 18.278638383373618,
+      "train_loss": 0.8465367740706504,
+      "validation_accuracy": 0.7836890091173229,
+      "validation_loss": 0.7858705255451619
+    },
+    {
+      "device": "cuda",
+      "epoch": 11,
+      "epoch_seconds": 19.002787022851408,
+      "train_loss": 0.8225657940227027,
+      "validation_accuracy": 0.7939084260094179,
+      "validation_loss": 0.7724618607987002
+    },
+    {
+      "device": "cuda",
+      "epoch": 12,
+      "epoch_seconds": 20.095539646223187,
+      "train_loss": 0.7893171033403678,
+      "validation_accuracy": 0.7832882476705741,
+      "validation_loss": 0.7836639974637662
+    },
+    {
+      "device": "cuda",
+      "epoch": 13,
+      "epoch_seconds": 19.90643681306392,
+      "train_loss": 0.7646372056835807,
+      "validation_accuracy": 0.8026249874762048,
+      "validation_loss": 0.719861212854705
+    },
+    {
+      "device": "cuda",
+      "epoch": 14,
+      "epoch_seconds": 20.322163105010986,
+      "train_loss": 0.7545883140847449,
+      "validation_accuracy": 0.7989179440937781,
+      "validation_loss": 0.7121399456373664
+    },
+    {
+      "device": "cuda",
+      "epoch": 15,
+      "epoch_seconds": 21.848701091017574,
+      "train_loss": 0.7280734611527326,
+      "validation_accuracy": 0.8007213706041478,
+      "validation_loss": 0.7266684716210768
+    },
+    {
+      "device": "cuda",
+      "epoch": 16,
+      "epoch_seconds": 20.285869536921382,
+      "train_loss": 0.7159547016593463,
+      "validation_accuracy": 0.8065324115820058,
+      "validation_loss": 0.6940328277413849
+    },
+    {
+      "device": "cuda",
+      "epoch": 17,
+      "epoch_seconds": 19.745528225786984,
+      "train_loss": 0.6981579342519636,
+      "validation_accuracy": 0.8192565875162809,
+      "validation_loss": 0.6481571427648429
+    },
+    {
+      "device": "cuda",
+      "epoch": 18,
+      "epoch_seconds": 20.555334246717393,
+      "train_loss": 0.6927013510611959,
+      "validation_accuracy": 0.8152489730487927,
+      "validation_loss": 0.6629126640476191
+    },
+    {
+      "device": "cuda",
+      "epoch": 19,
+      "epoch_seconds": 18.736155134625733,
+      "train_loss": 0.6718527346727553,
+      "validation_accuracy": 0.8184550646227833,
+      "validation_loss": 0.6522510481861906
+    },
+    {
+      "device": "cuda",
+      "epoch": 20,
+      "epoch_seconds": 19.10154535807669,
+      "train_loss": 0.6622633781199923,
+      "validation_accuracy": 0.8281735297064422,
+      "validation_loss": 0.6270981265558364
+    },
+    {
+      "device": "cuda",
+      "epoch": 21,
+      "epoch_seconds": 19.996782680042088,
+      "train_loss": 0.6536028235432406,
+      "validation_accuracy": 0.8293758140466887,
+      "validation_loss": 0.61725106074258
+    },
+    {
+      "device": "cuda",
+      "epoch": 22,
+      "epoch_seconds": 20.54354260629043,
+      "train_loss": 0.6441952249922687,
+      "validation_accuracy": 0.8170523995591624,
+      "validation_loss": 0.6603803845597775
+    },
+    {
+      "device": "cuda",
+      "epoch": 23,
+      "epoch_seconds": 19.921279054135084,
+      "train_loss": 0.6377360012806026,
+      "validation_accuracy": 0.8218615369201483,
+      "validation_loss": 0.6423262976749712
+    },
+    {
+      "device": "cuda",
+      "epoch": 24,
+      "epoch_seconds": 20.165149602107704,
+      "train_loss": 0.6236279046608696,
+      "validation_accuracy": 0.826570483919447,
+      "validation_loss": 0.6359795360679367
+    },
+    {
+      "device": "cuda",
+      "epoch": 25,
+      "epoch_seconds": 20.94988313410431,
+      "train_loss": 0.6196219419063956,
+      "validation_accuracy": 0.8274721971746318,
+      "validation_loss": 0.6277814452648283
+    },
+    {
+      "device": "cuda",
+      "epoch": 26,
+      "epoch_seconds": 20.161001534201205,
+      "train_loss": 0.6195050593466752,
+      "validation_accuracy": 0.841198276725779,
+      "validation_loss": 0.5708826560407276
+    },
+    {
+      "device": "cuda",
+      "epoch": 27,
+      "epoch_seconds": 20.010449847206473,
+      "train_loss": 0.6120123958440958,
+      "validation_accuracy": 0.8176535417292856,
+      "validation_loss": 0.6663180035999454
+    },
+    {
+      "device": "cuda",
+      "epoch": 28,
+      "epoch_seconds": 20.639187438879162,
+      "train_loss": 0.6006829010185982,
+      "validation_accuracy": 0.8289750525999399,
+      "validation_loss": 0.601252736216759
+    },
+    {
+      "device": "cuda",
+      "epoch": 29,
+      "epoch_seconds": 20.6846319232136,
+      "train_loss": 0.6112062706911976,
+      "validation_accuracy": 0.8279731489830678,
+      "validation_loss": 0.6223796675978819
+    },
+    {
+      "device": "cuda",
+      "epoch": 30,
+      "epoch_seconds": 19.751537336967885,
+      "train_loss": 0.5921567741366498,
+      "validation_accuracy": 0.8363891393647931,
+      "validation_loss": 0.6009763155530777
+    }
+  ],
+  "prepared_metadata_sha256": "3f7c5e7cf9ad0bc8ff19810c1e4a15d6e9e612aa5d4f76380308e62c07c40353",
+  "requested_epochs": 30,
+  "runtime_phases": [
+    {
+      "device": "cpu",
+      "duration_seconds": 1408.9782049879432,
+      "execution": "torchscript",
+      "first_epoch": 1,
+      "last_epoch": 8
+    },
+    {
+      "batch_padding": "zeros, excluded from loss",
+      "device": "cuda",
+      "device_name": "NVIDIA GeForce RTX 3050",
+      "duration_seconds": 539.6970652351156,
+      "execution": "torch.compile reduce-overhead",
+      "first_epoch": 9,
+      "last_epoch": 30,
+      "precision": "float32",
+      "tf32": false,
+      "torch_version": "2.8.0+cu128",
+      "trainer_sha256": "cfe9238e8889f1b57b8c5061e46c977163b42a06caa86ed5c238bd3fde82fc5e"
+    }
+  ],
+  "schema_version": 1,
+  "seed": 11,
+  "selection": "highest validation accuracy, then lowest validation cross-entropy",
+  "training_joules": null,
+  "weights_sha256": "9246ee1d809bf685d3b0a3c17a6fcf24141938fbb6f6929a56ac906fa9cb6883"
+}

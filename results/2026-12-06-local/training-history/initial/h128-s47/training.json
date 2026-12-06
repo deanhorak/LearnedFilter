@@ -1,0 +1,288 @@
+{
+  "best_epoch": 22,
+  "config": {
+    "decision": {
+      "accuracy_bootstrap_unit": "speaker",
+      "accuracy_loss_upper_95_bound": 0.01,
+      "energy_bootstrap_unit": "paired_run_block",
+      "gross_paced_energy_ratio_upper_95_bound": 0.8,
+      "p99_frame_seconds": 0.01,
+      "require_all_training_seeds": true
+    },
+    "experiment": "speech_commands_v0.02_35_class",
+    "measurement": {
+      "clip_period_seconds": 1.0,
+      "energy_boundary": "tower_ac_input_excluding_display",
+      "first_frame_available_seconds": 0.025,
+      "frame_hop_seconds": 0.01,
+      "minimum_paired_blocks": 10,
+      "minimum_run_seconds": 180,
+      "primary_mode": "paced",
+      "secondary_mode": "fast"
+    },
+    "model": {
+      "classes": 35,
+      "hidden_sizes": [
+        64,
+        128
+      ],
+      "input_features": 40,
+      "leak": 0.5,
+      "precision": "float32",
+      "threads": 1
+    },
+    "schema_version": 1,
+    "stress": {
+      "attenuation_gain": 0.25,
+      "noise_seed": 20261206,
+      "noise_snr_db": 10.0
+    },
+    "thresholds": {
+      "constant_channel_scale": 1.0,
+      "lambdas": [
+        0.0,
+        0.05,
+        0.1,
+        0.2,
+        0.4
+      ],
+      "scale_split": "train"
+    },
+    "training": {
+      "batch_size": 64,
+      "early_stopping_patience": 5,
+      "gradient_norm_clip": 1.0,
+      "learning_rate": 0.001,
+      "max_epochs": 30,
+      "optimizer": "Adam",
+      "seeds": [
+        11,
+        23,
+        47
+      ]
+    }
+  },
+  "duration_seconds": 4717.2220506030135,
+  "energy_status": "not measured",
+  "environment": {
+    "affinity": [
+      11
+    ],
+    "git_dirty": true,
+    "git_revision": "2ba73b990ceb7af1d895bdccc6738e12423eddd6",
+    "lscpu": "{\n   \"lscpu\": [\n      {\n         \"field\": \"Architecture:\",\n         \"data\": \"x86_64\"\n      },{\n         \"field\": \"CPU op-mode(s):\",\n         \"data\": \"32-bit, 64-bit\"\n      },{\n         \"field\": \"Address sizes:\",\n         \"data\": \"46 bits physical, 48 bits virtual\"\n      },{\n         \"field\": \"Byte Order:\",\n         \"data\": \"Little Endian\"\n      },{\n         \"field\": \"CPU(s):\",\n         \"data\": \"24\"\n      },{\n         \"field\": \"On-line CPU(s) list:\",\n         \"data\": \"0-23\"\n      },{\n         \"field\": \"Vendor ID:\",\n         \"data\": \"GenuineIntel\"\n      },{\n         \"field\": \"Model name:\",\n         \"data\": \"Intel(R) Xeon(R) CPU E5-2695 v2 @ 2.40GHz\"\n      },{\n         \"field\": \"CPU family:\",\n         \"data\": \"6\"\n      },{\n         \"field\": \"Model:\",\n         \"data\": \"62\"\n      },{\n         \"field\": \"Thread(s) per core:\",\n         \"data\": \"2\"\n      },{\n         \"field\": \"Core(s) per socket:\",\n         \"data\": \"12\"\n      },{\n         \"field\": \"Socket(s):\",\n         \"data\": \"1\"\n      },{\n         \"field\": \"Stepping:\",\n         \"data\": \"4\"\n      },{\n         \"field\": \"CPU(s) scaling MHz:\",\n         \"data\": \"87%\"\n      },{\n         \"field\": \"CPU max MHz:\",\n         \"data\": \"3200.0000\"\n      },{\n         \"field\": \"CPU min MHz:\",\n         \"data\": \"1200.0000\"\n      },{\n         \"field\": \"BogoMIPS:\",\n         \"data\": \"4788.83\"\n      },{\n         \"field\": \"Flags:\",\n         \"data\": \"fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts acpi mmx fxsr sse sse2 ss ht tm pbe syscall nx pdpe1gb rdtscp lm constant_tsc arch_perfmon pebs bts rep_good nopl xtopology nonstop_tsc cpuid aperfmperf pni pclmulqdq dtes64 monitor ds_cpl vmx smx est tm2 ssse3 cx16 xtpr pdcm pcid dca sse4_1 sse4_2 x2apic popcnt tsc_deadline_timer aes xsave avx f16c rdrand lahf_lm cpuid_fault epb pti ssbd ibrs ibpb stibp tpr_shadow flexpriority ept vpid fsgsbase smep erms xsaveopt dtherm ida arat pln pts vnmi md_clear flush_l1d ibpb_exit_to_user\"\n      },{\n         \"field\": \"Virtualization:\",\n         \"data\": \"VT-x\"\n      },{\n         \"field\": \"L1d cache:\",\n         \"data\": \"384 KiB (12 instances)\"\n      },{\n         \"field\": \"L1i cache:\",\n         \"data\": \"384 KiB (12 instances)\"\n      },{\n         \"field\": \"L2 cache:\",\n         \"data\": \"3 MiB (12 instances)\"\n      },{\n         \"field\": \"L3 cache:\",\n         \"data\": \"30 MiB (1 instance)\"\n      },{\n         \"field\": \"NUMA node(s):\",\n         \"data\": \"1\"\n      },{\n         \"field\": \"NUMA node0 CPU(s):\",\n         \"data\": \"0-23\"\n      },{\n         \"field\": \"Vulnerability Gather data sampling:\",\n         \"data\": \"Not affected\"\n      },{\n         \"field\": \"Vulnerability Indirect target selection:\",\n         \"data\": \"Not affected\"\n      },{\n         \"field\": \"Vulnerability Itlb multihit:\",\n         \"data\": \"KVM: Mitigation: VMX disabled\"\n      },{\n         \"field\": \"Vulnerability L1tf:\",\n         \"data\": \"Mitigation; PTE Inversion; VMX conditional cache flushes, SMT vulnerable\"\n      },{\n         \"field\": \"Vulnerability Mds:\",\n         \"data\": \"Mitigation; Clear CPU buffers; SMT vulnerable\"\n      },{\n         \"field\": \"Vulnerability Meltdown:\",\n         \"data\": \"Mitigation; PTI\"\n      },{\n         \"field\": \"Vulnerability Mmio stale data:\",\n         \"data\": \"Unknown: No mitigations\"\n      },{\n         \"field\": \"Vulnerability Reg file data sampling:\",\n         \"data\": \"Not affected\"\n      },{\n         \"field\": \"Vulnerability Retbleed:\",\n         \"data\": \"Not affected\"\n      },{\n         \"field\": \"Vulnerability Spec rstack overflow:\",\n         \"data\": \"Not affected\"\n      },{\n         \"field\": \"Vulnerability Spec store bypass:\",\n         \"data\": \"Mitigation; Speculative Store Bypass disabled via prctl\"\n      },{\n         \"field\": \"Vulnerability Spectre v1:\",\n         \"data\": \"Mitigation; usercopy/swapgs barriers and __user pointer sanitization\"\n      },{\n         \"field\": \"Vulnerability Spectre v2:\",\n         \"data\": \"Mitigation; Retpolines; IBPB conditional; IBRS_FW; STIBP conditional; RSB filling; PBRSB-eIBRS Not affected; BHI Not affected\"\n      },{\n         \"field\": \"Vulnerability Srbds:\",\n         \"data\": \"Not affected\"\n      },{\n         \"field\": \"Vulnerability Tsa:\",\n         \"data\": \"Not affected\"\n      },{\n         \"field\": \"Vulnerability Tsx async abort:\",\n         \"data\": \"Not affected\"\n      },{\n         \"field\": \"Vulnerability Vmscape:\",\n         \"data\": \"Mitigation; IBPB before exit to userspace\"\n      }\n   ]\n}\n",
+    "numpy_version": "1.26.4",
+    "packages": {
+      "learnedfilter": "0.1.0",
+      "numpy": "1.26.4",
+      "torch": "2.8.0"
+    },
+    "platform": "Linux-6.8.0-147-generic-x86_64-with-glibc2.39",
+    "python": "3.11.5 (main, Sep 11 2023, 13:54:46) [GCC 11.2.0]",
+    "thread_settings": {
+      "MKL_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1"
+    }
+  },
+  "frontend_sha256": "8e5c2e184755cad64e79a6e037d158e18e4e2ed55ed89ebab8599bf733b705d5",
+  "hidden": 128,
+  "history": [
+    {
+      "epoch": 1,
+      "epoch_seconds": 174.46727719670162,
+      "train_loss": 3.1659965033117707,
+      "validation_accuracy": 0.1301472798316802,
+      "validation_loss": 3.0203413561773305
+    },
+    {
+      "epoch": 2,
+      "epoch_seconds": 166.66649034293368,
+      "train_loss": 2.945586536886719,
+      "validation_accuracy": 0.16671676184751028,
+      "validation_loss": 2.8507674295287635
+    },
+    {
+      "epoch": 3,
+      "epoch_seconds": 177.99844969715923,
+      "train_loss": 2.830043444818333,
+      "validation_accuracy": 0.19787596433223123,
+      "validation_loss": 2.753964521664917
+    },
+    {
+      "epoch": 4,
+      "epoch_seconds": 167.11843563988805,
+      "train_loss": 2.7881222823768774,
+      "validation_accuracy": 0.19987977156597536,
+      "validation_loss": 2.707449377568448
+    },
+    {
+      "epoch": 5,
+      "epoch_seconds": 170.30129989609122,
+      "train_loss": 2.7812701758466343,
+      "validation_accuracy": 0.20839595230938784,
+      "validation_loss": 2.708342569742183
+    },
+    {
+      "epoch": 6,
+      "epoch_seconds": 167.46417107712477,
+      "train_loss": 2.7664490155667996,
+      "validation_accuracy": 0.18665464382326422,
+      "validation_loss": 2.700697346854432
+    },
+    {
+      "epoch": 7,
+      "epoch_seconds": 170.7630145791918,
+      "train_loss": 2.7025207500118977,
+      "validation_accuracy": 0.2186153692014828,
+      "validation_loss": 2.6014949387532296
+    },
+    {
+      "epoch": 8,
+      "epoch_seconds": 169.6606996031478,
+      "train_loss": 2.6532564112963155,
+      "validation_accuracy": 0.23143973549744515,
+      "validation_loss": 2.6265838064754217
+    },
+    {
+      "epoch": 9,
+      "epoch_seconds": 168.71384985605255,
+      "train_loss": 2.617711963348161,
+      "validation_accuracy": 0.2462679090271516,
+      "validation_loss": 2.510782230164314
+    },
+    {
+      "epoch": 10,
+      "epoch_seconds": 169.48807502910495,
+      "train_loss": 2.572581901373031,
+      "validation_accuracy": 0.23184049694419398,
+      "validation_loss": 2.594250633128718
+    },
+    {
+      "epoch": 11,
+      "epoch_seconds": 168.46977688604966,
+      "train_loss": 2.587947797198071,
+      "validation_accuracy": 0.21741308486123634,
+      "validation_loss": 2.65792860541455
+    },
+    {
+      "epoch": 12,
+      "epoch_seconds": 168.73782496061176,
+      "train_loss": 2.5385493717139873,
+      "validation_accuracy": 0.25448351868550245,
+      "validation_loss": 2.472259098226304
+    },
+    {
+      "epoch": 13,
+      "epoch_seconds": 172.23913314612582,
+      "train_loss": 2.5005865334753516,
+      "validation_accuracy": 0.26099589219517083,
+      "validation_loss": 2.494746231624304
+    },
+    {
+      "epoch": 14,
+      "epoch_seconds": 166.2462626909837,
+      "train_loss": 2.5020510571616943,
+      "validation_accuracy": 0.2695120729385833,
+      "validation_loss": 2.4226361974519928
+    },
+    {
+      "epoch": 15,
+      "epoch_seconds": 160.46300724800676,
+      "train_loss": 2.473670740387668,
+      "validation_accuracy": 0.27091473800220417,
+      "validation_loss": 2.4170121555397164
+    },
+    {
+      "epoch": 16,
+      "epoch_seconds": 165.05695139011368,
+      "train_loss": 2.553426962830188,
+      "validation_accuracy": 0.23815248973048792,
+      "validation_loss": 2.53367184928586
+    },
+    {
+      "epoch": 17,
+      "epoch_seconds": 182.568019147031,
+      "train_loss": 2.4945708500516015,
+      "validation_accuracy": 0.2777276825969342,
+      "validation_loss": 2.3888001807430395
+    },
+    {
+      "epoch": 18,
+      "epoch_seconds": 188.3594855987467,
+      "train_loss": 2.45769049018534,
+      "validation_accuracy": 0.26861035968339847,
+      "validation_loss": 2.4294908271501376
+    },
+    {
+      "epoch": 19,
+      "epoch_seconds": 187.29102567303926,
+      "train_loss": 2.4471041848961517,
+      "validation_accuracy": 0.2733193066826971,
+      "validation_loss": 2.4126578268432963
+    },
+    {
+      "epoch": 20,
+      "epoch_seconds": 189.66458612214774,
+      "train_loss": 2.4645187698945974,
+      "validation_accuracy": 0.25428313796212804,
+      "validation_loss": 2.5354271510741166
+    },
+    {
+      "epoch": 21,
+      "epoch_seconds": 194.4200690970756,
+      "train_loss": 2.520132742071079,
+      "validation_accuracy": 0.23975553551748321,
+      "validation_loss": 2.6162789803613773
+    },
+    {
+      "epoch": 22,
+      "epoch_seconds": 197.62970416108146,
+      "train_loss": 2.480418852627402,
+      "validation_accuracy": 0.2964632802324416,
+      "validation_loss": 2.362542327653548
+    },
+    {
+      "epoch": 23,
+      "epoch_seconds": 192.73151346296072,
+      "train_loss": 2.483987299655753,
+      "validation_accuracy": 0.23544734996493338,
+      "validation_loss": 2.544323072203199
+    },
+    {
+      "epoch": 24,
+      "epoch_seconds": 170.24266268033534,
+      "train_loss": 2.448605599903076,
+      "validation_accuracy": 0.2795311091073039,
+      "validation_loss": 2.395112632821311
+    },
+    {
+      "epoch": 25,
+      "epoch_seconds": 167.02444669278339,
+      "train_loss": 2.4612034966786793,
+      "validation_accuracy": 0.2565875162809338,
+      "validation_loss": 2.4736970417868123
+    },
+    {
+      "epoch": 26,
+      "epoch_seconds": 171.17134898807853,
+      "train_loss": 2.4457487466641794,
+      "validation_accuracy": 0.28163510670273517,
+      "validation_loss": 2.3909875381424053
+    },
+    {
+      "epoch": 27,
+      "epoch_seconds": 171.8918835944496,
+      "train_loss": 2.456591364678203,
+      "validation_accuracy": 0.25628694519587214,
+      "validation_loss": 2.49914683670764
+    }
+  ],
+  "prepared_metadata_sha256": "3f7c5e7cf9ad0bc8ff19810c1e4a15d6e9e612aa5d4f76380308e62c07c40353",
+  "requested_epochs": 30,
+  "schema_version": 1,
+  "seed": 47,
+  "selection": "highest validation accuracy, then lowest validation cross-entropy",
+  "training_joules": null,
+  "weights_sha256": "52a86b1b39f37106dce974e159e58d4f07aecd7bee38c13cddd2559dd06a63eb"
+}

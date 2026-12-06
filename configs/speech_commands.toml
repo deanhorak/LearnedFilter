@@ -26,7 +26,7 @@ scale_split = "train"
 constant_channel_scale = 1.0
 # No guessed crossover: native-kernel measurement on validation must choose it.
 
-# The following sections are protocol declarations, not implemented benchmark commands.
+# Protocol declarations; native measurement commands take explicit corresponding options.
 [measurement]
 primary_mode = "paced"
 secondary_mode = "fast"

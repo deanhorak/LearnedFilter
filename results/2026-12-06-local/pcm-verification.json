@@ -1,0 +1,59 @@
+{
+  "corpus": {
+    "clips": 11005,
+    "clips_metadata_sha256": "2bb6527060362dc4eb5cbadc475ce248dddc0aa1f89d9c3470e2317a2c965781",
+    "content": "resident_pcm",
+    "format": "LFCORP01",
+    "manifest_sha256": "dc3f2af2e9b4ceaf00139d85cdfcb63591176060424709d485a73ae8d2a13b65",
+    "prepared_metadata_sha256": "3f7c5e7cf9ad0bc8ff19810c1e4a15d6e9e612aa5d4f76380308e62c07c40353",
+    "sha256": "e10c74514dafd0c5255cc35135fd91db4c2dff52f211101c7f7c45628db10b3e",
+    "split": "test"
+  },
+  "frozen_selection_sha256": "b170ffde5a6ccba0b9d005b7862bf17e4ad976d6c8438bfa2a7b8c5a468e08a0",
+  "local_evaluation_workers": 3,
+  "records": [
+    {
+      "clips": 11005,
+      "feature_pcm_prediction_disagreements": 0,
+      "id": "h128-s11-dense-0",
+      "native_pcm_accuracy": 0.8939572921399364,
+      "native_pcm_predictions_sha256": "2d08428ae4600b3f4c0d9315efc0f5328468242c0f2204af308b87a97db9e12b"
+    },
+    {
+      "clips": 11005,
+      "feature_pcm_prediction_disagreements": 0,
+      "id": "h128-s11-sparse-0.1",
+      "native_pcm_accuracy": 0.893866424352567,
+      "native_pcm_predictions_sha256": "604e73ff673fbfaabbd791188e831d9a1dfb6aed6163e874dfb7052c2b48f032"
+    },
+    {
+      "clips": 11005,
+      "feature_pcm_prediction_disagreements": 0,
+      "id": "h128-s23-dense-0",
+      "native_pcm_accuracy": 0.8955929123125852,
+      "native_pcm_predictions_sha256": "fd84ea1bdc5cbd49e0ceab29aae6589b5958ac71cbf2c068f70413d599cca05b"
+    },
+    {
+      "clips": 11005,
+      "feature_pcm_prediction_disagreements": 0,
+      "id": "h128-s23-sparse-0.1",
+      "native_pcm_accuracy": 0.893866424352567,
+      "native_pcm_predictions_sha256": "7422daad65b36a2495ad883787c5aca473e1be9edaf9aff69fc264076218a676"
+    },
+    {
+      "clips": 11005,
+      "feature_pcm_prediction_disagreements": 0,
+      "id": "h128-s47-dense-0",
+      "native_pcm_accuracy": 0.9028623353021354,
+      "native_pcm_predictions_sha256": "f041e42b46e0424ad7528c4ab3912959adc0ac1854865815f3480bd831beade8"
+    },
+    {
+      "clips": 11005,
+      "feature_pcm_prediction_disagreements": 0,
+      "id": "h128-s47-sparse-0.1",
+      "native_pcm_accuracy": 0.9024079963652885,
+      "native_pcm_predictions_sha256": "c33652050d3978715416f9dd6b407c5a4a8a3b7c78bb4c6cd7f053a2c458d195"
+    }
+  ],
+  "scope": "All held-out clips, complete native frontend plus recurrence; dense and validation-selected primary sparse settings only. No retuning."
+}

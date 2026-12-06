@@ -1,0 +1,12 @@
+{
+  "corpus_sha256": "b0e1d0869f41f078d76f016fa1bafd34241b4d114defd18b6294b77ab258c9ce",
+  "frames": 8314614,
+  "implementation": "native C++ dense training traces",
+  "native_executable_sha256": "6788e9f7cd4e3c266f385abbf2eb3e0af7c303632b9fe2926b1cb8afcf17e285",
+  "prepared_metadata_sha256": "3f7c5e7cf9ad0bc8ff19810c1e4a15d6e9e612aa5d4f76380308e62c07c40353",
+  "scales_sha256": "0382dfa51bcea9fc0de5a79a6f612c845da9d48d43037b6f986013ab09463919",
+  "schema_version": 1,
+  "split": "train",
+  "standard_deviation": "population Welford double; constant channels use 1",
+  "weights_sha256": "e0f87b420c4541f75ca96ecbae7bb2e984602ad7563e4b0736419bbe6aa2ebad"
+}

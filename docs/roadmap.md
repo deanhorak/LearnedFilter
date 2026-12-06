@@ -1,71 +1,48 @@
-# Staged implementation plan
+# Experiment status and next work
 
-The repository is prepared to implement and test the experiment. It does not yet
-contain a completed experimental campaign. Status below distinguishes working
-code from empirical evidence still to collect.
+The first local 35-word speech experiment is complete. Its
+[report](../results/2026-12-06-local/README.md) establishes clean-speech recognition
+and accuracy preservation while omitting about 60% of coordinate updates.
+Electrical optimization is an optional later study; power hooks remain in the code.
 
-| Milestone | Status | Completion criterion |
+| Work | Status | Evidence or next step |
 | --- | --- | --- |
-| M0: reproducible foundation | Implemented and locally tested | C++ library/CLI, offline package, audited data path, config, CI, invariant/oracle tests |
-| M1: fit and inspect activity | Tools implemented; full-data run pending | Six dense fits (two widths x three seeds), training-only scales, validation traces and accuracy/activity curves |
-| M2: optimize native execution | Initial C++/CBLAS paths implemented; profiling pending | Forced 0-100% activity sweep, natural trace measurements, detection/dispatch costs, validation-frozen crossover |
-| M3: eligible baselines | Pending except recurrent FP32 | Summary-linear, causal DS-TCNN, small dense/INT8 paths with fair budgets and native execution |
-| M4: measurement harness | Pending | Resident-PCM paced/fast replay, absolute timestamps, stage/latency logs, power adapters, paired randomized blocks |
-| M5: locked evaluation | Pending | Frozen manifest, speaker/block resampling, quality/energy/timing decision for each seed, all artifacts |
-| M6: extensions | Deferred | Second CPU if justified; optional LIF arm and separate language-transfer study |
+| Dataset and frontend | Complete | Original archive and every clip audited; official speaker-disjoint splits; training-only normalization; native/Python frontend parity |
+| Native runtime | Implemented and tested | Leaky and shared-affine gated recurrence, mean/final readout, dense/accepted/sparse/hybrid execution, preallocated state and clip resets |
+| Conventional controls | Fitted | Three seeds each for feature-summary linear and compact causal CNN, with native inference |
+| Recurrent learning | Complete | Final-frame H128 FastGRNN selected on validation; all 19 completed fits and three aborted setup attempts retained |
+| Held-out recognition | Complete; clean criterion passed for all seeds | 39 clean and 78 stress evaluations; sparse clean accuracy 89.39–90.24%; worst upper 95% loss bound 0.333 percentage points |
+| Full native audio path | Verified | Dense and primary sparse labels match feature-corpus labels on all 11,005 clips for all three seeds |
+| Noise robustness | Inadequate | Sparse accuracy 56.37–66.19% at 10 dB expected SNR; the one-point preservation bound fails for every seed under noise |
+| Fitted-model numerical fidelity | Strict gate failed; discrepancy documented | FP32 sparse accumulation exceeds the original 1e-5 absolute tolerance; rebuilding every eight frames reduces drift but does not pass |
+| Measurement hooks | Implemented | Resident PCM, paced/fast replay, stage timing, activity sweeps, paired blocks and qualified local RAPL adapter |
+| Electrical efficiency | Deferred | No wall meter; no machine-power objective or energy-savings conclusion in this study |
+| Continuous adaptation | Deferred | Separate training is accepted for the first experiment; deployment-time plasticity needs its own stability and forgetting tests |
 
-## Immediate next work
+The [recognition plan](../results/2026-12-06-local/RECOGNITION_PLAN.md) defines the
+current decision rules. The [local campaign guide](local-campaign.md) gives the
+commands. Preserve unsuccessful fits and total search costs alongside successful
+models. Do not use held-out scores to choose the architecture or thresholds.
 
-1. Obtain and audit the full dataset, reserve disk space, and record the target
-   CPU/cache/ISA and inference thread affinity.
-2. Run the dense 64/128 x 11/23/47 training matrix. Capture training energy if a
-   meter is available; leave it missing rather than estimate it from runtime.
-3. Calibrate on training traces; plot validation accuracy and accepted-coordinate
-   histograms at the five declared thresholds. Verify real-clip zero-threshold
-   parity in C++ as well as Python.
-4. If quality-preserving thresholds still activate nearly every coordinate,
-   report that result before investing in sparse SIMD work.
-5. Build the native controlled-activity/trace microbenchmark. Compare the current
-   compiler-vectorized column loop with CBLAS and any proposed SIMD specialization.
-   Include detection in hybrid costs. Never transfer a guessed crossover between
-   CPUs, layouts, build flags or precisions.
+## Follow-on experiments
 
-## Baseline and harness implementation tasks
+- Test noise augmentation and threshold-aware training using fresh validation
+  decisions and a new held-out evaluation. Charge extra training costs and compare
+  against the same dense weights. The published test set has already been inspected.
+- Study controlled online plasticity with an explicit learning signal, adaptation
+  schedule, stability criterion and retained-speaker evaluation. The river analogy
+  motivates this direction; the present supervised fit does not establish it.
+- Resolve any fitted-weight FP64 tolerance failures before making timing claims.
+  Compare compensated or higher-precision accumulators and periodic rebuilds,
+  preserving accepted values and accounting for their costs.
+- Measure native crossover and end-to-end latency only after background training
+  stops. An optimized dense baseline and actual measurements are required for a
+  speed claim. Activity reduction alone is insufficient.
+- Add a supported INT8 backend, with training-only calibration and conversion
+  costs, before claiming the cheapest inference implementation.
+- Use a calibrated integrating wall meter only if a future study explicitly asks
+  about tower energy. Package telemetry remains a separate, qualified signal.
 
-- Summary baseline: train linear logits on time mean and population SD of the
-  shared features; native streaming accumulators and final readout.
-- CNN: select a compact causal depthwise-separable topology using a recorded
-  validation allowance; implement streaming buffers, pooling and native kernels.
-- INT8: select a supported backend and document calibration from training only,
-  scales, saturation and conversion costs. Treat any unavailable backend as a
-  reported limitation, not an invisible omitted competitor.
-- Harness: predecode and retain identical clips, warm up, use absolute steady-clock
-  timestamps for paced replay, include wakeup delay, record final-readout timing,
-  count overruns, and implement fast replay as a distinct mode.
-- Meter adapter: retain raw readings and calibration, use integrating wall energy,
-  align start/end and clip counts, support idle records, and add optional Linux
-  RAPL domain/rollover handling without substituting it for wall energy.
-- Analysis: paired speaker bootstrap, paired-block ratio bootstrap, per-seed gates,
-  separate systematic-meter uncertainty, per-class stress errors and break-even
-  calculations. Lock all choices before test evaluation.
-
-## Decisions to record before the measured campaign
-
-The exact target PC, wall meter/interface, operating conditions, core affinity,
-baseline tuning allowances, CNN topology, INT8 backend, warmup stability rule,
-confidence-bound construction and noisy-copy definition are still open. These do
-not prevent preparing or testing the project. Record them in the run plan when
-hardware and baseline implementations are available.
-
-## Deferred scientific arms
-
-LIF: same mel inputs; specify signed change encoding, leak, reset, threshold,
-substeps, surrogate-gradient training and readout. Compare clock/event execution
-of identical trained dynamics and include encoding/fan-out costs.
-
-Language: a separate versioned, document-disjoint open corpus; learned byte
-embeddings, 256-way next-byte readout, score every byte, reset at document
-boundaries. Compare smoothed byte n-gram, recurrent dense/incremental and a compact
-causal Transformer with KV cache under matched exposure. Report bits/byte, J/byte
-and p99 latency by context length; predeclare a margin such as 0.02 bits/byte.
-Add a separate long-range retrieval test. Speech results do not establish this arm.
+LIF dynamics and byte-level language modeling remain separate scientific arms.
+Speech classification does not establish either. Each needs a versioned workload,
+matched comparators, frozen validation choices and its own held-out evaluation.

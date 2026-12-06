@@ -1,0 +1,29 @@
+{
+  "absolute_tolerance": 1e-05,
+  "audit_sha256": "2825ef812f0c12a9b8acfcd8e5cad96ed6bb2b17ecbe33ff82a92300c43fac03",
+  "modes": {
+    "accepted": {
+      "max_invariant_error": 4.029543195116503e-06,
+      "max_logit_error": 1.0425827223770057e-05,
+      "max_state_error": 6.852053805732339e-06
+    },
+    "dense": {
+      "max_invariant_error": 0.0,
+      "max_logit_error": 1.0425827223770057e-05,
+      "max_state_error": 6.852053805732339e-06
+    },
+    "hybrid": {
+      "max_invariant_error": 4.029543195116503e-06,
+      "max_logit_error": 1.0425827223770057e-05,
+      "max_state_error": 6.852053805732339e-06
+    },
+    "sparse": {
+      "max_invariant_error": 0.00028742803483261525,
+      "max_logit_error": 0.00017652483384544837,
+      "max_state_error": 0.0001027858985962471
+    }
+  },
+  "native_executable_sha256": "6788e9f7cd4e3c266f385abbf2eb3e0af7c303632b9fe2926b1cb8afcf17e285",
+  "passed": false,
+  "prediction_disagreements": 0
+}

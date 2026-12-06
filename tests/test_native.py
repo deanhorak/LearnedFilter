@@ -19,9 +19,13 @@ pytestmark = pytest.mark.skipif(
 )
 
 
-@pytest.fixture
-def bundle(tmp_path):
+@pytest.fixture(params=["leaky_last", "leaky_mean", "fastgrnn_last", "fastgrnn_mean"])
+def bundle(tmp_path, request):
     weights = random_weights(hidden=16, classes=3)
+    weights.pooling = request.param.split("_")[1]
+    if request.param.startswith("fastgrnn"):
+        weights.gate_bias = np.linspace(0.9, 1.1, 16).astype(np.float32)
+        weights.zeta, weights.nu = 0.73, 0.018
     frontend = {
         "mean": np.linspace(-1, 1, 40).astype(np.float32),
         "scale": np.linspace(1, 2, 40).astype(np.float32),
@@ -91,3 +95,25 @@ def test_export_refuses_overwrite(bundle):
     weights, frontend, path = bundle
     with pytest.raises(FileExistsError):
         write_bundle(weights, frontend, np.ones(56, dtype=np.float32), Path(path))
+
+
+def test_cpp_returns_a_word_from_explicit_label_order(bundle, tmp_path):
+    _, _, model_path = bundle
+    path, labels = tmp_path / "clip.wav", tmp_path / "labels.txt"
+    with wave.open(str(path), "wb") as audio:
+        audio.setparams((1, 2, 16000, 16000, "NONE", "not compressed"))
+        audio.writeframes(np.zeros(16000, dtype="<i2").tobytes())
+    labels.write_text("yes\nno\nstop\n")
+    result = json.loads(
+        subprocess.check_output(
+            [NATIVE, "infer", str(model_path), str(path), "--labels", str(labels)], text=True
+        )
+    )
+    assert result["label"] == ["yes", "no", "stop"][result["label_index"]]
+    labels.write_text("yes\n")
+    result = subprocess.run(
+        [NATIVE, "infer", str(model_path), str(path), "--labels", str(labels)],
+        text=True,
+        capture_output=True,
+    )
+    assert result.returncode == 1 and "Label count" in result.stderr

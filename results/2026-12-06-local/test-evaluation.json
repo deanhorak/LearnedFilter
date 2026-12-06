@@ -1,0 +1,241 @@
+{
+  "corpus_sha256": "5b531e05c97bbf8b195cb267d1bd32b52ea234210a4a5b709335008ff6449416",
+  "frozen_selection_sha256": "b170ffde5a6ccba0b9d005b7862bf17e4ad976d6c8438bfa2a7b8c5a468e08a0",
+  "local_evaluation_workers": 6,
+  "results": [
+    {
+      "id": "h128-s11-dense-0",
+      "predictions_sha256": "2d08428ae4600b3f4c0d9315efc0f5328468242c0f2204af308b87a97db9e12b",
+      "prefix": "runs/recognition-20261206/h128-s11/test-dense-0",
+      "summary_sha256": "d7d225336875c4efec99f88570b0026f764c60f8e02315d58cb7b9e23766a8f4"
+    },
+    {
+      "id": "h128-s11-accepted-0",
+      "predictions_sha256": "2d08428ae4600b3f4c0d9315efc0f5328468242c0f2204af308b87a97db9e12b",
+      "prefix": "runs/recognition-20261206/h128-s11/test-accepted-0",
+      "summary_sha256": "16bbbf6532b15e4493d153df255c69e09d2204aba46abb3854cf041567883d2a"
+    },
+    {
+      "id": "h128-s11-accepted-0.05",
+      "predictions_sha256": "bdfe286f596bed14f87a94a9730d19977939fccac042c0ab0f746d6b30ae4508",
+      "prefix": "runs/recognition-20261206/h128-s11/test-accepted-0.05",
+      "summary_sha256": "d622dc4ded8fe6ca39bedfbd44864de79ff6a7027699b21d698957a61c829532"
+    },
+    {
+      "id": "h128-s11-accepted-0.1",
+      "predictions_sha256": "d89c8b714210f0102f0b44413445dbf1cc12b23487255f6329763ccb44304eef",
+      "prefix": "runs/recognition-20261206/h128-s11/test-accepted-0.1",
+      "summary_sha256": "109ac11e2ae527f41651f9864e9a258d34dc4afcb16c7be38a892bfc8a552c5b"
+    },
+    {
+      "id": "h128-s11-accepted-0.2",
+      "predictions_sha256": "aaba2fd09ca0b0625769e14dc82e4f730eb0a3c0f121dc74f7f014d82532e2bb",
+      "prefix": "runs/recognition-20261206/h128-s11/test-accepted-0.2",
+      "summary_sha256": "93303f51e195d926c06498c0b9996e1aa62ab83292179de6cb7580fecb5ddd21"
+    },
+    {
+      "id": "h128-s11-accepted-0.4",
+      "predictions_sha256": "367dbe76473f24bf7c3f5a6d3b0d782be9197cc7060eb18cb4aeaaa597314098",
+      "prefix": "runs/recognition-20261206/h128-s11/test-accepted-0.4",
+      "summary_sha256": "c399ada97b2e2fedf3db8958798b7c273d640429de03517f62f1059e763273f5"
+    },
+    {
+      "id": "h128-s11-sparse-0",
+      "predictions_sha256": "2d08428ae4600b3f4c0d9315efc0f5328468242c0f2204af308b87a97db9e12b",
+      "prefix": "runs/recognition-20261206/h128-s11/test-sparse-0",
+      "summary_sha256": "bf99baf05c76169be23aad6cf6456a03ef230ba781d01f4f5bcb85d924395e63"
+    },
+    {
+      "id": "h128-s11-sparse-0.05",
+      "predictions_sha256": "bdfe286f596bed14f87a94a9730d19977939fccac042c0ab0f746d6b30ae4508",
+      "prefix": "runs/recognition-20261206/h128-s11/test-sparse-0.05",
+      "summary_sha256": "dd0d6df3a9d058f129f6fa0690667c9e7616769642ceaf40d836d1e38a5c043d"
+    },
+    {
+      "id": "h128-s11-sparse-0.1",
+      "predictions_sha256": "604e73ff673fbfaabbd791188e831d9a1dfb6aed6163e874dfb7052c2b48f032",
+      "prefix": "runs/recognition-20261206/h128-s11/test-sparse-0.1",
+      "summary_sha256": "55b77cfcb72f85e70f3e1ec56c3cec1e3ddd58991c1a80bb345ac09e6a5b62a0"
+    },
+    {
+      "id": "h128-s11-sparse-0.2",
+      "predictions_sha256": "aaba2fd09ca0b0625769e14dc82e4f730eb0a3c0f121dc74f7f014d82532e2bb",
+      "prefix": "runs/recognition-20261206/h128-s11/test-sparse-0.2",
+      "summary_sha256": "5b7cef31740122cd676f04d3bd6d13d18de8371a6b787dae37d4476779686174"
+    },
+    {
+      "id": "h128-s11-sparse-0.4",
+      "predictions_sha256": "367dbe76473f24bf7c3f5a6d3b0d782be9197cc7060eb18cb4aeaaa597314098",
+      "prefix": "runs/recognition-20261206/h128-s11/test-sparse-0.4",
+      "summary_sha256": "58591526729969cf0878c40232046bc06fbe462b989fe3660d5f1ddeac004f05"
+    },
+    {
+      "id": "summary-s11-summary-0",
+      "predictions_sha256": "de1a0439e38d838ebd2e4aada7ee15620c9b9ec4d98591f3bd434fd6f065152e",
+      "prefix": "runs/recognition-20261206/summary-s11/test-summary-0",
+      "summary_sha256": "9d2406420e419ee0b543d28983fba439b52f8f7b963870b942b9d828b8fca96a"
+    },
+    {
+      "id": "cnn-s11-cnn-0",
+      "predictions_sha256": "d90a258ffc02e4d2ba28aceb351d331c3e49640ddf89586ad438aebae8e7086e",
+      "prefix": "runs/recognition-20261206/cnn-s11/test-cnn-0",
+      "summary_sha256": "d1859f65b4afef1f77952fd8f718eff0d76b712c19d94823a05f52dda01a5e48"
+    },
+    {
+      "id": "h128-s23-dense-0",
+      "predictions_sha256": "fd84ea1bdc5cbd49e0ceab29aae6589b5958ac71cbf2c068f70413d599cca05b",
+      "prefix": "runs/recognition-20261206/h128-s23/test-dense-0",
+      "summary_sha256": "80d5a26105b23b864666e456531883b3433d669b6ea6302d4d82ce935c505dca"
+    },
+    {
+      "id": "h128-s23-accepted-0",
+      "predictions_sha256": "fd84ea1bdc5cbd49e0ceab29aae6589b5958ac71cbf2c068f70413d599cca05b",
+      "prefix": "runs/recognition-20261206/h128-s23/test-accepted-0",
+      "summary_sha256": "849d554d7b35a78acc8bd6ad645adb2af4d0dc8f395e3542986fa5eda0738349"
+    },
+    {
+      "id": "h128-s23-accepted-0.05",
+      "predictions_sha256": "1e1404925fe239183d82b6333e1631c9023971a7f0d490d34f30923cc54c95d4",
+      "prefix": "runs/recognition-20261206/h128-s23/test-accepted-0.05",
+      "summary_sha256": "aeb0d9e63021728c94a2e9739e07a1ed6d3e009b02e83208df33305c523cbe34"
+    },
+    {
+      "id": "h128-s23-accepted-0.1",
+      "predictions_sha256": "c9c749a447d6ae1909c40eba81f8a9440e1ce85617f321e6232f05bc703e33ce",
+      "prefix": "runs/recognition-20261206/h128-s23/test-accepted-0.1",
+      "summary_sha256": "2db712af2166de580a83ab8c755c68ff2fa80b0e94ca856ddd5288f8290fba50"
+    },
+    {
+      "id": "h128-s23-accepted-0.2",
+      "predictions_sha256": "7b3bd4afbf9a913c1447fc79473bde613c65ccede34288a5eed25b880b0c8931",
+      "prefix": "runs/recognition-20261206/h128-s23/test-accepted-0.2",
+      "summary_sha256": "b6f0ad18f71408a5ea4d58bc0946a8475dc034c4e68efe425e9127ee70222fac"
+    },
+    {
+      "id": "h128-s23-accepted-0.4",
+      "predictions_sha256": "a074a001f1ec4a2d099497ebecb1d34090a9c710a658c302a162a9c71cba69f6",
+      "prefix": "runs/recognition-20261206/h128-s23/test-accepted-0.4",
+      "summary_sha256": "145fe6a8d0ee77bc86c6bb51b90ca96da0a18c9643b8c2f760d7254ebbc5f1a9"
+    },
+    {
+      "id": "h128-s23-sparse-0",
+      "predictions_sha256": "fd84ea1bdc5cbd49e0ceab29aae6589b5958ac71cbf2c068f70413d599cca05b",
+      "prefix": "runs/recognition-20261206/h128-s23/test-sparse-0",
+      "summary_sha256": "d089c6ffa0732ae7da4fd1d34512c1a51d01dbe452720d640572534698b4b11f"
+    },
+    {
+      "id": "h128-s23-sparse-0.05",
+      "predictions_sha256": "1e1404925fe239183d82b6333e1631c9023971a7f0d490d34f30923cc54c95d4",
+      "prefix": "runs/recognition-20261206/h128-s23/test-sparse-0.05",
+      "summary_sha256": "3eb7ffc49d3e2b8682ee00c14129ba13a173482d3d8f1c2aabdbb1168998c7f9"
+    },
+    {
+      "id": "h128-s23-sparse-0.1",
+      "predictions_sha256": "7422daad65b36a2495ad883787c5aca473e1be9edaf9aff69fc264076218a676",
+      "prefix": "runs/recognition-20261206/h128-s23/test-sparse-0.1",
+      "summary_sha256": "840e431b8148d3475f1b183c0e07b49e2e6d4410e4ddbeeb1318fe1a020a66b9"
+    },
+    {
+      "id": "h128-s23-sparse-0.2",
+      "predictions_sha256": "7b3bd4afbf9a913c1447fc79473bde613c65ccede34288a5eed25b880b0c8931",
+      "prefix": "runs/recognition-20261206/h128-s23/test-sparse-0.2",
+      "summary_sha256": "936d93e4b921ad6fe7a906b99533e154aad6da4dbe515ed8e2ea11216c8bbaef"
+    },
+    {
+      "id": "h128-s23-sparse-0.4",
+      "predictions_sha256": "5e690f08330a638a9251d49c24f1a01eb9d41b8abfa7ff41e3b9683bb681f520",
+      "prefix": "runs/recognition-20261206/h128-s23/test-sparse-0.4",
+      "summary_sha256": "0db9feb40430cde2feeec6b2721167eb0ad6c3d451b6a7a652487306f2a16b2c"
+    },
+    {
+      "id": "summary-s23-summary-0",
+      "predictions_sha256": "aa4a72fba3490a1e86bd65b1f2df97c3a4858cd5a4aad75e0bb1ec65f0269549",
+      "prefix": "runs/recognition-20261206/summary-s23/test-summary-0",
+      "summary_sha256": "06b4760f7847667e6118cf24688fce329b4a4b3b256f8a05332dcb2b434a210d"
+    },
+    {
+      "id": "cnn-s23-cnn-0",
+      "predictions_sha256": "27fada831018d2e74606e3f92b2eb892f893023acf04563eb8144cc519df7297",
+      "prefix": "runs/recognition-20261206/cnn-s23/test-cnn-0",
+      "summary_sha256": "ce34eab526723d0de24d469da5aa7ae8d74be24fc790f9f023fe8209a522183e"
+    },
+    {
+      "id": "h128-s47-dense-0",
+      "predictions_sha256": "f041e42b46e0424ad7528c4ab3912959adc0ac1854865815f3480bd831beade8",
+      "prefix": "runs/recognition-20261206/h128-s47/test-dense-0",
+      "summary_sha256": "f02ee049657ba32f5a6c5cd74e4bb83c1b5fe4ae8e766e34357ea63d8ec58fbf"
+    },
+    {
+      "id": "h128-s47-accepted-0",
+      "predictions_sha256": "f041e42b46e0424ad7528c4ab3912959adc0ac1854865815f3480bd831beade8",
+      "prefix": "runs/recognition-20261206/h128-s47/test-accepted-0",
+      "summary_sha256": "c37724edeee682b4cc9c7ddd46723d0682ad0ae92283a65712edb5e2868c603b"
+    },
+    {
+      "id": "h128-s47-accepted-0.05",
+      "predictions_sha256": "e858c34167eeb982f981f5ace6ce6ece5eb323bc78c880dcc33c874ed384bfe6",
+      "prefix": "runs/recognition-20261206/h128-s47/test-accepted-0.05",
+      "summary_sha256": "7a455dcb5c4d029e2c019570b79ba5f69830981833359dcf67a12d35ba3c8ab4"
+    },
+    {
+      "id": "h128-s47-accepted-0.1",
+      "predictions_sha256": "c33652050d3978715416f9dd6b407c5a4a8a3b7c78bb4c6cd7f053a2c458d195",
+      "prefix": "runs/recognition-20261206/h128-s47/test-accepted-0.1",
+      "summary_sha256": "21467a5e7aca795c586c231a0f8996df6e55c2fa2108125b78b0174100a6ef75"
+    },
+    {
+      "id": "h128-s47-accepted-0.2",
+      "predictions_sha256": "5dff971638b854fe1da72815ca5682a1c0c9e5af9c406d7fe1c64688c147b32d",
+      "prefix": "runs/recognition-20261206/h128-s47/test-accepted-0.2",
+      "summary_sha256": "73347ee3efd18b9db10a221f514796399e07fb0f26722ac582ae809478ead820"
+    },
+    {
+      "id": "h128-s47-accepted-0.4",
+      "predictions_sha256": "78610e73100e76d75d3f9d623c72aeb07a69cb2d01a09f4af834691b0438170a",
+      "prefix": "runs/recognition-20261206/h128-s47/test-accepted-0.4",
+      "summary_sha256": "587d763e604213f39146b71ba8c3de5fea24102ae34c2bf1106dbd6ee3c9f39d"
+    },
+    {
+      "id": "h128-s47-sparse-0",
+      "predictions_sha256": "f041e42b46e0424ad7528c4ab3912959adc0ac1854865815f3480bd831beade8",
+      "prefix": "runs/recognition-20261206/h128-s47/test-sparse-0",
+      "summary_sha256": "fb21361c3ad9330b4cffb5e519a6af8f3246b0bad7474eb234f2557686eeea73"
+    },
+    {
+      "id": "h128-s47-sparse-0.05",
+      "predictions_sha256": "e858c34167eeb982f981f5ace6ce6ece5eb323bc78c880dcc33c874ed384bfe6",
+      "prefix": "runs/recognition-20261206/h128-s47/test-sparse-0.05",
+      "summary_sha256": "3aff7111d7814b8a03e8f481cb679d8a036803786c0822bae01c8b2cde955b7e"
+    },
+    {
+      "id": "h128-s47-sparse-0.1",
+      "predictions_sha256": "c33652050d3978715416f9dd6b407c5a4a8a3b7c78bb4c6cd7f053a2c458d195",
+      "prefix": "runs/recognition-20261206/h128-s47/test-sparse-0.1",
+      "summary_sha256": "d9013797fbdbe04893f1b73f2611a3c054f7c28ac7335475a4694dd1bbc09fd8"
+    },
+    {
+      "id": "h128-s47-sparse-0.2",
+      "predictions_sha256": "3bfd161342f1a95574cf96496317670649c95e2955b16a64a4e9bcc75ce842db",
+      "prefix": "runs/recognition-20261206/h128-s47/test-sparse-0.2",
+      "summary_sha256": "b6f00023ae457917be1c8ffd7ba2b6aa9485c997b845357627898fa123176b5c"
+    },
+    {
+      "id": "h128-s47-sparse-0.4",
+      "predictions_sha256": "92100f0f1dcb438066774fa9f6ad4fa6813f9475434b74562fab1a5a483b68dd",
+      "prefix": "runs/recognition-20261206/h128-s47/test-sparse-0.4",
+      "summary_sha256": "32217a3578831b4ceaabc13000e61b21e8afaa0b8b2cea734802638d07c412ed"
+    },
+    {
+      "id": "summary-s47-summary-0",
+      "predictions_sha256": "5cee41628433fb4a367f99056d09e8e8d580089e6541ba06f9a3dd98685e9a78",
+      "prefix": "runs/recognition-20261206/summary-s47/test-summary-0",
+      "summary_sha256": "024eddbd6ab82bb0acb98b409b9e9d154a9df4ea7be7beea055efc95164f388f"
+    },
+    {
+      "id": "cnn-s47-cnn-0",
+      "predictions_sha256": "3f3d86fccb4d7f2a91c2de811b028c8b61969397150959897a0db5cec87ab39b",
+      "prefix": "runs/recognition-20261206/cnn-s47/test-cnn-0",
+      "summary_sha256": "00718c91e30b0767862f347addf9e2348b8f44b42ad3b2beec718ee6aa87fea3"
+    }
+  ]
+}

@@ -1,0 +1,8231 @@
+{
+  "labels": [
+    "backward",
+    "bed",
+    "bird",
+    "cat",
+    "dog",
+    "down",
+    "eight",
+    "five",
+    "follow",
+    "forward",
+    "four",
+    "go",
+    "happy",
+    "house",
+    "learn",
+    "left",
+    "marvin",
+    "nine",
+    "no",
+    "off",
+    "on",
+    "one",
+    "right",
+    "seven",
+    "sheila",
+    "six",
+    "stop",
+    "three",
+    "tree",
+    "two",
+    "up",
+    "visual",
+    "wow",
+    "yes",
+    "zero"
+  ],
+  "records": [
+    {
+      "clips": 165,
+      "id": "h128-s11-dense-0",
+      "label": "backward",
+      "recall": 0.9212121212121213
+    },
+    {
+      "clips": 207,
+      "id": "h128-s11-dense-0",
+      "label": "bed",
+      "recall": 0.8695652173913043
+    },
+    {
+      "clips": 185,
+      "id": "h128-s11-dense-0",
+      "label": "bird",
+      "recall": 0.8702702702702703
+    },
+    {
+      "clips": 194,
+      "id": "h128-s11-dense-0",
+      "label": "cat",
+      "recall": 0.8917525773195877
+    },
+    {
+      "clips": 220,
+      "id": "h128-s11-dense-0",
+      "label": "dog",
+      "recall": 0.8772727272727273
+    },
+    {
+      "clips": 406,
+      "id": "h128-s11-dense-0",
+      "label": "down",
+      "recall": 0.8152709359605911
+    },
+    {
+      "clips": 408,
+      "id": "h128-s11-dense-0",
+      "label": "eight",
+      "recall": 0.8897058823529411
+    },
+    {
+      "clips": 445,
+      "id": "h128-s11-dense-0",
+      "label": "five",
+      "recall": 0.9191011235955057
+    },
+    {
+      "clips": 172,
+      "id": "h128-s11-dense-0",
+      "label": "follow",
+      "recall": 0.8546511627906976
+    },
+    {
+      "clips": 155,
+      "id": "h128-s11-dense-0",
+      "label": "forward",
+      "recall": 0.864516129032258
+    },
+    {
+      "clips": 400,
+      "id": "h128-s11-dense-0",
+      "label": "four",
+      "recall": 0.8075
+    },
+    {
+      "clips": 402,
+      "id": "h128-s11-dense-0",
+      "label": "go",
+      "recall": 0.8258706467661692
+    },
+    {
+      "clips": 203,
+      "id": "h128-s11-dense-0",
+      "label": "happy",
+      "recall": 0.896551724137931
+    },
+    {
+      "clips": 191,
+      "id": "h128-s11-dense-0",
+      "label": "house",
+      "recall": 0.8952879581151832
+    },
+    {
+      "clips": 161,
+      "id": "h128-s11-dense-0",
+      "label": "learn",
+      "recall": 0.7391304347826086
+    },
+    {
+      "clips": 412,
+      "id": "h128-s11-dense-0",
+      "label": "left",
+      "recall": 0.9174757281553398
+    },
+    {
+      "clips": 195,
+      "id": "h128-s11-dense-0",
+      "label": "marvin",
+      "recall": 0.9025641025641026
+    },
+    {
+      "clips": 408,
+      "id": "h128-s11-dense-0",
+      "label": "nine",
+      "recall": 0.8872549019607843
+    },
+    {
+      "clips": 405,
+      "id": "h128-s11-dense-0",
+      "label": "no",
+      "recall": 0.8641975308641975
+    },
+    {
+      "clips": 402,
+      "id": "h128-s11-dense-0",
+      "label": "off",
+      "recall": 0.8631840796019901
+    },
+    {
+      "clips": 396,
+      "id": "h128-s11-dense-0",
+      "label": "on",
+      "recall": 0.9166666666666666
+    },
+    {
+      "clips": 399,
+      "id": "h128-s11-dense-0",
+      "label": "one",
+      "recall": 0.9223057644110275
+    },
+    {
+      "clips": 396,
+      "id": "h128-s11-dense-0",
+      "label": "right",
+      "recall": 0.9090909090909091
+    },
+    {
+      "clips": 406,
+      "id": "h128-s11-dense-0",
+      "label": "seven",
+      "recall": 0.9630541871921182
+    },
+    {
+      "clips": 212,
+      "id": "h128-s11-dense-0",
+      "label": "sheila",
+      "recall": 0.9575471698113207
+    },
+    {
+      "clips": 394,
+      "id": "h128-s11-dense-0",
+      "label": "six",
+      "recall": 0.9644670050761421
+    },
+    {
+      "clips": 411,
+      "id": "h128-s11-dense-0",
+      "label": "stop",
+      "recall": 0.9683698296836983
+    },
+    {
+      "clips": 405,
+      "id": "h128-s11-dense-0",
+      "label": "three",
+      "recall": 0.8666666666666667
+    },
+    {
+      "clips": 193,
+      "id": "h128-s11-dense-0",
+      "label": "tree",
+      "recall": 0.8911917098445595
+    },
+    {
+      "clips": 424,
+      "id": "h128-s11-dense-0",
+      "label": "two",
+      "recall": 0.9127358490566038
+    },
+    {
+      "clips": 425,
+      "id": "h128-s11-dense-0",
+      "label": "up",
+      "recall": 0.9341176470588235
+    },
+    {
+      "clips": 165,
+      "id": "h128-s11-dense-0",
+      "label": "visual",
+      "recall": 0.8909090909090909
+    },
+    {
+      "clips": 206,
+      "id": "h128-s11-dense-0",
+      "label": "wow",
+      "recall": 0.8640776699029126
+    },
+    {
+      "clips": 419,
+      "id": "h128-s11-dense-0",
+      "label": "yes",
+      "recall": 0.9355608591885441
+    },
+    {
+      "clips": 418,
+      "id": "h128-s11-dense-0",
+      "label": "zero",
+      "recall": 0.8803827751196173
+    },
+    {
+      "clips": 165,
+      "id": "h128-s11-accepted-0",
+      "label": "backward",
+      "recall": 0.9212121212121213
+    },
+    {
+      "clips": 207,
+      "id": "h128-s11-accepted-0",
+      "label": "bed",
+      "recall": 0.8695652173913043
+    },
+    {
+      "clips": 185,
+      "id": "h128-s11-accepted-0",
+      "label": "bird",
+      "recall": 0.8702702702702703
+    },
+    {
+      "clips": 194,
+      "id": "h128-s11-accepted-0",
+      "label": "cat",
+      "recall": 0.8917525773195877
+    },
+    {
+      "clips": 220,
+      "id": "h128-s11-accepted-0",
+      "label": "dog",
+      "recall": 0.8772727272727273
+    },
+    {
+      "clips": 406,
+      "id": "h128-s11-accepted-0",
+      "label": "down",
+      "recall": 0.8152709359605911
+    },
+    {
+      "clips": 408,
+      "id": "h128-s11-accepted-0",
+      "label": "eight",
+      "recall": 0.8897058823529411
+    },
+    {
+      "clips": 445,
+      "id": "h128-s11-accepted-0",
+      "label": "five",
+      "recall": 0.9191011235955057
+    },
+    {
+      "clips": 172,
+      "id": "h128-s11-accepted-0",
+      "label": "follow",
+      "recall": 0.8546511627906976
+    },
+    {
+      "clips": 155,
+      "id": "h128-s11-accepted-0",
+      "label": "forward",
+      "recall": 0.864516129032258
+    },
+    {
+      "clips": 400,
+      "id": "h128-s11-accepted-0",
+      "label": "four",
+      "recall": 0.8075
+    },
+    {
+      "clips": 402,
+      "id": "h128-s11-accepted-0",
+      "label": "go",
+      "recall": 0.8258706467661692
+    },
+    {
+      "clips": 203,
+      "id": "h128-s11-accepted-0",
+      "label": "happy",
+      "recall": 0.896551724137931
+    },
+    {
+      "clips": 191,
+      "id": "h128-s11-accepted-0",
+      "label": "house",
+      "recall": 0.8952879581151832
+    },
+    {
+      "clips": 161,
+      "id": "h128-s11-accepted-0",
+      "label": "learn",
+      "recall": 0.7391304347826086
+    },
+    {
+      "clips": 412,
+      "id": "h128-s11-accepted-0",
+      "label": "left",
+      "recall": 0.9174757281553398
+    },
+    {
+      "clips": 195,
+      "id": "h128-s11-accepted-0",
+      "label": "marvin",
+      "recall": 0.9025641025641026
+    },
+    {
+      "clips": 408,
+      "id": "h128-s11-accepted-0",
+      "label": "nine",
+      "recall": 0.8872549019607843
+    },
+    {
+      "clips": 405,
+      "id": "h128-s11-accepted-0",
+      "label": "no",
+      "recall": 0.8641975308641975
+    },
+    {
+      "clips": 402,
+      "id": "h128-s11-accepted-0",
+      "label": "off",
+      "recall": 0.8631840796019901
+    },
+    {
+      "clips": 396,
+      "id": "h128-s11-accepted-0",
+      "label": "on",
+      "recall": 0.9166666666666666
+    },
+    {
+      "clips": 399,
+      "id": "h128-s11-accepted-0",
+      "label": "one",
+      "recall": 0.9223057644110275
+    },
+    {
+      "clips": 396,
+      "id": "h128-s11-accepted-0",
+      "label": "right",
+      "recall": 0.9090909090909091
+    },
+    {
+      "clips": 406,
+      "id": "h128-s11-accepted-0",
+      "label": "seven",
+      "recall": 0.9630541871921182
+    },
+    {
+      "clips": 212,
+      "id": "h128-s11-accepted-0",
+      "label": "sheila",
+      "recall": 0.9575471698113207
+    },
+    {
+      "clips": 394,
+      "id": "h128-s11-accepted-0",
+      "label": "six",
+      "recall": 0.9644670050761421
+    },
+    {
+      "clips": 411,
+      "id": "h128-s11-accepted-0",
+      "label": "stop",
+      "recall": 0.9683698296836983
+    },
+    {
+      "clips": 405,
+      "id": "h128-s11-accepted-0",
+      "label": "three",
+      "recall": 0.8666666666666667
+    },
+    {
+      "clips": 193,
+      "id": "h128-s11-accepted-0",
+      "label": "tree",
+      "recall": 0.8911917098445595
+    },
+    {
+      "clips": 424,
+      "id": "h128-s11-accepted-0",
+      "label": "two",
+      "recall": 0.9127358490566038
+    },
+    {
+      "clips": 425,
+      "id": "h128-s11-accepted-0",
+      "label": "up",
+      "recall": 0.9341176470588235
+    },
+    {
+      "clips": 165,
+      "id": "h128-s11-accepted-0",
+      "label": "visual",
+      "recall": 0.8909090909090909
+    },
+    {
+      "clips": 206,
+      "id": "h128-s11-accepted-0",
+      "label": "wow",
+      "recall": 0.8640776699029126
+    },
+    {
+      "clips": 419,
+      "id": "h128-s11-accepted-0",
+      "label": "yes",
+      "recall": 0.9355608591885441
+    },
+    {
+      "clips": 418,
+      "id": "h128-s11-accepted-0",
+      "label": "zero",
+      "recall": 0.8803827751196173
+    },
+    {
+      "clips": 165,
+      "id": "h128-s11-accepted-0.05",
+      "label": "backward",
+      "recall": 0.9151515151515152
+    },
+    {
+      "clips": 207,
+      "id": "h128-s11-accepted-0.05",
+      "label": "bed",
+      "recall": 0.8695652173913043
+    },
+    {
+      "clips": 185,
+      "id": "h128-s11-accepted-0.05",
+      "label": "bird",
+      "recall": 0.8594594594594595
+    },
+    {
+      "clips": 194,
+      "id": "h128-s11-accepted-0.05",
+      "label": "cat",
+      "recall": 0.8865979381443299
+    },
+    {
+      "clips": 220,
+      "id": "h128-s11-accepted-0.05",
+      "label": "dog",
+      "recall": 0.8727272727272727
+    },
+    {
+      "clips": 406,
+      "id": "h128-s11-accepted-0.05",
+      "label": "down",
+      "recall": 0.8177339901477833
+    },
+    {
+      "clips": 408,
+      "id": "h128-s11-accepted-0.05",
+      "label": "eight",
+      "recall": 0.8848039215686274
+    },
+    {
+      "clips": 445,
+      "id": "h128-s11-accepted-0.05",
+      "label": "five",
+      "recall": 0.9191011235955057
+    },
+    {
+      "clips": 172,
+      "id": "h128-s11-accepted-0.05",
+      "label": "follow",
+      "recall": 0.8546511627906976
+    },
+    {
+      "clips": 155,
+      "id": "h128-s11-accepted-0.05",
+      "label": "forward",
+      "recall": 0.8709677419354839
+    },
+    {
+      "clips": 400,
+      "id": "h128-s11-accepted-0.05",
+      "label": "four",
+      "recall": 0.8075
+    },
+    {
+      "clips": 402,
+      "id": "h128-s11-accepted-0.05",
+      "label": "go",
+      "recall": 0.8258706467661692
+    },
+    {
+      "clips": 203,
+      "id": "h128-s11-accepted-0.05",
+      "label": "happy",
+      "recall": 0.8866995073891626
+    },
+    {
+      "clips": 191,
+      "id": "h128-s11-accepted-0.05",
+      "label": "house",
+      "recall": 0.900523560209424
+    },
+    {
+      "clips": 161,
+      "id": "h128-s11-accepted-0.05",
+      "label": "learn",
+      "recall": 0.7391304347826086
+    },
+    {
+      "clips": 412,
+      "id": "h128-s11-accepted-0.05",
+      "label": "left",
+      "recall": 0.9223300970873787
+    },
+    {
+      "clips": 195,
+      "id": "h128-s11-accepted-0.05",
+      "label": "marvin",
+      "recall": 0.9076923076923077
+    },
+    {
+      "clips": 408,
+      "id": "h128-s11-accepted-0.05",
+      "label": "nine",
+      "recall": 0.8897058823529411
+    },
+    {
+      "clips": 405,
+      "id": "h128-s11-accepted-0.05",
+      "label": "no",
+      "recall": 0.8641975308641975
+    },
+    {
+      "clips": 402,
+      "id": "h128-s11-accepted-0.05",
+      "label": "off",
+      "recall": 0.8681592039800995
+    },
+    {
+      "clips": 396,
+      "id": "h128-s11-accepted-0.05",
+      "label": "on",
+      "recall": 0.9217171717171717
+    },
+    {
+      "clips": 399,
+      "id": "h128-s11-accepted-0.05",
+      "label": "one",
+      "recall": 0.9197994987468672
+    },
+    {
+      "clips": 396,
+      "id": "h128-s11-accepted-0.05",
+      "label": "right",
+      "recall": 0.9090909090909091
+    },
+    {
+      "clips": 406,
+      "id": "h128-s11-accepted-0.05",
+      "label": "seven",
+      "recall": 0.9630541871921182
+    },
+    {
+      "clips": 212,
+      "id": "h128-s11-accepted-0.05",
+      "label": "sheila",
+      "recall": 0.9622641509433962
+    },
+    {
+      "clips": 394,
+      "id": "h128-s11-accepted-0.05",
+      "label": "six",
+      "recall": 0.9670050761421319
+    },
+    {
+      "clips": 411,
+      "id": "h128-s11-accepted-0.05",
+      "label": "stop",
+      "recall": 0.9708029197080292
+    },
+    {
+      "clips": 405,
+      "id": "h128-s11-accepted-0.05",
+      "label": "three",
+      "recall": 0.8716049382716049
+    },
+    {
+      "clips": 193,
+      "id": "h128-s11-accepted-0.05",
+      "label": "tree",
+      "recall": 0.8963730569948186
+    },
+    {
+      "clips": 424,
+      "id": "h128-s11-accepted-0.05",
+      "label": "two",
+      "recall": 0.9150943396226415
+    },
+    {
+      "clips": 425,
+      "id": "h128-s11-accepted-0.05",
+      "label": "up",
+      "recall": 0.9294117647058824
+    },
+    {
+      "clips": 165,
+      "id": "h128-s11-accepted-0.05",
+      "label": "visual",
+      "recall": 0.8909090909090909
+    },
+    {
+      "clips": 206,
+      "id": "h128-s11-accepted-0.05",
+      "label": "wow",
+      "recall": 0.8640776699029126
+    },
+    {
+      "clips": 419,
+      "id": "h128-s11-accepted-0.05",
+      "label": "yes",
+      "recall": 0.9379474940334129
+    },
+    {
+      "clips": 418,
+      "id": "h128-s11-accepted-0.05",
+      "label": "zero",
+      "recall": 0.8803827751196173
+    },
+    {
+      "clips": 165,
+      "id": "h128-s11-accepted-0.1",
+      "label": "backward",
+      "recall": 0.9151515151515152
+    },
+    {
+      "clips": 207,
+      "id": "h128-s11-accepted-0.1",
+      "label": "bed",
+      "recall": 0.8743961352657005
+    },
+    {
+      "clips": 185,
+      "id": "h128-s11-accepted-0.1",
+      "label": "bird",
+      "recall": 0.8702702702702703
+    },
+    {
+      "clips": 194,
+      "id": "h128-s11-accepted-0.1",
+      "label": "cat",
+      "recall": 0.8865979381443299
+    },
+    {
+      "clips": 220,
+      "id": "h128-s11-accepted-0.1",
+      "label": "dog",
+      "recall": 0.8545454545454545
+    },
+    {
+      "clips": 406,
+      "id": "h128-s11-accepted-0.1",
+      "label": "down",
+      "recall": 0.8251231527093597
+    },
+    {
+      "clips": 408,
+      "id": "h128-s11-accepted-0.1",
+      "label": "eight",
+      "recall": 0.8921568627450981
+    },
+    {
+      "clips": 445,
+      "id": "h128-s11-accepted-0.1",
+      "label": "five",
+      "recall": 0.9123595505617977
+    },
+    {
+      "clips": 172,
+      "id": "h128-s11-accepted-0.1",
+      "label": "follow",
+      "recall": 0.8430232558139535
+    },
+    {
+      "clips": 155,
+      "id": "h128-s11-accepted-0.1",
+      "label": "forward",
+      "recall": 0.8516129032258064
+    },
+    {
+      "clips": 400,
+      "id": "h128-s11-accepted-0.1",
+      "label": "four",
+      "recall": 0.81
+    },
+    {
+      "clips": 402,
+      "id": "h128-s11-accepted-0.1",
+      "label": "go",
+      "recall": 0.8233830845771144
+    },
+    {
+      "clips": 203,
+      "id": "h128-s11-accepted-0.1",
+      "label": "happy",
+      "recall": 0.8817733990147784
+    },
+    {
+      "clips": 191,
+      "id": "h128-s11-accepted-0.1",
+      "label": "house",
+      "recall": 0.9057591623036649
+    },
+    {
+      "clips": 161,
+      "id": "h128-s11-accepted-0.1",
+      "label": "learn",
+      "recall": 0.7391304347826086
+    },
+    {
+      "clips": 412,
+      "id": "h128-s11-accepted-0.1",
+      "label": "left",
+      "recall": 0.9247572815533981
+    },
+    {
+      "clips": 195,
+      "id": "h128-s11-accepted-0.1",
+      "label": "marvin",
+      "recall": 0.9128205128205128
+    },
+    {
+      "clips": 408,
+      "id": "h128-s11-accepted-0.1",
+      "label": "nine",
+      "recall": 0.8946078431372549
+    },
+    {
+      "clips": 405,
+      "id": "h128-s11-accepted-0.1",
+      "label": "no",
+      "recall": 0.8691358024691358
+    },
+    {
+      "clips": 402,
+      "id": "h128-s11-accepted-0.1",
+      "label": "off",
+      "recall": 0.8606965174129353
+    },
+    {
+      "clips": 396,
+      "id": "h128-s11-accepted-0.1",
+      "label": "on",
+      "recall": 0.9166666666666666
+    },
+    {
+      "clips": 399,
+      "id": "h128-s11-accepted-0.1",
+      "label": "one",
+      "recall": 0.9197994987468672
+    },
+    {
+      "clips": 396,
+      "id": "h128-s11-accepted-0.1",
+      "label": "right",
+      "recall": 0.9065656565656566
+    },
+    {
+      "clips": 406,
+      "id": "h128-s11-accepted-0.1",
+      "label": "seven",
+      "recall": 0.9630541871921182
+    },
+    {
+      "clips": 212,
+      "id": "h128-s11-accepted-0.1",
+      "label": "sheila",
+      "recall": 0.9575471698113207
+    },
+    {
+      "clips": 394,
+      "id": "h128-s11-accepted-0.1",
+      "label": "six",
+      "recall": 0.9695431472081218
+    },
+    {
+      "clips": 411,
+      "id": "h128-s11-accepted-0.1",
+      "label": "stop",
+      "recall": 0.9708029197080292
+    },
+    {
+      "clips": 405,
+      "id": "h128-s11-accepted-0.1",
+      "label": "three",
+      "recall": 0.8740740740740741
+    },
+    {
+      "clips": 193,
+      "id": "h128-s11-accepted-0.1",
+      "label": "tree",
+      "recall": 0.8860103626943006
+    },
+    {
+      "clips": 424,
+      "id": "h128-s11-accepted-0.1",
+      "label": "two",
+      "recall": 0.9056603773584906
+    },
+    {
+      "clips": 425,
+      "id": "h128-s11-accepted-0.1",
+      "label": "up",
+      "recall": 0.9270588235294117
+    },
+    {
+      "clips": 165,
+      "id": "h128-s11-accepted-0.1",
+      "label": "visual",
+      "recall": 0.8909090909090909
+    },
+    {
+      "clips": 206,
+      "id": "h128-s11-accepted-0.1",
+      "label": "wow",
+      "recall": 0.8689320388349514
+    },
+    {
+      "clips": 419,
+      "id": "h128-s11-accepted-0.1",
+      "label": "yes",
+      "recall": 0.9379474940334129
+    },
+    {
+      "clips": 418,
+      "id": "h128-s11-accepted-0.1",
+      "label": "zero",
+      "recall": 0.8779904306220095
+    },
+    {
+      "clips": 165,
+      "id": "h128-s11-accepted-0.2",
+      "label": "backward",
+      "recall": 0.896969696969697
+    },
+    {
+      "clips": 207,
+      "id": "h128-s11-accepted-0.2",
+      "label": "bed",
+      "recall": 0.8695652173913043
+    },
+    {
+      "clips": 185,
+      "id": "h128-s11-accepted-0.2",
+      "label": "bird",
+      "recall": 0.8864864864864865
+    },
+    {
+      "clips": 194,
+      "id": "h128-s11-accepted-0.2",
+      "label": "cat",
+      "recall": 0.8917525773195877
+    },
+    {
+      "clips": 220,
+      "id": "h128-s11-accepted-0.2",
+      "label": "dog",
+      "recall": 0.8454545454545455
+    },
+    {
+      "clips": 406,
+      "id": "h128-s11-accepted-0.2",
+      "label": "down",
+      "recall": 0.8152709359605911
+    },
+    {
+      "clips": 408,
+      "id": "h128-s11-accepted-0.2",
+      "label": "eight",
+      "recall": 0.8946078431372549
+    },
+    {
+      "clips": 445,
+      "id": "h128-s11-accepted-0.2",
+      "label": "five",
+      "recall": 0.9101123595505618
+    },
+    {
+      "clips": 172,
+      "id": "h128-s11-accepted-0.2",
+      "label": "follow",
+      "recall": 0.8313953488372093
+    },
+    {
+      "clips": 155,
+      "id": "h128-s11-accepted-0.2",
+      "label": "forward",
+      "recall": 0.8774193548387097
+    },
+    {
+      "clips": 400,
+      "id": "h128-s11-accepted-0.2",
+      "label": "four",
+      "recall": 0.7925
+    },
+    {
+      "clips": 402,
+      "id": "h128-s11-accepted-0.2",
+      "label": "go",
+      "recall": 0.8308457711442786
+    },
+    {
+      "clips": 203,
+      "id": "h128-s11-accepted-0.2",
+      "label": "happy",
+      "recall": 0.8817733990147784
+    },
+    {
+      "clips": 191,
+      "id": "h128-s11-accepted-0.2",
+      "label": "house",
+      "recall": 0.8848167539267016
+    },
+    {
+      "clips": 161,
+      "id": "h128-s11-accepted-0.2",
+      "label": "learn",
+      "recall": 0.7142857142857143
+    },
+    {
+      "clips": 412,
+      "id": "h128-s11-accepted-0.2",
+      "label": "left",
+      "recall": 0.9199029126213593
+    },
+    {
+      "clips": 195,
+      "id": "h128-s11-accepted-0.2",
+      "label": "marvin",
+      "recall": 0.8923076923076924
+    },
+    {
+      "clips": 408,
+      "id": "h128-s11-accepted-0.2",
+      "label": "nine",
+      "recall": 0.8848039215686274
+    },
+    {
+      "clips": 405,
+      "id": "h128-s11-accepted-0.2",
+      "label": "no",
+      "recall": 0.8395061728395061
+    },
+    {
+      "clips": 402,
+      "id": "h128-s11-accepted-0.2",
+      "label": "off",
+      "recall": 0.8631840796019901
+    },
+    {
+      "clips": 396,
+      "id": "h128-s11-accepted-0.2",
+      "label": "on",
+      "recall": 0.9090909090909091
+    },
+    {
+      "clips": 399,
+      "id": "h128-s11-accepted-0.2",
+      "label": "one",
+      "recall": 0.9223057644110275
+    },
+    {
+      "clips": 396,
+      "id": "h128-s11-accepted-0.2",
+      "label": "right",
+      "recall": 0.9116161616161617
+    },
+    {
+      "clips": 406,
+      "id": "h128-s11-accepted-0.2",
+      "label": "seven",
+      "recall": 0.9630541871921182
+    },
+    {
+      "clips": 212,
+      "id": "h128-s11-accepted-0.2",
+      "label": "sheila",
+      "recall": 0.9433962264150944
+    },
+    {
+      "clips": 394,
+      "id": "h128-s11-accepted-0.2",
+      "label": "six",
+      "recall": 0.9670050761421319
+    },
+    {
+      "clips": 411,
+      "id": "h128-s11-accepted-0.2",
+      "label": "stop",
+      "recall": 0.9610705596107056
+    },
+    {
+      "clips": 405,
+      "id": "h128-s11-accepted-0.2",
+      "label": "three",
+      "recall": 0.8839506172839506
+    },
+    {
+      "clips": 193,
+      "id": "h128-s11-accepted-0.2",
+      "label": "tree",
+      "recall": 0.8704663212435233
+    },
+    {
+      "clips": 424,
+      "id": "h128-s11-accepted-0.2",
+      "label": "two",
+      "recall": 0.910377358490566
+    },
+    {
+      "clips": 425,
+      "id": "h128-s11-accepted-0.2",
+      "label": "up",
+      "recall": 0.9176470588235294
+    },
+    {
+      "clips": 165,
+      "id": "h128-s11-accepted-0.2",
+      "label": "visual",
+      "recall": 0.8787878787878788
+    },
+    {
+      "clips": 206,
+      "id": "h128-s11-accepted-0.2",
+      "label": "wow",
+      "recall": 0.8640776699029126
+    },
+    {
+      "clips": 419,
+      "id": "h128-s11-accepted-0.2",
+      "label": "yes",
+      "recall": 0.9403341288782816
+    },
+    {
+      "clips": 418,
+      "id": "h128-s11-accepted-0.2",
+      "label": "zero",
+      "recall": 0.8971291866028708
+    },
+    {
+      "clips": 165,
+      "id": "h128-s11-accepted-0.4",
+      "label": "backward",
+      "recall": 0.8909090909090909
+    },
+    {
+      "clips": 207,
+      "id": "h128-s11-accepted-0.4",
+      "label": "bed",
+      "recall": 0.8309178743961353
+    },
+    {
+      "clips": 185,
+      "id": "h128-s11-accepted-0.4",
+      "label": "bird",
+      "recall": 0.827027027027027
+    },
+    {
+      "clips": 194,
+      "id": "h128-s11-accepted-0.4",
+      "label": "cat",
+      "recall": 0.865979381443299
+    },
+    {
+      "clips": 220,
+      "id": "h128-s11-accepted-0.4",
+      "label": "dog",
+      "recall": 0.8045454545454546
+    },
+    {
+      "clips": 406,
+      "id": "h128-s11-accepted-0.4",
+      "label": "down",
+      "recall": 0.7660098522167488
+    },
+    {
+      "clips": 408,
+      "id": "h128-s11-accepted-0.4",
+      "label": "eight",
+      "recall": 0.8602941176470589
+    },
+    {
+      "clips": 445,
+      "id": "h128-s11-accepted-0.4",
+      "label": "five",
+      "recall": 0.8539325842696629
+    },
+    {
+      "clips": 172,
+      "id": "h128-s11-accepted-0.4",
+      "label": "follow",
+      "recall": 0.8023255813953488
+    },
+    {
+      "clips": 155,
+      "id": "h128-s11-accepted-0.4",
+      "label": "forward",
+      "recall": 0.7677419354838709
+    },
+    {
+      "clips": 400,
+      "id": "h128-s11-accepted-0.4",
+      "label": "four",
+      "recall": 0.7375
+    },
+    {
+      "clips": 402,
+      "id": "h128-s11-accepted-0.4",
+      "label": "go",
+      "recall": 0.8009950248756219
+    },
+    {
+      "clips": 203,
+      "id": "h128-s11-accepted-0.4",
+      "label": "happy",
+      "recall": 0.8719211822660099
+    },
+    {
+      "clips": 191,
+      "id": "h128-s11-accepted-0.4",
+      "label": "house",
+      "recall": 0.8638743455497382
+    },
+    {
+      "clips": 161,
+      "id": "h128-s11-accepted-0.4",
+      "label": "learn",
+      "recall": 0.7080745341614907
+    },
+    {
+      "clips": 412,
+      "id": "h128-s11-accepted-0.4",
+      "label": "left",
+      "recall": 0.912621359223301
+    },
+    {
+      "clips": 195,
+      "id": "h128-s11-accepted-0.4",
+      "label": "marvin",
+      "recall": 0.8564102564102564
+    },
+    {
+      "clips": 408,
+      "id": "h128-s11-accepted-0.4",
+      "label": "nine",
+      "recall": 0.8161764705882353
+    },
+    {
+      "clips": 405,
+      "id": "h128-s11-accepted-0.4",
+      "label": "no",
+      "recall": 0.7950617283950617
+    },
+    {
+      "clips": 402,
+      "id": "h128-s11-accepted-0.4",
+      "label": "off",
+      "recall": 0.8407960199004975
+    },
+    {
+      "clips": 396,
+      "id": "h128-s11-accepted-0.4",
+      "label": "on",
+      "recall": 0.898989898989899
+    },
+    {
+      "clips": 399,
+      "id": "h128-s11-accepted-0.4",
+      "label": "one",
+      "recall": 0.8872180451127819
+    },
+    {
+      "clips": 396,
+      "id": "h128-s11-accepted-0.4",
+      "label": "right",
+      "recall": 0.8686868686868687
+    },
+    {
+      "clips": 406,
+      "id": "h128-s11-accepted-0.4",
+      "label": "seven",
+      "recall": 0.9384236453201971
+    },
+    {
+      "clips": 212,
+      "id": "h128-s11-accepted-0.4",
+      "label": "sheila",
+      "recall": 0.9245283018867925
+    },
+    {
+      "clips": 394,
+      "id": "h128-s11-accepted-0.4",
+      "label": "six",
+      "recall": 0.9568527918781726
+    },
+    {
+      "clips": 411,
+      "id": "h128-s11-accepted-0.4",
+      "label": "stop",
+      "recall": 0.948905109489051
+    },
+    {
+      "clips": 405,
+      "id": "h128-s11-accepted-0.4",
+      "label": "three",
+      "recall": 0.8740740740740741
+    },
+    {
+      "clips": 193,
+      "id": "h128-s11-accepted-0.4",
+      "label": "tree",
+      "recall": 0.8393782383419689
+    },
+    {
+      "clips": 424,
+      "id": "h128-s11-accepted-0.4",
+      "label": "two",
+      "recall": 0.8820754716981132
+    },
+    {
+      "clips": 425,
+      "id": "h128-s11-accepted-0.4",
+      "label": "up",
+      "recall": 0.9035294117647059
+    },
+    {
+      "clips": 165,
+      "id": "h128-s11-accepted-0.4",
+      "label": "visual",
+      "recall": 0.8181818181818182
+    },
+    {
+      "clips": 206,
+      "id": "h128-s11-accepted-0.4",
+      "label": "wow",
+      "recall": 0.8446601941747572
+    },
+    {
+      "clips": 419,
+      "id": "h128-s11-accepted-0.4",
+      "label": "yes",
+      "recall": 0.9379474940334129
+    },
+    {
+      "clips": 418,
+      "id": "h128-s11-accepted-0.4",
+      "label": "zero",
+      "recall": 0.8875598086124402
+    },
+    {
+      "clips": 165,
+      "id": "h128-s11-sparse-0",
+      "label": "backward",
+      "recall": 0.9212121212121213
+    },
+    {
+      "clips": 207,
+      "id": "h128-s11-sparse-0",
+      "label": "bed",
+      "recall": 0.8695652173913043
+    },
+    {
+      "clips": 185,
+      "id": "h128-s11-sparse-0",
+      "label": "bird",
+      "recall": 0.8702702702702703
+    },
+    {
+      "clips": 194,
+      "id": "h128-s11-sparse-0",
+      "label": "cat",
+      "recall": 0.8917525773195877
+    },
+    {
+      "clips": 220,
+      "id": "h128-s11-sparse-0",
+      "label": "dog",
+      "recall": 0.8772727272727273
+    },
+    {
+      "clips": 406,
+      "id": "h128-s11-sparse-0",
+      "label": "down",
+      "recall": 0.8152709359605911
+    },
+    {
+      "clips": 408,
+      "id": "h128-s11-sparse-0",
+      "label": "eight",
+      "recall": 0.8897058823529411
+    },
+    {
+      "clips": 445,
+      "id": "h128-s11-sparse-0",
+      "label": "five",
+      "recall": 0.9191011235955057
+    },
+    {
+      "clips": 172,
+      "id": "h128-s11-sparse-0",
+      "label": "follow",
+      "recall": 0.8546511627906976
+    },
+    {
+      "clips": 155,
+      "id": "h128-s11-sparse-0",
+      "label": "forward",
+      "recall": 0.864516129032258
+    },
+    {
+      "clips": 400,
+      "id": "h128-s11-sparse-0",
+      "label": "four",
+      "recall": 0.8075
+    },
+    {
+      "clips": 402,
+      "id": "h128-s11-sparse-0",
+      "label": "go",
+      "recall": 0.8258706467661692
+    },
+    {
+      "clips": 203,
+      "id": "h128-s11-sparse-0",
+      "label": "happy",
+      "recall": 0.896551724137931
+    },
+    {
+      "clips": 191,
+      "id": "h128-s11-sparse-0",
+      "label": "house",
+      "recall": 0.8952879581151832
+    },
+    {
+      "clips": 161,
+      "id": "h128-s11-sparse-0",
+      "label": "learn",
+      "recall": 0.7391304347826086
+    },
+    {
+      "clips": 412,
+      "id": "h128-s11-sparse-0",
+      "label": "left",
+      "recall": 0.9174757281553398
+    },
+    {
+      "clips": 195,
+      "id": "h128-s11-sparse-0",
+      "label": "marvin",
+      "recall": 0.9025641025641026
+    },
+    {
+      "clips": 408,
+      "id": "h128-s11-sparse-0",
+      "label": "nine",
+      "recall": 0.8872549019607843
+    },
+    {
+      "clips": 405,
+      "id": "h128-s11-sparse-0",
+      "label": "no",
+      "recall": 0.8641975308641975
+    },
+    {
+      "clips": 402,
+      "id": "h128-s11-sparse-0",
+      "label": "off",
+      "recall": 0.8631840796019901
+    },
+    {
+      "clips": 396,
+      "id": "h128-s11-sparse-0",
+      "label": "on",
+      "recall": 0.9166666666666666
+    },
+    {
+      "clips": 399,
+      "id": "h128-s11-sparse-0",
+      "label": "one",
+      "recall": 0.9223057644110275
+    },
+    {
+      "clips": 396,
+      "id": "h128-s11-sparse-0",
+      "label": "right",
+      "recall": 0.9090909090909091
+    },
+    {
+      "clips": 406,
+      "id": "h128-s11-sparse-0",
+      "label": "seven",
+      "recall": 0.9630541871921182
+    },
+    {
+      "clips": 212,
+      "id": "h128-s11-sparse-0",
+      "label": "sheila",
+      "recall": 0.9575471698113207
+    },
+    {
+      "clips": 394,
+      "id": "h128-s11-sparse-0",
+      "label": "six",
+      "recall": 0.9644670050761421
+    },
+    {
+      "clips": 411,
+      "id": "h128-s11-sparse-0",
+      "label": "stop",
+      "recall": 0.9683698296836983
+    },
+    {
+      "clips": 405,
+      "id": "h128-s11-sparse-0",
+      "label": "three",
+      "recall": 0.8666666666666667
+    },
+    {
+      "clips": 193,
+      "id": "h128-s11-sparse-0",
+      "label": "tree",
+      "recall": 0.8911917098445595
+    },
+    {
+      "clips": 424,
+      "id": "h128-s11-sparse-0",
+      "label": "two",
+      "recall": 0.9127358490566038
+    },
+    {
+      "clips": 425,
+      "id": "h128-s11-sparse-0",
+      "label": "up",
+      "recall": 0.9341176470588235
+    },
+    {
+      "clips": 165,
+      "id": "h128-s11-sparse-0",
+      "label": "visual",
+      "recall": 0.8909090909090909
+    },
+    {
+      "clips": 206,
+      "id": "h128-s11-sparse-0",
+      "label": "wow",
+      "recall": 0.8640776699029126
+    },
+    {
+      "clips": 419,
+      "id": "h128-s11-sparse-0",
+      "label": "yes",
+      "recall": 0.9355608591885441
+    },
+    {
+      "clips": 418,
+      "id": "h128-s11-sparse-0",
+      "label": "zero",
+      "recall": 0.8803827751196173
+    },
+    {
+      "clips": 165,
+      "id": "h128-s11-sparse-0.05",
+      "label": "backward",
+      "recall": 0.9151515151515152
+    },
+    {
+      "clips": 207,
+      "id": "h128-s11-sparse-0.05",
+      "label": "bed",
+      "recall": 0.8695652173913043
+    },
+    {
+      "clips": 185,
+      "id": "h128-s11-sparse-0.05",
+      "label": "bird",
+      "recall": 0.8594594594594595
+    },
+    {
+      "clips": 194,
+      "id": "h128-s11-sparse-0.05",
+      "label": "cat",
+      "recall": 0.8865979381443299
+    },
+    {
+      "clips": 220,
+      "id": "h128-s11-sparse-0.05",
+      "label": "dog",
+      "recall": 0.8727272727272727
+    },
+    {
+      "clips": 406,
+      "id": "h128-s11-sparse-0.05",
+      "label": "down",
+      "recall": 0.8177339901477833
+    },
+    {
+      "clips": 408,
+      "id": "h128-s11-sparse-0.05",
+      "label": "eight",
+      "recall": 0.8848039215686274
+    },
+    {
+      "clips": 445,
+      "id": "h128-s11-sparse-0.05",
+      "label": "five",
+      "recall": 0.9191011235955057
+    },
+    {
+      "clips": 172,
+      "id": "h128-s11-sparse-0.05",
+      "label": "follow",
+      "recall": 0.8546511627906976
+    },
+    {
+      "clips": 155,
+      "id": "h128-s11-sparse-0.05",
+      "label": "forward",
+      "recall": 0.8709677419354839
+    },
+    {
+      "clips": 400,
+      "id": "h128-s11-sparse-0.05",
+      "label": "four",
+      "recall": 0.8075
+    },
+    {
+      "clips": 402,
+      "id": "h128-s11-sparse-0.05",
+      "label": "go",
+      "recall": 0.8258706467661692
+    },
+    {
+      "clips": 203,
+      "id": "h128-s11-sparse-0.05",
+      "label": "happy",
+      "recall": 0.8866995073891626
+    },
+    {
+      "clips": 191,
+      "id": "h128-s11-sparse-0.05",
+      "label": "house",
+      "recall": 0.900523560209424
+    },
+    {
+      "clips": 161,
+      "id": "h128-s11-sparse-0.05",
+      "label": "learn",
+      "recall": 0.7391304347826086
+    },
+    {
+      "clips": 412,
+      "id": "h128-s11-sparse-0.05",
+      "label": "left",
+      "recall": 0.9223300970873787
+    },
+    {
+      "clips": 195,
+      "id": "h128-s11-sparse-0.05",
+      "label": "marvin",
+      "recall": 0.9076923076923077
+    },
+    {
+      "clips": 408,
+      "id": "h128-s11-sparse-0.05",
+      "label": "nine",
+      "recall": 0.8897058823529411
+    },
+    {
+      "clips": 405,
+      "id": "h128-s11-sparse-0.05",
+      "label": "no",
+      "recall": 0.8641975308641975
+    },
+    {
+      "clips": 402,
+      "id": "h128-s11-sparse-0.05",
+      "label": "off",
+      "recall": 0.8681592039800995
+    },
+    {
+      "clips": 396,
+      "id": "h128-s11-sparse-0.05",
+      "label": "on",
+      "recall": 0.9217171717171717
+    },
+    {
+      "clips": 399,
+      "id": "h128-s11-sparse-0.05",
+      "label": "one",
+      "recall": 0.9197994987468672
+    },
+    {
+      "clips": 396,
+      "id": "h128-s11-sparse-0.05",
+      "label": "right",
+      "recall": 0.9090909090909091
+    },
+    {
+      "clips": 406,
+      "id": "h128-s11-sparse-0.05",
+      "label": "seven",
+      "recall": 0.9630541871921182
+    },
+    {
+      "clips": 212,
+      "id": "h128-s11-sparse-0.05",
+      "label": "sheila",
+      "recall": 0.9622641509433962
+    },
+    {
+      "clips": 394,
+      "id": "h128-s11-sparse-0.05",
+      "label": "six",
+      "recall": 0.9670050761421319
+    },
+    {
+      "clips": 411,
+      "id": "h128-s11-sparse-0.05",
+      "label": "stop",
+      "recall": 0.9708029197080292
+    },
+    {
+      "clips": 405,
+      "id": "h128-s11-sparse-0.05",
+      "label": "three",
+      "recall": 0.8716049382716049
+    },
+    {
+      "clips": 193,
+      "id": "h128-s11-sparse-0.05",
+      "label": "tree",
+      "recall": 0.8963730569948186
+    },
+    {
+      "clips": 424,
+      "id": "h128-s11-sparse-0.05",
+      "label": "two",
+      "recall": 0.9150943396226415
+    },
+    {
+      "clips": 425,
+      "id": "h128-s11-sparse-0.05",
+      "label": "up",
+      "recall": 0.9294117647058824
+    },
+    {
+      "clips": 165,
+      "id": "h128-s11-sparse-0.05",
+      "label": "visual",
+      "recall": 0.8909090909090909
+    },
+    {
+      "clips": 206,
+      "id": "h128-s11-sparse-0.05",
+      "label": "wow",
+      "recall": 0.8640776699029126
+    },
+    {
+      "clips": 419,
+      "id": "h128-s11-sparse-0.05",
+      "label": "yes",
+      "recall": 0.9379474940334129
+    },
+    {
+      "clips": 418,
+      "id": "h128-s11-sparse-0.05",
+      "label": "zero",
+      "recall": 0.8803827751196173
+    },
+    {
+      "clips": 165,
+      "id": "h128-s11-sparse-0.1",
+      "label": "backward",
+      "recall": 0.9151515151515152
+    },
+    {
+      "clips": 207,
+      "id": "h128-s11-sparse-0.1",
+      "label": "bed",
+      "recall": 0.8743961352657005
+    },
+    {
+      "clips": 185,
+      "id": "h128-s11-sparse-0.1",
+      "label": "bird",
+      "recall": 0.8702702702702703
+    },
+    {
+      "clips": 194,
+      "id": "h128-s11-sparse-0.1",
+      "label": "cat",
+      "recall": 0.8865979381443299
+    },
+    {
+      "clips": 220,
+      "id": "h128-s11-sparse-0.1",
+      "label": "dog",
+      "recall": 0.8545454545454545
+    },
+    {
+      "clips": 406,
+      "id": "h128-s11-sparse-0.1",
+      "label": "down",
+      "recall": 0.8251231527093597
+    },
+    {
+      "clips": 408,
+      "id": "h128-s11-sparse-0.1",
+      "label": "eight",
+      "recall": 0.8921568627450981
+    },
+    {
+      "clips": 445,
+      "id": "h128-s11-sparse-0.1",
+      "label": "five",
+      "recall": 0.9123595505617977
+    },
+    {
+      "clips": 172,
+      "id": "h128-s11-sparse-0.1",
+      "label": "follow",
+      "recall": 0.8430232558139535
+    },
+    {
+      "clips": 155,
+      "id": "h128-s11-sparse-0.1",
+      "label": "forward",
+      "recall": 0.8516129032258064
+    },
+    {
+      "clips": 400,
+      "id": "h128-s11-sparse-0.1",
+      "label": "four",
+      "recall": 0.81
+    },
+    {
+      "clips": 402,
+      "id": "h128-s11-sparse-0.1",
+      "label": "go",
+      "recall": 0.8233830845771144
+    },
+    {
+      "clips": 203,
+      "id": "h128-s11-sparse-0.1",
+      "label": "happy",
+      "recall": 0.8817733990147784
+    },
+    {
+      "clips": 191,
+      "id": "h128-s11-sparse-0.1",
+      "label": "house",
+      "recall": 0.9057591623036649
+    },
+    {
+      "clips": 161,
+      "id": "h128-s11-sparse-0.1",
+      "label": "learn",
+      "recall": 0.7391304347826086
+    },
+    {
+      "clips": 412,
+      "id": "h128-s11-sparse-0.1",
+      "label": "left",
+      "recall": 0.9247572815533981
+    },
+    {
+      "clips": 195,
+      "id": "h128-s11-sparse-0.1",
+      "label": "marvin",
+      "recall": 0.9128205128205128
+    },
+    {
+      "clips": 408,
+      "id": "h128-s11-sparse-0.1",
+      "label": "nine",
+      "recall": 0.8946078431372549
+    },
+    {
+      "clips": 405,
+      "id": "h128-s11-sparse-0.1",
+      "label": "no",
+      "recall": 0.8691358024691358
+    },
+    {
+      "clips": 402,
+      "id": "h128-s11-sparse-0.1",
+      "label": "off",
+      "recall": 0.8606965174129353
+    },
+    {
+      "clips": 396,
+      "id": "h128-s11-sparse-0.1",
+      "label": "on",
+      "recall": 0.9191919191919192
+    },
+    {
+      "clips": 399,
+      "id": "h128-s11-sparse-0.1",
+      "label": "one",
+      "recall": 0.9197994987468672
+    },
+    {
+      "clips": 396,
+      "id": "h128-s11-sparse-0.1",
+      "label": "right",
+      "recall": 0.9065656565656566
+    },
+    {
+      "clips": 406,
+      "id": "h128-s11-sparse-0.1",
+      "label": "seven",
+      "recall": 0.9630541871921182
+    },
+    {
+      "clips": 212,
+      "id": "h128-s11-sparse-0.1",
+      "label": "sheila",
+      "recall": 0.9575471698113207
+    },
+    {
+      "clips": 394,
+      "id": "h128-s11-sparse-0.1",
+      "label": "six",
+      "recall": 0.9695431472081218
+    },
+    {
+      "clips": 411,
+      "id": "h128-s11-sparse-0.1",
+      "label": "stop",
+      "recall": 0.9708029197080292
+    },
+    {
+      "clips": 405,
+      "id": "h128-s11-sparse-0.1",
+      "label": "three",
+      "recall": 0.8740740740740741
+    },
+    {
+      "clips": 193,
+      "id": "h128-s11-sparse-0.1",
+      "label": "tree",
+      "recall": 0.8860103626943006
+    },
+    {
+      "clips": 424,
+      "id": "h128-s11-sparse-0.1",
+      "label": "two",
+      "recall": 0.9056603773584906
+    },
+    {
+      "clips": 425,
+      "id": "h128-s11-sparse-0.1",
+      "label": "up",
+      "recall": 0.9270588235294117
+    },
+    {
+      "clips": 165,
+      "id": "h128-s11-sparse-0.1",
+      "label": "visual",
+      "recall": 0.8909090909090909
+    },
+    {
+      "clips": 206,
+      "id": "h128-s11-sparse-0.1",
+      "label": "wow",
+      "recall": 0.8689320388349514
+    },
+    {
+      "clips": 419,
+      "id": "h128-s11-sparse-0.1",
+      "label": "yes",
+      "recall": 0.9379474940334129
+    },
+    {
+      "clips": 418,
+      "id": "h128-s11-sparse-0.1",
+      "label": "zero",
+      "recall": 0.8779904306220095
+    },
+    {
+      "clips": 165,
+      "id": "h128-s11-sparse-0.2",
+      "label": "backward",
+      "recall": 0.896969696969697
+    },
+    {
+      "clips": 207,
+      "id": "h128-s11-sparse-0.2",
+      "label": "bed",
+      "recall": 0.8695652173913043
+    },
+    {
+      "clips": 185,
+      "id": "h128-s11-sparse-0.2",
+      "label": "bird",
+      "recall": 0.8864864864864865
+    },
+    {
+      "clips": 194,
+      "id": "h128-s11-sparse-0.2",
+      "label": "cat",
+      "recall": 0.8917525773195877
+    },
+    {
+      "clips": 220,
+      "id": "h128-s11-sparse-0.2",
+      "label": "dog",
+      "recall": 0.8454545454545455
+    },
+    {
+      "clips": 406,
+      "id": "h128-s11-sparse-0.2",
+      "label": "down",
+      "recall": 0.8152709359605911
+    },
+    {
+      "clips": 408,
+      "id": "h128-s11-sparse-0.2",
+      "label": "eight",
+      "recall": 0.8946078431372549
+    },
+    {
+      "clips": 445,
+      "id": "h128-s11-sparse-0.2",
+      "label": "five",
+      "recall": 0.9101123595505618
+    },
+    {
+      "clips": 172,
+      "id": "h128-s11-sparse-0.2",
+      "label": "follow",
+      "recall": 0.8313953488372093
+    },
+    {
+      "clips": 155,
+      "id": "h128-s11-sparse-0.2",
+      "label": "forward",
+      "recall": 0.8774193548387097
+    },
+    {
+      "clips": 400,
+      "id": "h128-s11-sparse-0.2",
+      "label": "four",
+      "recall": 0.7925
+    },
+    {
+      "clips": 402,
+      "id": "h128-s11-sparse-0.2",
+      "label": "go",
+      "recall": 0.8308457711442786
+    },
+    {
+      "clips": 203,
+      "id": "h128-s11-sparse-0.2",
+      "label": "happy",
+      "recall": 0.8817733990147784
+    },
+    {
+      "clips": 191,
+      "id": "h128-s11-sparse-0.2",
+      "label": "house",
+      "recall": 0.8848167539267016
+    },
+    {
+      "clips": 161,
+      "id": "h128-s11-sparse-0.2",
+      "label": "learn",
+      "recall": 0.7142857142857143
+    },
+    {
+      "clips": 412,
+      "id": "h128-s11-sparse-0.2",
+      "label": "left",
+      "recall": 0.9199029126213593
+    },
+    {
+      "clips": 195,
+      "id": "h128-s11-sparse-0.2",
+      "label": "marvin",
+      "recall": 0.8923076923076924
+    },
+    {
+      "clips": 408,
+      "id": "h128-s11-sparse-0.2",
+      "label": "nine",
+      "recall": 0.8848039215686274
+    },
+    {
+      "clips": 405,
+      "id": "h128-s11-sparse-0.2",
+      "label": "no",
+      "recall": 0.8395061728395061
+    },
+    {
+      "clips": 402,
+      "id": "h128-s11-sparse-0.2",
+      "label": "off",
+      "recall": 0.8631840796019901
+    },
+    {
+      "clips": 396,
+      "id": "h128-s11-sparse-0.2",
+      "label": "on",
+      "recall": 0.9090909090909091
+    },
+    {
+      "clips": 399,
+      "id": "h128-s11-sparse-0.2",
+      "label": "one",
+      "recall": 0.9223057644110275
+    },
+    {
+      "clips": 396,
+      "id": "h128-s11-sparse-0.2",
+      "label": "right",
+      "recall": 0.9116161616161617
+    },
+    {
+      "clips": 406,
+      "id": "h128-s11-sparse-0.2",
+      "label": "seven",
+      "recall": 0.9630541871921182
+    },
+    {
+      "clips": 212,
+      "id": "h128-s11-sparse-0.2",
+      "label": "sheila",
+      "recall": 0.9433962264150944
+    },
+    {
+      "clips": 394,
+      "id": "h128-s11-sparse-0.2",
+      "label": "six",
+      "recall": 0.9670050761421319
+    },
+    {
+      "clips": 411,
+      "id": "h128-s11-sparse-0.2",
+      "label": "stop",
+      "recall": 0.9610705596107056
+    },
+    {
+      "clips": 405,
+      "id": "h128-s11-sparse-0.2",
+      "label": "three",
+      "recall": 0.8839506172839506
+    },
+    {
+      "clips": 193,
+      "id": "h128-s11-sparse-0.2",
+      "label": "tree",
+      "recall": 0.8704663212435233
+    },
+    {
+      "clips": 424,
+      "id": "h128-s11-sparse-0.2",
+      "label": "two",
+      "recall": 0.910377358490566
+    },
+    {
+      "clips": 425,
+      "id": "h128-s11-sparse-0.2",
+      "label": "up",
+      "recall": 0.9176470588235294
+    },
+    {
+      "clips": 165,
+      "id": "h128-s11-sparse-0.2",
+      "label": "visual",
+      "recall": 0.8787878787878788
+    },
+    {
+      "clips": 206,
+      "id": "h128-s11-sparse-0.2",
+      "label": "wow",
+      "recall": 0.8640776699029126
+    },
+    {
+      "clips": 419,
+      "id": "h128-s11-sparse-0.2",
+      "label": "yes",
+      "recall": 0.9403341288782816
+    },
+    {
+      "clips": 418,
+      "id": "h128-s11-sparse-0.2",
+      "label": "zero",
+      "recall": 0.8971291866028708
+    },
+    {
+      "clips": 165,
+      "id": "h128-s11-sparse-0.4",
+      "label": "backward",
+      "recall": 0.8909090909090909
+    },
+    {
+      "clips": 207,
+      "id": "h128-s11-sparse-0.4",
+      "label": "bed",
+      "recall": 0.8309178743961353
+    },
+    {
+      "clips": 185,
+      "id": "h128-s11-sparse-0.4",
+      "label": "bird",
+      "recall": 0.827027027027027
+    },
+    {
+      "clips": 194,
+      "id": "h128-s11-sparse-0.4",
+      "label": "cat",
+      "recall": 0.865979381443299
+    },
+    {
+      "clips": 220,
+      "id": "h128-s11-sparse-0.4",
+      "label": "dog",
+      "recall": 0.8045454545454546
+    },
+    {
+      "clips": 406,
+      "id": "h128-s11-sparse-0.4",
+      "label": "down",
+      "recall": 0.7660098522167488
+    },
+    {
+      "clips": 408,
+      "id": "h128-s11-sparse-0.4",
+      "label": "eight",
+      "recall": 0.8602941176470589
+    },
+    {
+      "clips": 445,
+      "id": "h128-s11-sparse-0.4",
+      "label": "five",
+      "recall": 0.8539325842696629
+    },
+    {
+      "clips": 172,
+      "id": "h128-s11-sparse-0.4",
+      "label": "follow",
+      "recall": 0.8023255813953488
+    },
+    {
+      "clips": 155,
+      "id": "h128-s11-sparse-0.4",
+      "label": "forward",
+      "recall": 0.7677419354838709
+    },
+    {
+      "clips": 400,
+      "id": "h128-s11-sparse-0.4",
+      "label": "four",
+      "recall": 0.7375
+    },
+    {
+      "clips": 402,
+      "id": "h128-s11-sparse-0.4",
+      "label": "go",
+      "recall": 0.8009950248756219
+    },
+    {
+      "clips": 203,
+      "id": "h128-s11-sparse-0.4",
+      "label": "happy",
+      "recall": 0.8719211822660099
+    },
+    {
+      "clips": 191,
+      "id": "h128-s11-sparse-0.4",
+      "label": "house",
+      "recall": 0.8638743455497382
+    },
+    {
+      "clips": 161,
+      "id": "h128-s11-sparse-0.4",
+      "label": "learn",
+      "recall": 0.7080745341614907
+    },
+    {
+      "clips": 412,
+      "id": "h128-s11-sparse-0.4",
+      "label": "left",
+      "recall": 0.912621359223301
+    },
+    {
+      "clips": 195,
+      "id": "h128-s11-sparse-0.4",
+      "label": "marvin",
+      "recall": 0.8564102564102564
+    },
+    {
+      "clips": 408,
+      "id": "h128-s11-sparse-0.4",
+      "label": "nine",
+      "recall": 0.8161764705882353
+    },
+    {
+      "clips": 405,
+      "id": "h128-s11-sparse-0.4",
+      "label": "no",
+      "recall": 0.7950617283950617
+    },
+    {
+      "clips": 402,
+      "id": "h128-s11-sparse-0.4",
+      "label": "off",
+      "recall": 0.8407960199004975
+    },
+    {
+      "clips": 396,
+      "id": "h128-s11-sparse-0.4",
+      "label": "on",
+      "recall": 0.898989898989899
+    },
+    {
+      "clips": 399,
+      "id": "h128-s11-sparse-0.4",
+      "label": "one",
+      "recall": 0.8872180451127819
+    },
+    {
+      "clips": 396,
+      "id": "h128-s11-sparse-0.4",
+      "label": "right",
+      "recall": 0.8686868686868687
+    },
+    {
+      "clips": 406,
+      "id": "h128-s11-sparse-0.4",
+      "label": "seven",
+      "recall": 0.9384236453201971
+    },
+    {
+      "clips": 212,
+      "id": "h128-s11-sparse-0.4",
+      "label": "sheila",
+      "recall": 0.9245283018867925
+    },
+    {
+      "clips": 394,
+      "id": "h128-s11-sparse-0.4",
+      "label": "six",
+      "recall": 0.9568527918781726
+    },
+    {
+      "clips": 411,
+      "id": "h128-s11-sparse-0.4",
+      "label": "stop",
+      "recall": 0.948905109489051
+    },
+    {
+      "clips": 405,
+      "id": "h128-s11-sparse-0.4",
+      "label": "three",
+      "recall": 0.8740740740740741
+    },
+    {
+      "clips": 193,
+      "id": "h128-s11-sparse-0.4",
+      "label": "tree",
+      "recall": 0.8393782383419689
+    },
+    {
+      "clips": 424,
+      "id": "h128-s11-sparse-0.4",
+      "label": "two",
+      "recall": 0.8820754716981132
+    },
+    {
+      "clips": 425,
+      "id": "h128-s11-sparse-0.4",
+      "label": "up",
+      "recall": 0.9035294117647059
+    },
+    {
+      "clips": 165,
+      "id": "h128-s11-sparse-0.4",
+      "label": "visual",
+      "recall": 0.8181818181818182
+    },
+    {
+      "clips": 206,
+      "id": "h128-s11-sparse-0.4",
+      "label": "wow",
+      "recall": 0.8446601941747572
+    },
+    {
+      "clips": 419,
+      "id": "h128-s11-sparse-0.4",
+      "label": "yes",
+      "recall": 0.9379474940334129
+    },
+    {
+      "clips": 418,
+      "id": "h128-s11-sparse-0.4",
+      "label": "zero",
+      "recall": 0.8875598086124402
+    },
+    {
+      "clips": 165,
+      "id": "summary-s11-summary-0",
+      "label": "backward",
+      "recall": 0.18787878787878787
+    },
+    {
+      "clips": 207,
+      "id": "summary-s11-summary-0",
+      "label": "bed",
+      "recall": 0.42995169082125606
+    },
+    {
+      "clips": 185,
+      "id": "summary-s11-summary-0",
+      "label": "bird",
+      "recall": 0.6108108108108108
+    },
+    {
+      "clips": 194,
+      "id": "summary-s11-summary-0",
+      "label": "cat",
+      "recall": 0.4020618556701031
+    },
+    {
+      "clips": 220,
+      "id": "summary-s11-summary-0",
+      "label": "dog",
+      "recall": 0.15454545454545454
+    },
+    {
+      "clips": 406,
+      "id": "summary-s11-summary-0",
+      "label": "down",
+      "recall": 0.2044334975369458
+    },
+    {
+      "clips": 408,
+      "id": "summary-s11-summary-0",
+      "label": "eight",
+      "recall": 0.6176470588235294
+    },
+    {
+      "clips": 445,
+      "id": "summary-s11-summary-0",
+      "label": "five",
+      "recall": 0.39325842696629215
+    },
+    {
+      "clips": 172,
+      "id": "summary-s11-summary-0",
+      "label": "follow",
+      "recall": 0.19767441860465115
+    },
+    {
+      "clips": 155,
+      "id": "summary-s11-summary-0",
+      "label": "forward",
+      "recall": 0.2
+    },
+    {
+      "clips": 400,
+      "id": "summary-s11-summary-0",
+      "label": "four",
+      "recall": 0.48
+    },
+    {
+      "clips": 402,
+      "id": "summary-s11-summary-0",
+      "label": "go",
+      "recall": 0.32338308457711445
+    },
+    {
+      "clips": 203,
+      "id": "summary-s11-summary-0",
+      "label": "happy",
+      "recall": 0.42857142857142855
+    },
+    {
+      "clips": 191,
+      "id": "summary-s11-summary-0",
+      "label": "house",
+      "recall": 0.19895287958115182
+    },
+    {
+      "clips": 161,
+      "id": "summary-s11-summary-0",
+      "label": "learn",
+      "recall": 0.2981366459627329
+    },
+    {
+      "clips": 412,
+      "id": "summary-s11-summary-0",
+      "label": "left",
+      "recall": 0.3300970873786408
+    },
+    {
+      "clips": 195,
+      "id": "summary-s11-summary-0",
+      "label": "marvin",
+      "recall": 0.26153846153846155
+    },
+    {
+      "clips": 408,
+      "id": "summary-s11-summary-0",
+      "label": "nine",
+      "recall": 0.5024509803921569
+    },
+    {
+      "clips": 405,
+      "id": "summary-s11-summary-0",
+      "label": "no",
+      "recall": 0.21975308641975308
+    },
+    {
+      "clips": 402,
+      "id": "summary-s11-summary-0",
+      "label": "off",
+      "recall": 0.48258706467661694
+    },
+    {
+      "clips": 396,
+      "id": "summary-s11-summary-0",
+      "label": "on",
+      "recall": 0.43434343434343436
+    },
+    {
+      "clips": 399,
+      "id": "summary-s11-summary-0",
+      "label": "one",
+      "recall": 0.2982456140350877
+    },
+    {
+      "clips": 396,
+      "id": "summary-s11-summary-0",
+      "label": "right",
+      "recall": 0.2828282828282828
+    },
+    {
+      "clips": 406,
+      "id": "summary-s11-summary-0",
+      "label": "seven",
+      "recall": 0.5098522167487685
+    },
+    {
+      "clips": 212,
+      "id": "summary-s11-summary-0",
+      "label": "sheila",
+      "recall": 0.46226415094339623
+    },
+    {
+      "clips": 394,
+      "id": "summary-s11-summary-0",
+      "label": "six",
+      "recall": 0.7436548223350253
+    },
+    {
+      "clips": 411,
+      "id": "summary-s11-summary-0",
+      "label": "stop",
+      "recall": 0.5523114355231143
+    },
+    {
+      "clips": 405,
+      "id": "summary-s11-summary-0",
+      "label": "three",
+      "recall": 0.43703703703703706
+    },
+    {
+      "clips": 193,
+      "id": "summary-s11-summary-0",
+      "label": "tree",
+      "recall": 0.5025906735751295
+    },
+    {
+      "clips": 424,
+      "id": "summary-s11-summary-0",
+      "label": "two",
+      "recall": 0.39622641509433965
+    },
+    {
+      "clips": 425,
+      "id": "summary-s11-summary-0",
+      "label": "up",
+      "recall": 0.4964705882352941
+    },
+    {
+      "clips": 165,
+      "id": "summary-s11-summary-0",
+      "label": "visual",
+      "recall": 0.26666666666666666
+    },
+    {
+      "clips": 206,
+      "id": "summary-s11-summary-0",
+      "label": "wow",
+      "recall": 0.3737864077669903
+    },
+    {
+      "clips": 419,
+      "id": "summary-s11-summary-0",
+      "label": "yes",
+      "recall": 0.5155131264916468
+    },
+    {
+      "clips": 418,
+      "id": "summary-s11-summary-0",
+      "label": "zero",
+      "recall": 0.45215311004784686
+    },
+    {
+      "clips": 165,
+      "id": "cnn-s11-cnn-0",
+      "label": "backward",
+      "recall": 0.7636363636363637
+    },
+    {
+      "clips": 207,
+      "id": "cnn-s11-cnn-0",
+      "label": "bed",
+      "recall": 0.8357487922705314
+    },
+    {
+      "clips": 185,
+      "id": "cnn-s11-cnn-0",
+      "label": "bird",
+      "recall": 0.7621621621621621
+    },
+    {
+      "clips": 194,
+      "id": "cnn-s11-cnn-0",
+      "label": "cat",
+      "recall": 0.8814432989690721
+    },
+    {
+      "clips": 220,
+      "id": "cnn-s11-cnn-0",
+      "label": "dog",
+      "recall": 0.7681818181818182
+    },
+    {
+      "clips": 406,
+      "id": "cnn-s11-cnn-0",
+      "label": "down",
+      "recall": 0.8448275862068966
+    },
+    {
+      "clips": 408,
+      "id": "cnn-s11-cnn-0",
+      "label": "eight",
+      "recall": 0.9558823529411765
+    },
+    {
+      "clips": 445,
+      "id": "cnn-s11-cnn-0",
+      "label": "five",
+      "recall": 0.9101123595505618
+    },
+    {
+      "clips": 172,
+      "id": "cnn-s11-cnn-0",
+      "label": "follow",
+      "recall": 0.7848837209302325
+    },
+    {
+      "clips": 155,
+      "id": "cnn-s11-cnn-0",
+      "label": "forward",
+      "recall": 0.7096774193548387
+    },
+    {
+      "clips": 400,
+      "id": "cnn-s11-cnn-0",
+      "label": "four",
+      "recall": 0.8
+    },
+    {
+      "clips": 402,
+      "id": "cnn-s11-cnn-0",
+      "label": "go",
+      "recall": 0.8009950248756219
+    },
+    {
+      "clips": 203,
+      "id": "cnn-s11-cnn-0",
+      "label": "happy",
+      "recall": 0.8768472906403941
+    },
+    {
+      "clips": 191,
+      "id": "cnn-s11-cnn-0",
+      "label": "house",
+      "recall": 0.9057591623036649
+    },
+    {
+      "clips": 161,
+      "id": "cnn-s11-cnn-0",
+      "label": "learn",
+      "recall": 0.7453416149068323
+    },
+    {
+      "clips": 412,
+      "id": "cnn-s11-cnn-0",
+      "label": "left",
+      "recall": 0.8737864077669902
+    },
+    {
+      "clips": 195,
+      "id": "cnn-s11-cnn-0",
+      "label": "marvin",
+      "recall": 0.8102564102564103
+    },
+    {
+      "clips": 408,
+      "id": "cnn-s11-cnn-0",
+      "label": "nine",
+      "recall": 0.8995098039215687
+    },
+    {
+      "clips": 405,
+      "id": "cnn-s11-cnn-0",
+      "label": "no",
+      "recall": 0.8641975308641975
+    },
+    {
+      "clips": 402,
+      "id": "cnn-s11-cnn-0",
+      "label": "off",
+      "recall": 0.8432835820895522
+    },
+    {
+      "clips": 396,
+      "id": "cnn-s11-cnn-0",
+      "label": "on",
+      "recall": 0.8560606060606061
+    },
+    {
+      "clips": 399,
+      "id": "cnn-s11-cnn-0",
+      "label": "one",
+      "recall": 0.8571428571428571
+    },
+    {
+      "clips": 396,
+      "id": "cnn-s11-cnn-0",
+      "label": "right",
+      "recall": 0.8181818181818182
+    },
+    {
+      "clips": 406,
+      "id": "cnn-s11-cnn-0",
+      "label": "seven",
+      "recall": 0.9630541871921182
+    },
+    {
+      "clips": 212,
+      "id": "cnn-s11-cnn-0",
+      "label": "sheila",
+      "recall": 0.8632075471698113
+    },
+    {
+      "clips": 394,
+      "id": "cnn-s11-cnn-0",
+      "label": "six",
+      "recall": 0.9060913705583756
+    },
+    {
+      "clips": 411,
+      "id": "cnn-s11-cnn-0",
+      "label": "stop",
+      "recall": 0.9099756690997567
+    },
+    {
+      "clips": 405,
+      "id": "cnn-s11-cnn-0",
+      "label": "three",
+      "recall": 0.782716049382716
+    },
+    {
+      "clips": 193,
+      "id": "cnn-s11-cnn-0",
+      "label": "tree",
+      "recall": 0.8652849740932642
+    },
+    {
+      "clips": 424,
+      "id": "cnn-s11-cnn-0",
+      "label": "two",
+      "recall": 0.8820754716981132
+    },
+    {
+      "clips": 425,
+      "id": "cnn-s11-cnn-0",
+      "label": "up",
+      "recall": 0.908235294117647
+    },
+    {
+      "clips": 165,
+      "id": "cnn-s11-cnn-0",
+      "label": "visual",
+      "recall": 0.8606060606060606
+    },
+    {
+      "clips": 206,
+      "id": "cnn-s11-cnn-0",
+      "label": "wow",
+      "recall": 0.7912621359223301
+    },
+    {
+      "clips": 419,
+      "id": "cnn-s11-cnn-0",
+      "label": "yes",
+      "recall": 0.9594272076372315
+    },
+    {
+      "clips": 418,
+      "id": "cnn-s11-cnn-0",
+      "label": "zero",
+      "recall": 0.8923444976076556
+    },
+    {
+      "clips": 165,
+      "id": "h128-s23-dense-0",
+      "label": "backward",
+      "recall": 0.8848484848484849
+    },
+    {
+      "clips": 207,
+      "id": "h128-s23-dense-0",
+      "label": "bed",
+      "recall": 0.9178743961352657
+    },
+    {
+      "clips": 185,
+      "id": "h128-s23-dense-0",
+      "label": "bird",
+      "recall": 0.827027027027027
+    },
+    {
+      "clips": 194,
+      "id": "h128-s23-dense-0",
+      "label": "cat",
+      "recall": 0.8402061855670103
+    },
+    {
+      "clips": 220,
+      "id": "h128-s23-dense-0",
+      "label": "dog",
+      "recall": 0.8727272727272727
+    },
+    {
+      "clips": 406,
+      "id": "h128-s23-dense-0",
+      "label": "down",
+      "recall": 0.9113300492610837
+    },
+    {
+      "clips": 408,
+      "id": "h128-s23-dense-0",
+      "label": "eight",
+      "recall": 0.8308823529411765
+    },
+    {
+      "clips": 445,
+      "id": "h128-s23-dense-0",
+      "label": "five",
+      "recall": 0.8629213483146068
+    },
+    {
+      "clips": 172,
+      "id": "h128-s23-dense-0",
+      "label": "follow",
+      "recall": 0.8255813953488372
+    },
+    {
+      "clips": 155,
+      "id": "h128-s23-dense-0",
+      "label": "forward",
+      "recall": 0.7225806451612903
+    },
+    {
+      "clips": 400,
+      "id": "h128-s23-dense-0",
+      "label": "four",
+      "recall": 0.8775
+    },
+    {
+      "clips": 402,
+      "id": "h128-s23-dense-0",
+      "label": "go",
+      "recall": 0.8756218905472637
+    },
+    {
+      "clips": 203,
+      "id": "h128-s23-dense-0",
+      "label": "happy",
+      "recall": 0.8866995073891626
+    },
+    {
+      "clips": 191,
+      "id": "h128-s23-dense-0",
+      "label": "house",
+      "recall": 0.8952879581151832
+    },
+    {
+      "clips": 161,
+      "id": "h128-s23-dense-0",
+      "label": "learn",
+      "recall": 0.8509316770186336
+    },
+    {
+      "clips": 412,
+      "id": "h128-s23-dense-0",
+      "label": "left",
+      "recall": 0.9077669902912622
+    },
+    {
+      "clips": 195,
+      "id": "h128-s23-dense-0",
+      "label": "marvin",
+      "recall": 0.9128205128205128
+    },
+    {
+      "clips": 408,
+      "id": "h128-s23-dense-0",
+      "label": "nine",
+      "recall": 0.8848039215686274
+    },
+    {
+      "clips": 405,
+      "id": "h128-s23-dense-0",
+      "label": "no",
+      "recall": 0.8962962962962963
+    },
+    {
+      "clips": 402,
+      "id": "h128-s23-dense-0",
+      "label": "off",
+      "recall": 0.9203980099502488
+    },
+    {
+      "clips": 396,
+      "id": "h128-s23-dense-0",
+      "label": "on",
+      "recall": 0.898989898989899
+    },
+    {
+      "clips": 399,
+      "id": "h128-s23-dense-0",
+      "label": "one",
+      "recall": 0.8847117794486216
+    },
+    {
+      "clips": 396,
+      "id": "h128-s23-dense-0",
+      "label": "right",
+      "recall": 0.8838383838383839
+    },
+    {
+      "clips": 406,
+      "id": "h128-s23-dense-0",
+      "label": "seven",
+      "recall": 0.9704433497536946
+    },
+    {
+      "clips": 212,
+      "id": "h128-s23-dense-0",
+      "label": "sheila",
+      "recall": 0.8867924528301887
+    },
+    {
+      "clips": 394,
+      "id": "h128-s23-dense-0",
+      "label": "six",
+      "recall": 0.9568527918781726
+    },
+    {
+      "clips": 411,
+      "id": "h128-s23-dense-0",
+      "label": "stop",
+      "recall": 0.9537712895377128
+    },
+    {
+      "clips": 405,
+      "id": "h128-s23-dense-0",
+      "label": "three",
+      "recall": 0.9333333333333333
+    },
+    {
+      "clips": 193,
+      "id": "h128-s23-dense-0",
+      "label": "tree",
+      "recall": 0.7616580310880829
+    },
+    {
+      "clips": 424,
+      "id": "h128-s23-dense-0",
+      "label": "two",
+      "recall": 0.9080188679245284
+    },
+    {
+      "clips": 425,
+      "id": "h128-s23-dense-0",
+      "label": "up",
+      "recall": 0.8847058823529412
+    },
+    {
+      "clips": 165,
+      "id": "h128-s23-dense-0",
+      "label": "visual",
+      "recall": 0.9454545454545454
+    },
+    {
+      "clips": 206,
+      "id": "h128-s23-dense-0",
+      "label": "wow",
+      "recall": 0.8689320388349514
+    },
+    {
+      "clips": 419,
+      "id": "h128-s23-dense-0",
+      "label": "yes",
+      "recall": 0.9618138424821002
+    },
+    {
+      "clips": 418,
+      "id": "h128-s23-dense-0",
+      "label": "zero",
+      "recall": 0.9425837320574163
+    },
+    {
+      "clips": 165,
+      "id": "h128-s23-accepted-0",
+      "label": "backward",
+      "recall": 0.8848484848484849
+    },
+    {
+      "clips": 207,
+      "id": "h128-s23-accepted-0",
+      "label": "bed",
+      "recall": 0.9178743961352657
+    },
+    {
+      "clips": 185,
+      "id": "h128-s23-accepted-0",
+      "label": "bird",
+      "recall": 0.827027027027027
+    },
+    {
+      "clips": 194,
+      "id": "h128-s23-accepted-0",
+      "label": "cat",
+      "recall": 0.8402061855670103
+    },
+    {
+      "clips": 220,
+      "id": "h128-s23-accepted-0",
+      "label": "dog",
+      "recall": 0.8727272727272727
+    },
+    {
+      "clips": 406,
+      "id": "h128-s23-accepted-0",
+      "label": "down",
+      "recall": 0.9113300492610837
+    },
+    {
+      "clips": 408,
+      "id": "h128-s23-accepted-0",
+      "label": "eight",
+      "recall": 0.8308823529411765
+    },
+    {
+      "clips": 445,
+      "id": "h128-s23-accepted-0",
+      "label": "five",
+      "recall": 0.8629213483146068
+    },
+    {
+      "clips": 172,
+      "id": "h128-s23-accepted-0",
+      "label": "follow",
+      "recall": 0.8255813953488372
+    },
+    {
+      "clips": 155,
+      "id": "h128-s23-accepted-0",
+      "label": "forward",
+      "recall": 0.7225806451612903
+    },
+    {
+      "clips": 400,
+      "id": "h128-s23-accepted-0",
+      "label": "four",
+      "recall": 0.8775
+    },
+    {
+      "clips": 402,
+      "id": "h128-s23-accepted-0",
+      "label": "go",
+      "recall": 0.8756218905472637
+    },
+    {
+      "clips": 203,
+      "id": "h128-s23-accepted-0",
+      "label": "happy",
+      "recall": 0.8866995073891626
+    },
+    {
+      "clips": 191,
+      "id": "h128-s23-accepted-0",
+      "label": "house",
+      "recall": 0.8952879581151832
+    },
+    {
+      "clips": 161,
+      "id": "h128-s23-accepted-0",
+      "label": "learn",
+      "recall": 0.8509316770186336
+    },
+    {
+      "clips": 412,
+      "id": "h128-s23-accepted-0",
+      "label": "left",
+      "recall": 0.9077669902912622
+    },
+    {
+      "clips": 195,
+      "id": "h128-s23-accepted-0",
+      "label": "marvin",
+      "recall": 0.9128205128205128
+    },
+    {
+      "clips": 408,
+      "id": "h128-s23-accepted-0",
+      "label": "nine",
+      "recall": 0.8848039215686274
+    },
+    {
+      "clips": 405,
+      "id": "h128-s23-accepted-0",
+      "label": "no",
+      "recall": 0.8962962962962963
+    },
+    {
+      "clips": 402,
+      "id": "h128-s23-accepted-0",
+      "label": "off",
+      "recall": 0.9203980099502488
+    },
+    {
+      "clips": 396,
+      "id": "h128-s23-accepted-0",
+      "label": "on",
+      "recall": 0.898989898989899
+    },
+    {
+      "clips": 399,
+      "id": "h128-s23-accepted-0",
+      "label": "one",
+      "recall": 0.8847117794486216
+    },
+    {
+      "clips": 396,
+      "id": "h128-s23-accepted-0",
+      "label": "right",
+      "recall": 0.8838383838383839
+    },
+    {
+      "clips": 406,
+      "id": "h128-s23-accepted-0",
+      "label": "seven",
+      "recall": 0.9704433497536946
+    },
+    {
+      "clips": 212,
+      "id": "h128-s23-accepted-0",
+      "label": "sheila",
+      "recall": 0.8867924528301887
+    },
+    {
+      "clips": 394,
+      "id": "h128-s23-accepted-0",
+      "label": "six",
+      "recall": 0.9568527918781726
+    },
+    {
+      "clips": 411,
+      "id": "h128-s23-accepted-0",
+      "label": "stop",
+      "recall": 0.9537712895377128
+    },
+    {
+      "clips": 405,
+      "id": "h128-s23-accepted-0",
+      "label": "three",
+      "recall": 0.9333333333333333
+    },
+    {
+      "clips": 193,
+      "id": "h128-s23-accepted-0",
+      "label": "tree",
+      "recall": 0.7616580310880829
+    },
+    {
+      "clips": 424,
+      "id": "h128-s23-accepted-0",
+      "label": "two",
+      "recall": 0.9080188679245284
+    },
+    {
+      "clips": 425,
+      "id": "h128-s23-accepted-0",
+      "label": "up",
+      "recall": 0.8847058823529412
+    },
+    {
+      "clips": 165,
+      "id": "h128-s23-accepted-0",
+      "label": "visual",
+      "recall": 0.9454545454545454
+    },
+    {
+      "clips": 206,
+      "id": "h128-s23-accepted-0",
+      "label": "wow",
+      "recall": 0.8689320388349514
+    },
+    {
+      "clips": 419,
+      "id": "h128-s23-accepted-0",
+      "label": "yes",
+      "recall": 0.9618138424821002
+    },
+    {
+      "clips": 418,
+      "id": "h128-s23-accepted-0",
+      "label": "zero",
+      "recall": 0.9425837320574163
+    },
+    {
+      "clips": 165,
+      "id": "h128-s23-accepted-0.05",
+      "label": "backward",
+      "recall": 0.8848484848484849
+    },
+    {
+      "clips": 207,
+      "id": "h128-s23-accepted-0.05",
+      "label": "bed",
+      "recall": 0.9178743961352657
+    },
+    {
+      "clips": 185,
+      "id": "h128-s23-accepted-0.05",
+      "label": "bird",
+      "recall": 0.8378378378378378
+    },
+    {
+      "clips": 194,
+      "id": "h128-s23-accepted-0.05",
+      "label": "cat",
+      "recall": 0.8505154639175257
+    },
+    {
+      "clips": 220,
+      "id": "h128-s23-accepted-0.05",
+      "label": "dog",
+      "recall": 0.8681818181818182
+    },
+    {
+      "clips": 406,
+      "id": "h128-s23-accepted-0.05",
+      "label": "down",
+      "recall": 0.9211822660098522
+    },
+    {
+      "clips": 408,
+      "id": "h128-s23-accepted-0.05",
+      "label": "eight",
+      "recall": 0.8382352941176471
+    },
+    {
+      "clips": 445,
+      "id": "h128-s23-accepted-0.05",
+      "label": "five",
+      "recall": 0.8606741573033708
+    },
+    {
+      "clips": 172,
+      "id": "h128-s23-accepted-0.05",
+      "label": "follow",
+      "recall": 0.8197674418604651
+    },
+    {
+      "clips": 155,
+      "id": "h128-s23-accepted-0.05",
+      "label": "forward",
+      "recall": 0.7225806451612903
+    },
+    {
+      "clips": 400,
+      "id": "h128-s23-accepted-0.05",
+      "label": "four",
+      "recall": 0.8775
+    },
+    {
+      "clips": 402,
+      "id": "h128-s23-accepted-0.05",
+      "label": "go",
+      "recall": 0.8582089552238806
+    },
+    {
+      "clips": 203,
+      "id": "h128-s23-accepted-0.05",
+      "label": "happy",
+      "recall": 0.8916256157635468
+    },
+    {
+      "clips": 191,
+      "id": "h128-s23-accepted-0.05",
+      "label": "house",
+      "recall": 0.8952879581151832
+    },
+    {
+      "clips": 161,
+      "id": "h128-s23-accepted-0.05",
+      "label": "learn",
+      "recall": 0.8509316770186336
+    },
+    {
+      "clips": 412,
+      "id": "h128-s23-accepted-0.05",
+      "label": "left",
+      "recall": 0.9101941747572816
+    },
+    {
+      "clips": 195,
+      "id": "h128-s23-accepted-0.05",
+      "label": "marvin",
+      "recall": 0.9128205128205128
+    },
+    {
+      "clips": 408,
+      "id": "h128-s23-accepted-0.05",
+      "label": "nine",
+      "recall": 0.8799019607843137
+    },
+    {
+      "clips": 405,
+      "id": "h128-s23-accepted-0.05",
+      "label": "no",
+      "recall": 0.8938271604938272
+    },
+    {
+      "clips": 402,
+      "id": "h128-s23-accepted-0.05",
+      "label": "off",
+      "recall": 0.917910447761194
+    },
+    {
+      "clips": 396,
+      "id": "h128-s23-accepted-0.05",
+      "label": "on",
+      "recall": 0.898989898989899
+    },
+    {
+      "clips": 399,
+      "id": "h128-s23-accepted-0.05",
+      "label": "one",
+      "recall": 0.8847117794486216
+    },
+    {
+      "clips": 396,
+      "id": "h128-s23-accepted-0.05",
+      "label": "right",
+      "recall": 0.8838383838383839
+    },
+    {
+      "clips": 406,
+      "id": "h128-s23-accepted-0.05",
+      "label": "seven",
+      "recall": 0.9704433497536946
+    },
+    {
+      "clips": 212,
+      "id": "h128-s23-accepted-0.05",
+      "label": "sheila",
+      "recall": 0.8867924528301887
+    },
+    {
+      "clips": 394,
+      "id": "h128-s23-accepted-0.05",
+      "label": "six",
+      "recall": 0.9568527918781726
+    },
+    {
+      "clips": 411,
+      "id": "h128-s23-accepted-0.05",
+      "label": "stop",
+      "recall": 0.9562043795620438
+    },
+    {
+      "clips": 405,
+      "id": "h128-s23-accepted-0.05",
+      "label": "three",
+      "recall": 0.9308641975308642
+    },
+    {
+      "clips": 193,
+      "id": "h128-s23-accepted-0.05",
+      "label": "tree",
+      "recall": 0.7512953367875648
+    },
+    {
+      "clips": 424,
+      "id": "h128-s23-accepted-0.05",
+      "label": "two",
+      "recall": 0.9127358490566038
+    },
+    {
+      "clips": 425,
+      "id": "h128-s23-accepted-0.05",
+      "label": "up",
+      "recall": 0.8870588235294118
+    },
+    {
+      "clips": 165,
+      "id": "h128-s23-accepted-0.05",
+      "label": "visual",
+      "recall": 0.9393939393939394
+    },
+    {
+      "clips": 206,
+      "id": "h128-s23-accepted-0.05",
+      "label": "wow",
+      "recall": 0.8689320388349514
+    },
+    {
+      "clips": 419,
+      "id": "h128-s23-accepted-0.05",
+      "label": "yes",
+      "recall": 0.964200477326969
+    },
+    {
+      "clips": 418,
+      "id": "h128-s23-accepted-0.05",
+      "label": "zero",
+      "recall": 0.9401913875598086
+    },
+    {
+      "clips": 165,
+      "id": "h128-s23-accepted-0.1",
+      "label": "backward",
+      "recall": 0.8727272727272727
+    },
+    {
+      "clips": 207,
+      "id": "h128-s23-accepted-0.1",
+      "label": "bed",
+      "recall": 0.9082125603864735
+    },
+    {
+      "clips": 185,
+      "id": "h128-s23-accepted-0.1",
+      "label": "bird",
+      "recall": 0.827027027027027
+    },
+    {
+      "clips": 194,
+      "id": "h128-s23-accepted-0.1",
+      "label": "cat",
+      "recall": 0.845360824742268
+    },
+    {
+      "clips": 220,
+      "id": "h128-s23-accepted-0.1",
+      "label": "dog",
+      "recall": 0.8772727272727273
+    },
+    {
+      "clips": 406,
+      "id": "h128-s23-accepted-0.1",
+      "label": "down",
+      "recall": 0.9064039408866995
+    },
+    {
+      "clips": 408,
+      "id": "h128-s23-accepted-0.1",
+      "label": "eight",
+      "recall": 0.8308823529411765
+    },
+    {
+      "clips": 445,
+      "id": "h128-s23-accepted-0.1",
+      "label": "five",
+      "recall": 0.8584269662921349
+    },
+    {
+      "clips": 172,
+      "id": "h128-s23-accepted-0.1",
+      "label": "follow",
+      "recall": 0.7965116279069767
+    },
+    {
+      "clips": 155,
+      "id": "h128-s23-accepted-0.1",
+      "label": "forward",
+      "recall": 0.7290322580645161
+    },
+    {
+      "clips": 400,
+      "id": "h128-s23-accepted-0.1",
+      "label": "four",
+      "recall": 0.8675
+    },
+    {
+      "clips": 402,
+      "id": "h128-s23-accepted-0.1",
+      "label": "go",
+      "recall": 0.8656716417910447
+    },
+    {
+      "clips": 203,
+      "id": "h128-s23-accepted-0.1",
+      "label": "happy",
+      "recall": 0.896551724137931
+    },
+    {
+      "clips": 191,
+      "id": "h128-s23-accepted-0.1",
+      "label": "house",
+      "recall": 0.8952879581151832
+    },
+    {
+      "clips": 161,
+      "id": "h128-s23-accepted-0.1",
+      "label": "learn",
+      "recall": 0.8385093167701864
+    },
+    {
+      "clips": 412,
+      "id": "h128-s23-accepted-0.1",
+      "label": "left",
+      "recall": 0.912621359223301
+    },
+    {
+      "clips": 195,
+      "id": "h128-s23-accepted-0.1",
+      "label": "marvin",
+      "recall": 0.9179487179487179
+    },
+    {
+      "clips": 408,
+      "id": "h128-s23-accepted-0.1",
+      "label": "nine",
+      "recall": 0.8799019607843137
+    },
+    {
+      "clips": 405,
+      "id": "h128-s23-accepted-0.1",
+      "label": "no",
+      "recall": 0.891358024691358
+    },
+    {
+      "clips": 402,
+      "id": "h128-s23-accepted-0.1",
+      "label": "off",
+      "recall": 0.927860696517413
+    },
+    {
+      "clips": 396,
+      "id": "h128-s23-accepted-0.1",
+      "label": "on",
+      "recall": 0.8914141414141414
+    },
+    {
+      "clips": 399,
+      "id": "h128-s23-accepted-0.1",
+      "label": "one",
+      "recall": 0.8796992481203008
+    },
+    {
+      "clips": 396,
+      "id": "h128-s23-accepted-0.1",
+      "label": "right",
+      "recall": 0.8838383838383839
+    },
+    {
+      "clips": 406,
+      "id": "h128-s23-accepted-0.1",
+      "label": "seven",
+      "recall": 0.9679802955665024
+    },
+    {
+      "clips": 212,
+      "id": "h128-s23-accepted-0.1",
+      "label": "sheila",
+      "recall": 0.8867924528301887
+    },
+    {
+      "clips": 394,
+      "id": "h128-s23-accepted-0.1",
+      "label": "six",
+      "recall": 0.9568527918781726
+    },
+    {
+      "clips": 411,
+      "id": "h128-s23-accepted-0.1",
+      "label": "stop",
+      "recall": 0.9586374695863747
+    },
+    {
+      "clips": 405,
+      "id": "h128-s23-accepted-0.1",
+      "label": "three",
+      "recall": 0.9308641975308642
+    },
+    {
+      "clips": 193,
+      "id": "h128-s23-accepted-0.1",
+      "label": "tree",
+      "recall": 0.7512953367875648
+    },
+    {
+      "clips": 424,
+      "id": "h128-s23-accepted-0.1",
+      "label": "two",
+      "recall": 0.9127358490566038
+    },
+    {
+      "clips": 425,
+      "id": "h128-s23-accepted-0.1",
+      "label": "up",
+      "recall": 0.8894117647058823
+    },
+    {
+      "clips": 165,
+      "id": "h128-s23-accepted-0.1",
+      "label": "visual",
+      "recall": 0.9333333333333333
+    },
+    {
+      "clips": 206,
+      "id": "h128-s23-accepted-0.1",
+      "label": "wow",
+      "recall": 0.8495145631067961
+    },
+    {
+      "clips": 419,
+      "id": "h128-s23-accepted-0.1",
+      "label": "yes",
+      "recall": 0.9713603818615751
+    },
+    {
+      "clips": 418,
+      "id": "h128-s23-accepted-0.1",
+      "label": "zero",
+      "recall": 0.9473684210526315
+    },
+    {
+      "clips": 165,
+      "id": "h128-s23-accepted-0.2",
+      "label": "backward",
+      "recall": 0.8727272727272727
+    },
+    {
+      "clips": 207,
+      "id": "h128-s23-accepted-0.2",
+      "label": "bed",
+      "recall": 0.8792270531400966
+    },
+    {
+      "clips": 185,
+      "id": "h128-s23-accepted-0.2",
+      "label": "bird",
+      "recall": 0.8324324324324325
+    },
+    {
+      "clips": 194,
+      "id": "h128-s23-accepted-0.2",
+      "label": "cat",
+      "recall": 0.8298969072164949
+    },
+    {
+      "clips": 220,
+      "id": "h128-s23-accepted-0.2",
+      "label": "dog",
+      "recall": 0.8772727272727273
+    },
+    {
+      "clips": 406,
+      "id": "h128-s23-accepted-0.2",
+      "label": "down",
+      "recall": 0.9187192118226601
+    },
+    {
+      "clips": 408,
+      "id": "h128-s23-accepted-0.2",
+      "label": "eight",
+      "recall": 0.8333333333333334
+    },
+    {
+      "clips": 445,
+      "id": "h128-s23-accepted-0.2",
+      "label": "five",
+      "recall": 0.8404494382022472
+    },
+    {
+      "clips": 172,
+      "id": "h128-s23-accepted-0.2",
+      "label": "follow",
+      "recall": 0.7790697674418605
+    },
+    {
+      "clips": 155,
+      "id": "h128-s23-accepted-0.2",
+      "label": "forward",
+      "recall": 0.7096774193548387
+    },
+    {
+      "clips": 400,
+      "id": "h128-s23-accepted-0.2",
+      "label": "four",
+      "recall": 0.865
+    },
+    {
+      "clips": 402,
+      "id": "h128-s23-accepted-0.2",
+      "label": "go",
+      "recall": 0.8656716417910447
+    },
+    {
+      "clips": 203,
+      "id": "h128-s23-accepted-0.2",
+      "label": "happy",
+      "recall": 0.8916256157635468
+    },
+    {
+      "clips": 191,
+      "id": "h128-s23-accepted-0.2",
+      "label": "house",
+      "recall": 0.8952879581151832
+    },
+    {
+      "clips": 161,
+      "id": "h128-s23-accepted-0.2",
+      "label": "learn",
+      "recall": 0.8136645962732919
+    },
+    {
+      "clips": 412,
+      "id": "h128-s23-accepted-0.2",
+      "label": "left",
+      "recall": 0.9101941747572816
+    },
+    {
+      "clips": 195,
+      "id": "h128-s23-accepted-0.2",
+      "label": "marvin",
+      "recall": 0.9076923076923077
+    },
+    {
+      "clips": 408,
+      "id": "h128-s23-accepted-0.2",
+      "label": "nine",
+      "recall": 0.8700980392156863
+    },
+    {
+      "clips": 405,
+      "id": "h128-s23-accepted-0.2",
+      "label": "no",
+      "recall": 0.9160493827160494
+    },
+    {
+      "clips": 402,
+      "id": "h128-s23-accepted-0.2",
+      "label": "off",
+      "recall": 0.9253731343283582
+    },
+    {
+      "clips": 396,
+      "id": "h128-s23-accepted-0.2",
+      "label": "on",
+      "recall": 0.8712121212121212
+    },
+    {
+      "clips": 399,
+      "id": "h128-s23-accepted-0.2",
+      "label": "one",
+      "recall": 0.8721804511278195
+    },
+    {
+      "clips": 396,
+      "id": "h128-s23-accepted-0.2",
+      "label": "right",
+      "recall": 0.8838383838383839
+    },
+    {
+      "clips": 406,
+      "id": "h128-s23-accepted-0.2",
+      "label": "seven",
+      "recall": 0.9655172413793104
+    },
+    {
+      "clips": 212,
+      "id": "h128-s23-accepted-0.2",
+      "label": "sheila",
+      "recall": 0.8820754716981132
+    },
+    {
+      "clips": 394,
+      "id": "h128-s23-accepted-0.2",
+      "label": "six",
+      "recall": 0.9593908629441624
+    },
+    {
+      "clips": 411,
+      "id": "h128-s23-accepted-0.2",
+      "label": "stop",
+      "recall": 0.9610705596107056
+    },
+    {
+      "clips": 405,
+      "id": "h128-s23-accepted-0.2",
+      "label": "three",
+      "recall": 0.9234567901234568
+    },
+    {
+      "clips": 193,
+      "id": "h128-s23-accepted-0.2",
+      "label": "tree",
+      "recall": 0.7461139896373057
+    },
+    {
+      "clips": 424,
+      "id": "h128-s23-accepted-0.2",
+      "label": "two",
+      "recall": 0.9080188679245284
+    },
+    {
+      "clips": 425,
+      "id": "h128-s23-accepted-0.2",
+      "label": "up",
+      "recall": 0.8823529411764706
+    },
+    {
+      "clips": 165,
+      "id": "h128-s23-accepted-0.2",
+      "label": "visual",
+      "recall": 0.9333333333333333
+    },
+    {
+      "clips": 206,
+      "id": "h128-s23-accepted-0.2",
+      "label": "wow",
+      "recall": 0.8592233009708737
+    },
+    {
+      "clips": 419,
+      "id": "h128-s23-accepted-0.2",
+      "label": "yes",
+      "recall": 0.9689737470167065
+    },
+    {
+      "clips": 418,
+      "id": "h128-s23-accepted-0.2",
+      "label": "zero",
+      "recall": 0.9401913875598086
+    },
+    {
+      "clips": 165,
+      "id": "h128-s23-accepted-0.4",
+      "label": "backward",
+      "recall": 0.8787878787878788
+    },
+    {
+      "clips": 207,
+      "id": "h128-s23-accepted-0.4",
+      "label": "bed",
+      "recall": 0.855072463768116
+    },
+    {
+      "clips": 185,
+      "id": "h128-s23-accepted-0.4",
+      "label": "bird",
+      "recall": 0.8054054054054054
+    },
+    {
+      "clips": 194,
+      "id": "h128-s23-accepted-0.4",
+      "label": "cat",
+      "recall": 0.845360824742268
+    },
+    {
+      "clips": 220,
+      "id": "h128-s23-accepted-0.4",
+      "label": "dog",
+      "recall": 0.8045454545454546
+    },
+    {
+      "clips": 406,
+      "id": "h128-s23-accepted-0.4",
+      "label": "down",
+      "recall": 0.8793103448275862
+    },
+    {
+      "clips": 408,
+      "id": "h128-s23-accepted-0.4",
+      "label": "eight",
+      "recall": 0.7843137254901961
+    },
+    {
+      "clips": 445,
+      "id": "h128-s23-accepted-0.4",
+      "label": "five",
+      "recall": 0.7438202247191011
+    },
+    {
+      "clips": 172,
+      "id": "h128-s23-accepted-0.4",
+      "label": "follow",
+      "recall": 0.7209302325581395
+    },
+    {
+      "clips": 155,
+      "id": "h128-s23-accepted-0.4",
+      "label": "forward",
+      "recall": 0.6709677419354839
+    },
+    {
+      "clips": 400,
+      "id": "h128-s23-accepted-0.4",
+      "label": "four",
+      "recall": 0.815
+    },
+    {
+      "clips": 402,
+      "id": "h128-s23-accepted-0.4",
+      "label": "go",
+      "recall": 0.8159203980099502
+    },
+    {
+      "clips": 203,
+      "id": "h128-s23-accepted-0.4",
+      "label": "happy",
+      "recall": 0.8719211822660099
+    },
+    {
+      "clips": 191,
+      "id": "h128-s23-accepted-0.4",
+      "label": "house",
+      "recall": 0.9057591623036649
+    },
+    {
+      "clips": 161,
+      "id": "h128-s23-accepted-0.4",
+      "label": "learn",
+      "recall": 0.8074534161490683
+    },
+    {
+      "clips": 412,
+      "id": "h128-s23-accepted-0.4",
+      "label": "left",
+      "recall": 0.8907766990291263
+    },
+    {
+      "clips": 195,
+      "id": "h128-s23-accepted-0.4",
+      "label": "marvin",
+      "recall": 0.8615384615384616
+    },
+    {
+      "clips": 408,
+      "id": "h128-s23-accepted-0.4",
+      "label": "nine",
+      "recall": 0.7892156862745098
+    },
+    {
+      "clips": 405,
+      "id": "h128-s23-accepted-0.4",
+      "label": "no",
+      "recall": 0.8716049382716049
+    },
+    {
+      "clips": 402,
+      "id": "h128-s23-accepted-0.4",
+      "label": "off",
+      "recall": 0.9054726368159204
+    },
+    {
+      "clips": 396,
+      "id": "h128-s23-accepted-0.4",
+      "label": "on",
+      "recall": 0.8434343434343434
+    },
+    {
+      "clips": 399,
+      "id": "h128-s23-accepted-0.4",
+      "label": "one",
+      "recall": 0.8270676691729323
+    },
+    {
+      "clips": 396,
+      "id": "h128-s23-accepted-0.4",
+      "label": "right",
+      "recall": 0.8434343434343434
+    },
+    {
+      "clips": 406,
+      "id": "h128-s23-accepted-0.4",
+      "label": "seven",
+      "recall": 0.9384236453201971
+    },
+    {
+      "clips": 212,
+      "id": "h128-s23-accepted-0.4",
+      "label": "sheila",
+      "recall": 0.8584905660377359
+    },
+    {
+      "clips": 394,
+      "id": "h128-s23-accepted-0.4",
+      "label": "six",
+      "recall": 0.9467005076142132
+    },
+    {
+      "clips": 411,
+      "id": "h128-s23-accepted-0.4",
+      "label": "stop",
+      "recall": 0.9367396593673966
+    },
+    {
+      "clips": 405,
+      "id": "h128-s23-accepted-0.4",
+      "label": "three",
+      "recall": 0.8716049382716049
+    },
+    {
+      "clips": 193,
+      "id": "h128-s23-accepted-0.4",
+      "label": "tree",
+      "recall": 0.6580310880829016
+    },
+    {
+      "clips": 424,
+      "id": "h128-s23-accepted-0.4",
+      "label": "two",
+      "recall": 0.9009433962264151
+    },
+    {
+      "clips": 425,
+      "id": "h128-s23-accepted-0.4",
+      "label": "up",
+      "recall": 0.8658823529411764
+    },
+    {
+      "clips": 165,
+      "id": "h128-s23-accepted-0.4",
+      "label": "visual",
+      "recall": 0.8909090909090909
+    },
+    {
+      "clips": 206,
+      "id": "h128-s23-accepted-0.4",
+      "label": "wow",
+      "recall": 0.7961165048543689
+    },
+    {
+      "clips": 419,
+      "id": "h128-s23-accepted-0.4",
+      "label": "yes",
+      "recall": 0.9474940334128878
+    },
+    {
+      "clips": 418,
+      "id": "h128-s23-accepted-0.4",
+      "label": "zero",
+      "recall": 0.930622009569378
+    },
+    {
+      "clips": 165,
+      "id": "h128-s23-sparse-0",
+      "label": "backward",
+      "recall": 0.8848484848484849
+    },
+    {
+      "clips": 207,
+      "id": "h128-s23-sparse-0",
+      "label": "bed",
+      "recall": 0.9178743961352657
+    },
+    {
+      "clips": 185,
+      "id": "h128-s23-sparse-0",
+      "label": "bird",
+      "recall": 0.827027027027027
+    },
+    {
+      "clips": 194,
+      "id": "h128-s23-sparse-0",
+      "label": "cat",
+      "recall": 0.8402061855670103
+    },
+    {
+      "clips": 220,
+      "id": "h128-s23-sparse-0",
+      "label": "dog",
+      "recall": 0.8727272727272727
+    },
+    {
+      "clips": 406,
+      "id": "h128-s23-sparse-0",
+      "label": "down",
+      "recall": 0.9113300492610837
+    },
+    {
+      "clips": 408,
+      "id": "h128-s23-sparse-0",
+      "label": "eight",
+      "recall": 0.8308823529411765
+    },
+    {
+      "clips": 445,
+      "id": "h128-s23-sparse-0",
+      "label": "five",
+      "recall": 0.8629213483146068
+    },
+    {
+      "clips": 172,
+      "id": "h128-s23-sparse-0",
+      "label": "follow",
+      "recall": 0.8255813953488372
+    },
+    {
+      "clips": 155,
+      "id": "h128-s23-sparse-0",
+      "label": "forward",
+      "recall": 0.7225806451612903
+    },
+    {
+      "clips": 400,
+      "id": "h128-s23-sparse-0",
+      "label": "four",
+      "recall": 0.8775
+    },
+    {
+      "clips": 402,
+      "id": "h128-s23-sparse-0",
+      "label": "go",
+      "recall": 0.8756218905472637
+    },
+    {
+      "clips": 203,
+      "id": "h128-s23-sparse-0",
+      "label": "happy",
+      "recall": 0.8866995073891626
+    },
+    {
+      "clips": 191,
+      "id": "h128-s23-sparse-0",
+      "label": "house",
+      "recall": 0.8952879581151832
+    },
+    {
+      "clips": 161,
+      "id": "h128-s23-sparse-0",
+      "label": "learn",
+      "recall": 0.8509316770186336
+    },
+    {
+      "clips": 412,
+      "id": "h128-s23-sparse-0",
+      "label": "left",
+      "recall": 0.9077669902912622
+    },
+    {
+      "clips": 195,
+      "id": "h128-s23-sparse-0",
+      "label": "marvin",
+      "recall": 0.9128205128205128
+    },
+    {
+      "clips": 408,
+      "id": "h128-s23-sparse-0",
+      "label": "nine",
+      "recall": 0.8848039215686274
+    },
+    {
+      "clips": 405,
+      "id": "h128-s23-sparse-0",
+      "label": "no",
+      "recall": 0.8962962962962963
+    },
+    {
+      "clips": 402,
+      "id": "h128-s23-sparse-0",
+      "label": "off",
+      "recall": 0.9203980099502488
+    },
+    {
+      "clips": 396,
+      "id": "h128-s23-sparse-0",
+      "label": "on",
+      "recall": 0.898989898989899
+    },
+    {
+      "clips": 399,
+      "id": "h128-s23-sparse-0",
+      "label": "one",
+      "recall": 0.8847117794486216
+    },
+    {
+      "clips": 396,
+      "id": "h128-s23-sparse-0",
+      "label": "right",
+      "recall": 0.8838383838383839
+    },
+    {
+      "clips": 406,
+      "id": "h128-s23-sparse-0",
+      "label": "seven",
+      "recall": 0.9704433497536946
+    },
+    {
+      "clips": 212,
+      "id": "h128-s23-sparse-0",
+      "label": "sheila",
+      "recall": 0.8867924528301887
+    },
+    {
+      "clips": 394,
+      "id": "h128-s23-sparse-0",
+      "label": "six",
+      "recall": 0.9568527918781726
+    },
+    {
+      "clips": 411,
+      "id": "h128-s23-sparse-0",
+      "label": "stop",
+      "recall": 0.9537712895377128
+    },
+    {
+      "clips": 405,
+      "id": "h128-s23-sparse-0",
+      "label": "three",
+      "recall": 0.9333333333333333
+    },
+    {
+      "clips": 193,
+      "id": "h128-s23-sparse-0",
+      "label": "tree",
+      "recall": 0.7616580310880829
+    },
+    {
+      "clips": 424,
+      "id": "h128-s23-sparse-0",
+      "label": "two",
+      "recall": 0.9080188679245284
+    },
+    {
+      "clips": 425,
+      "id": "h128-s23-sparse-0",
+      "label": "up",
+      "recall": 0.8847058823529412
+    },
+    {
+      "clips": 165,
+      "id": "h128-s23-sparse-0",
+      "label": "visual",
+      "recall": 0.9454545454545454
+    },
+    {
+      "clips": 206,
+      "id": "h128-s23-sparse-0",
+      "label": "wow",
+      "recall": 0.8689320388349514
+    },
+    {
+      "clips": 419,
+      "id": "h128-s23-sparse-0",
+      "label": "yes",
+      "recall": 0.9618138424821002
+    },
+    {
+      "clips": 418,
+      "id": "h128-s23-sparse-0",
+      "label": "zero",
+      "recall": 0.9425837320574163
+    },
+    {
+      "clips": 165,
+      "id": "h128-s23-sparse-0.05",
+      "label": "backward",
+      "recall": 0.8848484848484849
+    },
+    {
+      "clips": 207,
+      "id": "h128-s23-sparse-0.05",
+      "label": "bed",
+      "recall": 0.9178743961352657
+    },
+    {
+      "clips": 185,
+      "id": "h128-s23-sparse-0.05",
+      "label": "bird",
+      "recall": 0.8378378378378378
+    },
+    {
+      "clips": 194,
+      "id": "h128-s23-sparse-0.05",
+      "label": "cat",
+      "recall": 0.8505154639175257
+    },
+    {
+      "clips": 220,
+      "id": "h128-s23-sparse-0.05",
+      "label": "dog",
+      "recall": 0.8681818181818182
+    },
+    {
+      "clips": 406,
+      "id": "h128-s23-sparse-0.05",
+      "label": "down",
+      "recall": 0.9211822660098522
+    },
+    {
+      "clips": 408,
+      "id": "h128-s23-sparse-0.05",
+      "label": "eight",
+      "recall": 0.8382352941176471
+    },
+    {
+      "clips": 445,
+      "id": "h128-s23-sparse-0.05",
+      "label": "five",
+      "recall": 0.8606741573033708
+    },
+    {
+      "clips": 172,
+      "id": "h128-s23-sparse-0.05",
+      "label": "follow",
+      "recall": 0.8197674418604651
+    },
+    {
+      "clips": 155,
+      "id": "h128-s23-sparse-0.05",
+      "label": "forward",
+      "recall": 0.7225806451612903
+    },
+    {
+      "clips": 400,
+      "id": "h128-s23-sparse-0.05",
+      "label": "four",
+      "recall": 0.8775
+    },
+    {
+      "clips": 402,
+      "id": "h128-s23-sparse-0.05",
+      "label": "go",
+      "recall": 0.8582089552238806
+    },
+    {
+      "clips": 203,
+      "id": "h128-s23-sparse-0.05",
+      "label": "happy",
+      "recall": 0.8916256157635468
+    },
+    {
+      "clips": 191,
+      "id": "h128-s23-sparse-0.05",
+      "label": "house",
+      "recall": 0.8952879581151832
+    },
+    {
+      "clips": 161,
+      "id": "h128-s23-sparse-0.05",
+      "label": "learn",
+      "recall": 0.8509316770186336
+    },
+    {
+      "clips": 412,
+      "id": "h128-s23-sparse-0.05",
+      "label": "left",
+      "recall": 0.9101941747572816
+    },
+    {
+      "clips": 195,
+      "id": "h128-s23-sparse-0.05",
+      "label": "marvin",
+      "recall": 0.9128205128205128
+    },
+    {
+      "clips": 408,
+      "id": "h128-s23-sparse-0.05",
+      "label": "nine",
+      "recall": 0.8799019607843137
+    },
+    {
+      "clips": 405,
+      "id": "h128-s23-sparse-0.05",
+      "label": "no",
+      "recall": 0.8938271604938272
+    },
+    {
+      "clips": 402,
+      "id": "h128-s23-sparse-0.05",
+      "label": "off",
+      "recall": 0.917910447761194
+    },
+    {
+      "clips": 396,
+      "id": "h128-s23-sparse-0.05",
+      "label": "on",
+      "recall": 0.898989898989899
+    },
+    {
+      "clips": 399,
+      "id": "h128-s23-sparse-0.05",
+      "label": "one",
+      "recall": 0.8847117794486216
+    },
+    {
+      "clips": 396,
+      "id": "h128-s23-sparse-0.05",
+      "label": "right",
+      "recall": 0.8838383838383839
+    },
+    {
+      "clips": 406,
+      "id": "h128-s23-sparse-0.05",
+      "label": "seven",
+      "recall": 0.9704433497536946
+    },
+    {
+      "clips": 212,
+      "id": "h128-s23-sparse-0.05",
+      "label": "sheila",
+      "recall": 0.8867924528301887
+    },
+    {
+      "clips": 394,
+      "id": "h128-s23-sparse-0.05",
+      "label": "six",
+      "recall": 0.9568527918781726
+    },
+    {
+      "clips": 411,
+      "id": "h128-s23-sparse-0.05",
+      "label": "stop",
+      "recall": 0.9562043795620438
+    },
+    {
+      "clips": 405,
+      "id": "h128-s23-sparse-0.05",
+      "label": "three",
+      "recall": 0.9308641975308642
+    },
+    {
+      "clips": 193,
+      "id": "h128-s23-sparse-0.05",
+      "label": "tree",
+      "recall": 0.7512953367875648
+    },
+    {
+      "clips": 424,
+      "id": "h128-s23-sparse-0.05",
+      "label": "two",
+      "recall": 0.9127358490566038
+    },
+    {
+      "clips": 425,
+      "id": "h128-s23-sparse-0.05",
+      "label": "up",
+      "recall": 0.8870588235294118
+    },
+    {
+      "clips": 165,
+      "id": "h128-s23-sparse-0.05",
+      "label": "visual",
+      "recall": 0.9393939393939394
+    },
+    {
+      "clips": 206,
+      "id": "h128-s23-sparse-0.05",
+      "label": "wow",
+      "recall": 0.8689320388349514
+    },
+    {
+      "clips": 419,
+      "id": "h128-s23-sparse-0.05",
+      "label": "yes",
+      "recall": 0.964200477326969
+    },
+    {
+      "clips": 418,
+      "id": "h128-s23-sparse-0.05",
+      "label": "zero",
+      "recall": 0.9401913875598086
+    },
+    {
+      "clips": 165,
+      "id": "h128-s23-sparse-0.1",
+      "label": "backward",
+      "recall": 0.8727272727272727
+    },
+    {
+      "clips": 207,
+      "id": "h128-s23-sparse-0.1",
+      "label": "bed",
+      "recall": 0.9082125603864735
+    },
+    {
+      "clips": 185,
+      "id": "h128-s23-sparse-0.1",
+      "label": "bird",
+      "recall": 0.827027027027027
+    },
+    {
+      "clips": 194,
+      "id": "h128-s23-sparse-0.1",
+      "label": "cat",
+      "recall": 0.845360824742268
+    },
+    {
+      "clips": 220,
+      "id": "h128-s23-sparse-0.1",
+      "label": "dog",
+      "recall": 0.8772727272727273
+    },
+    {
+      "clips": 406,
+      "id": "h128-s23-sparse-0.1",
+      "label": "down",
+      "recall": 0.9064039408866995
+    },
+    {
+      "clips": 408,
+      "id": "h128-s23-sparse-0.1",
+      "label": "eight",
+      "recall": 0.8308823529411765
+    },
+    {
+      "clips": 445,
+      "id": "h128-s23-sparse-0.1",
+      "label": "five",
+      "recall": 0.8584269662921349
+    },
+    {
+      "clips": 172,
+      "id": "h128-s23-sparse-0.1",
+      "label": "follow",
+      "recall": 0.7965116279069767
+    },
+    {
+      "clips": 155,
+      "id": "h128-s23-sparse-0.1",
+      "label": "forward",
+      "recall": 0.7290322580645161
+    },
+    {
+      "clips": 400,
+      "id": "h128-s23-sparse-0.1",
+      "label": "four",
+      "recall": 0.8675
+    },
+    {
+      "clips": 402,
+      "id": "h128-s23-sparse-0.1",
+      "label": "go",
+      "recall": 0.8656716417910447
+    },
+    {
+      "clips": 203,
+      "id": "h128-s23-sparse-0.1",
+      "label": "happy",
+      "recall": 0.896551724137931
+    },
+    {
+      "clips": 191,
+      "id": "h128-s23-sparse-0.1",
+      "label": "house",
+      "recall": 0.8952879581151832
+    },
+    {
+      "clips": 161,
+      "id": "h128-s23-sparse-0.1",
+      "label": "learn",
+      "recall": 0.8385093167701864
+    },
+    {
+      "clips": 412,
+      "id": "h128-s23-sparse-0.1",
+      "label": "left",
+      "recall": 0.912621359223301
+    },
+    {
+      "clips": 195,
+      "id": "h128-s23-sparse-0.1",
+      "label": "marvin",
+      "recall": 0.9179487179487179
+    },
+    {
+      "clips": 408,
+      "id": "h128-s23-sparse-0.1",
+      "label": "nine",
+      "recall": 0.8799019607843137
+    },
+    {
+      "clips": 405,
+      "id": "h128-s23-sparse-0.1",
+      "label": "no",
+      "recall": 0.891358024691358
+    },
+    {
+      "clips": 402,
+      "id": "h128-s23-sparse-0.1",
+      "label": "off",
+      "recall": 0.927860696517413
+    },
+    {
+      "clips": 396,
+      "id": "h128-s23-sparse-0.1",
+      "label": "on",
+      "recall": 0.8914141414141414
+    },
+    {
+      "clips": 399,
+      "id": "h128-s23-sparse-0.1",
+      "label": "one",
+      "recall": 0.8796992481203008
+    },
+    {
+      "clips": 396,
+      "id": "h128-s23-sparse-0.1",
+      "label": "right",
+      "recall": 0.8838383838383839
+    },
+    {
+      "clips": 406,
+      "id": "h128-s23-sparse-0.1",
+      "label": "seven",
+      "recall": 0.9679802955665024
+    },
+    {
+      "clips": 212,
+      "id": "h128-s23-sparse-0.1",
+      "label": "sheila",
+      "recall": 0.8867924528301887
+    },
+    {
+      "clips": 394,
+      "id": "h128-s23-sparse-0.1",
+      "label": "six",
+      "recall": 0.9568527918781726
+    },
+    {
+      "clips": 411,
+      "id": "h128-s23-sparse-0.1",
+      "label": "stop",
+      "recall": 0.9586374695863747
+    },
+    {
+      "clips": 405,
+      "id": "h128-s23-sparse-0.1",
+      "label": "three",
+      "recall": 0.9308641975308642
+    },
+    {
+      "clips": 193,
+      "id": "h128-s23-sparse-0.1",
+      "label": "tree",
+      "recall": 0.7512953367875648
+    },
+    {
+      "clips": 424,
+      "id": "h128-s23-sparse-0.1",
+      "label": "two",
+      "recall": 0.9127358490566038
+    },
+    {
+      "clips": 425,
+      "id": "h128-s23-sparse-0.1",
+      "label": "up",
+      "recall": 0.8894117647058823
+    },
+    {
+      "clips": 165,
+      "id": "h128-s23-sparse-0.1",
+      "label": "visual",
+      "recall": 0.9333333333333333
+    },
+    {
+      "clips": 206,
+      "id": "h128-s23-sparse-0.1",
+      "label": "wow",
+      "recall": 0.8495145631067961
+    },
+    {
+      "clips": 419,
+      "id": "h128-s23-sparse-0.1",
+      "label": "yes",
+      "recall": 0.9713603818615751
+    },
+    {
+      "clips": 418,
+      "id": "h128-s23-sparse-0.1",
+      "label": "zero",
+      "recall": 0.9473684210526315
+    },
+    {
+      "clips": 165,
+      "id": "h128-s23-sparse-0.2",
+      "label": "backward",
+      "recall": 0.8727272727272727
+    },
+    {
+      "clips": 207,
+      "id": "h128-s23-sparse-0.2",
+      "label": "bed",
+      "recall": 0.8792270531400966
+    },
+    {
+      "clips": 185,
+      "id": "h128-s23-sparse-0.2",
+      "label": "bird",
+      "recall": 0.8324324324324325
+    },
+    {
+      "clips": 194,
+      "id": "h128-s23-sparse-0.2",
+      "label": "cat",
+      "recall": 0.8298969072164949
+    },
+    {
+      "clips": 220,
+      "id": "h128-s23-sparse-0.2",
+      "label": "dog",
+      "recall": 0.8772727272727273
+    },
+    {
+      "clips": 406,
+      "id": "h128-s23-sparse-0.2",
+      "label": "down",
+      "recall": 0.9187192118226601
+    },
+    {
+      "clips": 408,
+      "id": "h128-s23-sparse-0.2",
+      "label": "eight",
+      "recall": 0.8333333333333334
+    },
+    {
+      "clips": 445,
+      "id": "h128-s23-sparse-0.2",
+      "label": "five",
+      "recall": 0.8404494382022472
+    },
+    {
+      "clips": 172,
+      "id": "h128-s23-sparse-0.2",
+      "label": "follow",
+      "recall": 0.7790697674418605
+    },
+    {
+      "clips": 155,
+      "id": "h128-s23-sparse-0.2",
+      "label": "forward",
+      "recall": 0.7096774193548387
+    },
+    {
+      "clips": 400,
+      "id": "h128-s23-sparse-0.2",
+      "label": "four",
+      "recall": 0.865
+    },
+    {
+      "clips": 402,
+      "id": "h128-s23-sparse-0.2",
+      "label": "go",
+      "recall": 0.8656716417910447
+    },
+    {
+      "clips": 203,
+      "id": "h128-s23-sparse-0.2",
+      "label": "happy",
+      "recall": 0.8916256157635468
+    },
+    {
+      "clips": 191,
+      "id": "h128-s23-sparse-0.2",
+      "label": "house",
+      "recall": 0.8952879581151832
+    },
+    {
+      "clips": 161,
+      "id": "h128-s23-sparse-0.2",
+      "label": "learn",
+      "recall": 0.8136645962732919
+    },
+    {
+      "clips": 412,
+      "id": "h128-s23-sparse-0.2",
+      "label": "left",
+      "recall": 0.9101941747572816
+    },
+    {
+      "clips": 195,
+      "id": "h128-s23-sparse-0.2",
+      "label": "marvin",
+      "recall": 0.9076923076923077
+    },
+    {
+      "clips": 408,
+      "id": "h128-s23-sparse-0.2",
+      "label": "nine",
+      "recall": 0.8700980392156863
+    },
+    {
+      "clips": 405,
+      "id": "h128-s23-sparse-0.2",
+      "label": "no",
+      "recall": 0.9160493827160494
+    },
+    {
+      "clips": 402,
+      "id": "h128-s23-sparse-0.2",
+      "label": "off",
+      "recall": 0.9253731343283582
+    },
+    {
+      "clips": 396,
+      "id": "h128-s23-sparse-0.2",
+      "label": "on",
+      "recall": 0.8712121212121212
+    },
+    {
+      "clips": 399,
+      "id": "h128-s23-sparse-0.2",
+      "label": "one",
+      "recall": 0.8721804511278195
+    },
+    {
+      "clips": 396,
+      "id": "h128-s23-sparse-0.2",
+      "label": "right",
+      "recall": 0.8838383838383839
+    },
+    {
+      "clips": 406,
+      "id": "h128-s23-sparse-0.2",
+      "label": "seven",
+      "recall": 0.9655172413793104
+    },
+    {
+      "clips": 212,
+      "id": "h128-s23-sparse-0.2",
+      "label": "sheila",
+      "recall": 0.8820754716981132
+    },
+    {
+      "clips": 394,
+      "id": "h128-s23-sparse-0.2",
+      "label": "six",
+      "recall": 0.9593908629441624
+    },
+    {
+      "clips": 411,
+      "id": "h128-s23-sparse-0.2",
+      "label": "stop",
+      "recall": 0.9610705596107056
+    },
+    {
+      "clips": 405,
+      "id": "h128-s23-sparse-0.2",
+      "label": "three",
+      "recall": 0.9234567901234568
+    },
+    {
+      "clips": 193,
+      "id": "h128-s23-sparse-0.2",
+      "label": "tree",
+      "recall": 0.7461139896373057
+    },
+    {
+      "clips": 424,
+      "id": "h128-s23-sparse-0.2",
+      "label": "two",
+      "recall": 0.9080188679245284
+    },
+    {
+      "clips": 425,
+      "id": "h128-s23-sparse-0.2",
+      "label": "up",
+      "recall": 0.8823529411764706
+    },
+    {
+      "clips": 165,
+      "id": "h128-s23-sparse-0.2",
+      "label": "visual",
+      "recall": 0.9333333333333333
+    },
+    {
+      "clips": 206,
+      "id": "h128-s23-sparse-0.2",
+      "label": "wow",
+      "recall": 0.8592233009708737
+    },
+    {
+      "clips": 419,
+      "id": "h128-s23-sparse-0.2",
+      "label": "yes",
+      "recall": 0.9689737470167065
+    },
+    {
+      "clips": 418,
+      "id": "h128-s23-sparse-0.2",
+      "label": "zero",
+      "recall": 0.9401913875598086
+    },
+    {
+      "clips": 165,
+      "id": "h128-s23-sparse-0.4",
+      "label": "backward",
+      "recall": 0.8787878787878788
+    },
+    {
+      "clips": 207,
+      "id": "h128-s23-sparse-0.4",
+      "label": "bed",
+      "recall": 0.855072463768116
+    },
+    {
+      "clips": 185,
+      "id": "h128-s23-sparse-0.4",
+      "label": "bird",
+      "recall": 0.8054054054054054
+    },
+    {
+      "clips": 194,
+      "id": "h128-s23-sparse-0.4",
+      "label": "cat",
+      "recall": 0.845360824742268
+    },
+    {
+      "clips": 220,
+      "id": "h128-s23-sparse-0.4",
+      "label": "dog",
+      "recall": 0.8045454545454546
+    },
+    {
+      "clips": 406,
+      "id": "h128-s23-sparse-0.4",
+      "label": "down",
+      "recall": 0.8768472906403941
+    },
+    {
+      "clips": 408,
+      "id": "h128-s23-sparse-0.4",
+      "label": "eight",
+      "recall": 0.7843137254901961
+    },
+    {
+      "clips": 445,
+      "id": "h128-s23-sparse-0.4",
+      "label": "five",
+      "recall": 0.7438202247191011
+    },
+    {
+      "clips": 172,
+      "id": "h128-s23-sparse-0.4",
+      "label": "follow",
+      "recall": 0.7209302325581395
+    },
+    {
+      "clips": 155,
+      "id": "h128-s23-sparse-0.4",
+      "label": "forward",
+      "recall": 0.6709677419354839
+    },
+    {
+      "clips": 400,
+      "id": "h128-s23-sparse-0.4",
+      "label": "four",
+      "recall": 0.815
+    },
+    {
+      "clips": 402,
+      "id": "h128-s23-sparse-0.4",
+      "label": "go",
+      "recall": 0.8159203980099502
+    },
+    {
+      "clips": 203,
+      "id": "h128-s23-sparse-0.4",
+      "label": "happy",
+      "recall": 0.8719211822660099
+    },
+    {
+      "clips": 191,
+      "id": "h128-s23-sparse-0.4",
+      "label": "house",
+      "recall": 0.9057591623036649
+    },
+    {
+      "clips": 161,
+      "id": "h128-s23-sparse-0.4",
+      "label": "learn",
+      "recall": 0.8074534161490683
+    },
+    {
+      "clips": 412,
+      "id": "h128-s23-sparse-0.4",
+      "label": "left",
+      "recall": 0.8907766990291263
+    },
+    {
+      "clips": 195,
+      "id": "h128-s23-sparse-0.4",
+      "label": "marvin",
+      "recall": 0.8615384615384616
+    },
+    {
+      "clips": 408,
+      "id": "h128-s23-sparse-0.4",
+      "label": "nine",
+      "recall": 0.7892156862745098
+    },
+    {
+      "clips": 405,
+      "id": "h128-s23-sparse-0.4",
+      "label": "no",
+      "recall": 0.8716049382716049
+    },
+    {
+      "clips": 402,
+      "id": "h128-s23-sparse-0.4",
+      "label": "off",
+      "recall": 0.9054726368159204
+    },
+    {
+      "clips": 396,
+      "id": "h128-s23-sparse-0.4",
+      "label": "on",
+      "recall": 0.8434343434343434
+    },
+    {
+      "clips": 399,
+      "id": "h128-s23-sparse-0.4",
+      "label": "one",
+      "recall": 0.8270676691729323
+    },
+    {
+      "clips": 396,
+      "id": "h128-s23-sparse-0.4",
+      "label": "right",
+      "recall": 0.8434343434343434
+    },
+    {
+      "clips": 406,
+      "id": "h128-s23-sparse-0.4",
+      "label": "seven",
+      "recall": 0.9384236453201971
+    },
+    {
+      "clips": 212,
+      "id": "h128-s23-sparse-0.4",
+      "label": "sheila",
+      "recall": 0.8584905660377359
+    },
+    {
+      "clips": 394,
+      "id": "h128-s23-sparse-0.4",
+      "label": "six",
+      "recall": 0.9467005076142132
+    },
+    {
+      "clips": 411,
+      "id": "h128-s23-sparse-0.4",
+      "label": "stop",
+      "recall": 0.9367396593673966
+    },
+    {
+      "clips": 405,
+      "id": "h128-s23-sparse-0.4",
+      "label": "three",
+      "recall": 0.8716049382716049
+    },
+    {
+      "clips": 193,
+      "id": "h128-s23-sparse-0.4",
+      "label": "tree",
+      "recall": 0.6580310880829016
+    },
+    {
+      "clips": 424,
+      "id": "h128-s23-sparse-0.4",
+      "label": "two",
+      "recall": 0.9009433962264151
+    },
+    {
+      "clips": 425,
+      "id": "h128-s23-sparse-0.4",
+      "label": "up",
+      "recall": 0.8682352941176471
+    },
+    {
+      "clips": 165,
+      "id": "h128-s23-sparse-0.4",
+      "label": "visual",
+      "recall": 0.8909090909090909
+    },
+    {
+      "clips": 206,
+      "id": "h128-s23-sparse-0.4",
+      "label": "wow",
+      "recall": 0.7961165048543689
+    },
+    {
+      "clips": 419,
+      "id": "h128-s23-sparse-0.4",
+      "label": "yes",
+      "recall": 0.9474940334128878
+    },
+    {
+      "clips": 418,
+      "id": "h128-s23-sparse-0.4",
+      "label": "zero",
+      "recall": 0.930622009569378
+    },
+    {
+      "clips": 165,
+      "id": "summary-s23-summary-0",
+      "label": "backward",
+      "recall": 0.08484848484848485
+    },
+    {
+      "clips": 207,
+      "id": "summary-s23-summary-0",
+      "label": "bed",
+      "recall": 0.43478260869565216
+    },
+    {
+      "clips": 185,
+      "id": "summary-s23-summary-0",
+      "label": "bird",
+      "recall": 0.6594594594594595
+    },
+    {
+      "clips": 194,
+      "id": "summary-s23-summary-0",
+      "label": "cat",
+      "recall": 0.33505154639175255
+    },
+    {
+      "clips": 220,
+      "id": "summary-s23-summary-0",
+      "label": "dog",
+      "recall": 0.2409090909090909
+    },
+    {
+      "clips": 406,
+      "id": "summary-s23-summary-0",
+      "label": "down",
+      "recall": 0.2881773399014778
+    },
+    {
+      "clips": 408,
+      "id": "summary-s23-summary-0",
+      "label": "eight",
+      "recall": 0.5955882352941176
+    },
+    {
+      "clips": 445,
+      "id": "summary-s23-summary-0",
+      "label": "five",
+      "recall": 0.2786516853932584
+    },
+    {
+      "clips": 172,
+      "id": "summary-s23-summary-0",
+      "label": "follow",
+      "recall": 0.27325581395348836
+    },
+    {
+      "clips": 155,
+      "id": "summary-s23-summary-0",
+      "label": "forward",
+      "recall": 0.10967741935483871
+    },
+    {
+      "clips": 400,
+      "id": "summary-s23-summary-0",
+      "label": "four",
+      "recall": 0.575
+    },
+    {
+      "clips": 402,
+      "id": "summary-s23-summary-0",
+      "label": "go",
+      "recall": 0.2562189054726368
+    },
+    {
+      "clips": 203,
+      "id": "summary-s23-summary-0",
+      "label": "happy",
+      "recall": 0.43842364532019706
+    },
+    {
+      "clips": 191,
+      "id": "summary-s23-summary-0",
+      "label": "house",
+      "recall": 0.20418848167539266
+    },
+    {
+      "clips": 161,
+      "id": "summary-s23-summary-0",
+      "label": "learn",
+      "recall": 0.2981366459627329
+    },
+    {
+      "clips": 412,
+      "id": "summary-s23-summary-0",
+      "label": "left",
+      "recall": 0.28398058252427183
+    },
+    {
+      "clips": 195,
+      "id": "summary-s23-summary-0",
+      "label": "marvin",
+      "recall": 0.28717948717948716
+    },
+    {
+      "clips": 408,
+      "id": "summary-s23-summary-0",
+      "label": "nine",
+      "recall": 0.5098039215686274
+    },
+    {
+      "clips": 405,
+      "id": "summary-s23-summary-0",
+      "label": "no",
+      "recall": 0.2271604938271605
+    },
+    {
+      "clips": 402,
+      "id": "summary-s23-summary-0",
+      "label": "off",
+      "recall": 0.46766169154228854
+    },
+    {
+      "clips": 396,
+      "id": "summary-s23-summary-0",
+      "label": "on",
+      "recall": 0.45202020202020204
+    },
+    {
+      "clips": 399,
+      "id": "summary-s23-summary-0",
+      "label": "one",
+      "recall": 0.22556390977443608
+    },
+    {
+      "clips": 396,
+      "id": "summary-s23-summary-0",
+      "label": "right",
+      "recall": 0.3181818181818182
+    },
+    {
+      "clips": 406,
+      "id": "summary-s23-summary-0",
+      "label": "seven",
+      "recall": 0.5295566502463054
+    },
+    {
+      "clips": 212,
+      "id": "summary-s23-summary-0",
+      "label": "sheila",
+      "recall": 0.4811320754716981
+    },
+    {
+      "clips": 394,
+      "id": "summary-s23-summary-0",
+      "label": "six",
+      "recall": 0.7233502538071066
+    },
+    {
+      "clips": 411,
+      "id": "summary-s23-summary-0",
+      "label": "stop",
+      "recall": 0.5669099756690997
+    },
+    {
+      "clips": 405,
+      "id": "summary-s23-summary-0",
+      "label": "three",
+      "recall": 0.5012345679012346
+    },
+    {
+      "clips": 193,
+      "id": "summary-s23-summary-0",
+      "label": "tree",
+      "recall": 0.42487046632124353
+    },
+    {
+      "clips": 424,
+      "id": "summary-s23-summary-0",
+      "label": "two",
+      "recall": 0.4410377358490566
+    },
+    {
+      "clips": 425,
+      "id": "summary-s23-summary-0",
+      "label": "up",
+      "recall": 0.5270588235294118
+    },
+    {
+      "clips": 165,
+      "id": "summary-s23-summary-0",
+      "label": "visual",
+      "recall": 0.2
+    },
+    {
+      "clips": 206,
+      "id": "summary-s23-summary-0",
+      "label": "wow",
+      "recall": 0.30097087378640774
+    },
+    {
+      "clips": 419,
+      "id": "summary-s23-summary-0",
+      "label": "yes",
+      "recall": 0.522673031026253
+    },
+    {
+      "clips": 418,
+      "id": "summary-s23-summary-0",
+      "label": "zero",
+      "recall": 0.44258373205741625
+    },
+    {
+      "clips": 165,
+      "id": "cnn-s23-cnn-0",
+      "label": "backward",
+      "recall": 0.7515151515151515
+    },
+    {
+      "clips": 207,
+      "id": "cnn-s23-cnn-0",
+      "label": "bed",
+      "recall": 0.7874396135265701
+    },
+    {
+      "clips": 185,
+      "id": "cnn-s23-cnn-0",
+      "label": "bird",
+      "recall": 0.8594594594594595
+    },
+    {
+      "clips": 194,
+      "id": "cnn-s23-cnn-0",
+      "label": "cat",
+      "recall": 0.8505154639175257
+    },
+    {
+      "clips": 220,
+      "id": "cnn-s23-cnn-0",
+      "label": "dog",
+      "recall": 0.8
+    },
+    {
+      "clips": 406,
+      "id": "cnn-s23-cnn-0",
+      "label": "down",
+      "recall": 0.7807881773399015
+    },
+    {
+      "clips": 408,
+      "id": "cnn-s23-cnn-0",
+      "label": "eight",
+      "recall": 0.8700980392156863
+    },
+    {
+      "clips": 445,
+      "id": "cnn-s23-cnn-0",
+      "label": "five",
+      "recall": 0.8921348314606742
+    },
+    {
+      "clips": 172,
+      "id": "cnn-s23-cnn-0",
+      "label": "follow",
+      "recall": 0.6976744186046512
+    },
+    {
+      "clips": 155,
+      "id": "cnn-s23-cnn-0",
+      "label": "forward",
+      "recall": 0.4645161290322581
+    },
+    {
+      "clips": 400,
+      "id": "cnn-s23-cnn-0",
+      "label": "four",
+      "recall": 0.8875
+    },
+    {
+      "clips": 402,
+      "id": "cnn-s23-cnn-0",
+      "label": "go",
+      "recall": 0.8383084577114428
+    },
+    {
+      "clips": 203,
+      "id": "cnn-s23-cnn-0",
+      "label": "happy",
+      "recall": 0.8866995073891626
+    },
+    {
+      "clips": 191,
+      "id": "cnn-s23-cnn-0",
+      "label": "house",
+      "recall": 0.8324607329842932
+    },
+    {
+      "clips": 161,
+      "id": "cnn-s23-cnn-0",
+      "label": "learn",
+      "recall": 0.7577639751552795
+    },
+    {
+      "clips": 412,
+      "id": "cnn-s23-cnn-0",
+      "label": "left",
+      "recall": 0.912621359223301
+    },
+    {
+      "clips": 195,
+      "id": "cnn-s23-cnn-0",
+      "label": "marvin",
+      "recall": 0.8461538461538461
+    },
+    {
+      "clips": 408,
+      "id": "cnn-s23-cnn-0",
+      "label": "nine",
+      "recall": 0.9338235294117647
+    },
+    {
+      "clips": 405,
+      "id": "cnn-s23-cnn-0",
+      "label": "no",
+      "recall": 0.8691358024691358
+    },
+    {
+      "clips": 402,
+      "id": "cnn-s23-cnn-0",
+      "label": "off",
+      "recall": 0.8606965174129353
+    },
+    {
+      "clips": 396,
+      "id": "cnn-s23-cnn-0",
+      "label": "on",
+      "recall": 0.8838383838383839
+    },
+    {
+      "clips": 399,
+      "id": "cnn-s23-cnn-0",
+      "label": "one",
+      "recall": 0.8847117794486216
+    },
+    {
+      "clips": 396,
+      "id": "cnn-s23-cnn-0",
+      "label": "right",
+      "recall": 0.8813131313131313
+    },
+    {
+      "clips": 406,
+      "id": "cnn-s23-cnn-0",
+      "label": "seven",
+      "recall": 0.9285714285714286
+    },
+    {
+      "clips": 212,
+      "id": "cnn-s23-cnn-0",
+      "label": "sheila",
+      "recall": 0.8820754716981132
+    },
+    {
+      "clips": 394,
+      "id": "cnn-s23-cnn-0",
+      "label": "six",
+      "recall": 0.9263959390862944
+    },
+    {
+      "clips": 411,
+      "id": "cnn-s23-cnn-0",
+      "label": "stop",
+      "recall": 0.9197080291970803
+    },
+    {
+      "clips": 405,
+      "id": "cnn-s23-cnn-0",
+      "label": "three",
+      "recall": 0.8987654320987655
+    },
+    {
+      "clips": 193,
+      "id": "cnn-s23-cnn-0",
+      "label": "tree",
+      "recall": 0.8134715025906736
+    },
+    {
+      "clips": 424,
+      "id": "cnn-s23-cnn-0",
+      "label": "two",
+      "recall": 0.8608490566037735
+    },
+    {
+      "clips": 425,
+      "id": "cnn-s23-cnn-0",
+      "label": "up",
+      "recall": 0.88
+    },
+    {
+      "clips": 165,
+      "id": "cnn-s23-cnn-0",
+      "label": "visual",
+      "recall": 0.9030303030303031
+    },
+    {
+      "clips": 206,
+      "id": "cnn-s23-cnn-0",
+      "label": "wow",
+      "recall": 0.7864077669902912
+    },
+    {
+      "clips": 419,
+      "id": "cnn-s23-cnn-0",
+      "label": "yes",
+      "recall": 0.9427207637231504
+    },
+    {
+      "clips": 418,
+      "id": "cnn-s23-cnn-0",
+      "label": "zero",
+      "recall": 0.9114832535885168
+    },
+    {
+      "clips": 165,
+      "id": "h128-s47-dense-0",
+      "label": "backward",
+      "recall": 0.9151515151515152
+    },
+    {
+      "clips": 207,
+      "id": "h128-s47-dense-0",
+      "label": "bed",
+      "recall": 0.8840579710144928
+    },
+    {
+      "clips": 185,
+      "id": "h128-s47-dense-0",
+      "label": "bird",
+      "recall": 0.8756756756756757
+    },
+    {
+      "clips": 194,
+      "id": "h128-s47-dense-0",
+      "label": "cat",
+      "recall": 0.8505154639175257
+    },
+    {
+      "clips": 220,
+      "id": "h128-s47-dense-0",
+      "label": "dog",
+      "recall": 0.8454545454545455
+    },
+    {
+      "clips": 406,
+      "id": "h128-s47-dense-0",
+      "label": "down",
+      "recall": 0.9014778325123153
+    },
+    {
+      "clips": 408,
+      "id": "h128-s47-dense-0",
+      "label": "eight",
+      "recall": 0.9068627450980392
+    },
+    {
+      "clips": 445,
+      "id": "h128-s47-dense-0",
+      "label": "five",
+      "recall": 0.9101123595505618
+    },
+    {
+      "clips": 172,
+      "id": "h128-s47-dense-0",
+      "label": "follow",
+      "recall": 0.8081395348837209
+    },
+    {
+      "clips": 155,
+      "id": "h128-s47-dense-0",
+      "label": "forward",
+      "recall": 0.6838709677419355
+    },
+    {
+      "clips": 400,
+      "id": "h128-s47-dense-0",
+      "label": "four",
+      "recall": 0.9125
+    },
+    {
+      "clips": 402,
+      "id": "h128-s47-dense-0",
+      "label": "go",
+      "recall": 0.8606965174129353
+    },
+    {
+      "clips": 203,
+      "id": "h128-s47-dense-0",
+      "label": "happy",
+      "recall": 0.8866995073891626
+    },
+    {
+      "clips": 191,
+      "id": "h128-s47-dense-0",
+      "label": "house",
+      "recall": 0.9109947643979057
+    },
+    {
+      "clips": 161,
+      "id": "h128-s47-dense-0",
+      "label": "learn",
+      "recall": 0.7577639751552795
+    },
+    {
+      "clips": 412,
+      "id": "h128-s47-dense-0",
+      "label": "left",
+      "recall": 0.9441747572815534
+    },
+    {
+      "clips": 195,
+      "id": "h128-s47-dense-0",
+      "label": "marvin",
+      "recall": 0.8923076923076924
+    },
+    {
+      "clips": 408,
+      "id": "h128-s47-dense-0",
+      "label": "nine",
+      "recall": 0.9044117647058824
+    },
+    {
+      "clips": 405,
+      "id": "h128-s47-dense-0",
+      "label": "no",
+      "recall": 0.8888888888888888
+    },
+    {
+      "clips": 402,
+      "id": "h128-s47-dense-0",
+      "label": "off",
+      "recall": 0.9303482587064676
+    },
+    {
+      "clips": 396,
+      "id": "h128-s47-dense-0",
+      "label": "on",
+      "recall": 0.9040404040404041
+    },
+    {
+      "clips": 399,
+      "id": "h128-s47-dense-0",
+      "label": "one",
+      "recall": 0.9022556390977443
+    },
+    {
+      "clips": 396,
+      "id": "h128-s47-dense-0",
+      "label": "right",
+      "recall": 0.9065656565656566
+    },
+    {
+      "clips": 406,
+      "id": "h128-s47-dense-0",
+      "label": "seven",
+      "recall": 0.9605911330049262
+    },
+    {
+      "clips": 212,
+      "id": "h128-s47-dense-0",
+      "label": "sheila",
+      "recall": 0.9339622641509434
+    },
+    {
+      "clips": 394,
+      "id": "h128-s47-dense-0",
+      "label": "six",
+      "recall": 0.9847715736040609
+    },
+    {
+      "clips": 411,
+      "id": "h128-s47-dense-0",
+      "label": "stop",
+      "recall": 0.9732360097323601
+    },
+    {
+      "clips": 405,
+      "id": "h128-s47-dense-0",
+      "label": "three",
+      "recall": 0.9012345679012346
+    },
+    {
+      "clips": 193,
+      "id": "h128-s47-dense-0",
+      "label": "tree",
+      "recall": 0.8238341968911918
+    },
+    {
+      "clips": 424,
+      "id": "h128-s47-dense-0",
+      "label": "two",
+      "recall": 0.8915094339622641
+    },
+    {
+      "clips": 425,
+      "id": "h128-s47-dense-0",
+      "label": "up",
+      "recall": 0.9105882352941177
+    },
+    {
+      "clips": 165,
+      "id": "h128-s47-dense-0",
+      "label": "visual",
+      "recall": 0.9333333333333333
+    },
+    {
+      "clips": 206,
+      "id": "h128-s47-dense-0",
+      "label": "wow",
+      "recall": 0.8689320388349514
+    },
+    {
+      "clips": 419,
+      "id": "h128-s47-dense-0",
+      "label": "yes",
+      "recall": 0.9379474940334129
+    },
+    {
+      "clips": 418,
+      "id": "h128-s47-dense-0",
+      "label": "zero",
+      "recall": 0.9138755980861244
+    },
+    {
+      "clips": 165,
+      "id": "h128-s47-accepted-0",
+      "label": "backward",
+      "recall": 0.9151515151515152
+    },
+    {
+      "clips": 207,
+      "id": "h128-s47-accepted-0",
+      "label": "bed",
+      "recall": 0.8840579710144928
+    },
+    {
+      "clips": 185,
+      "id": "h128-s47-accepted-0",
+      "label": "bird",
+      "recall": 0.8756756756756757
+    },
+    {
+      "clips": 194,
+      "id": "h128-s47-accepted-0",
+      "label": "cat",
+      "recall": 0.8505154639175257
+    },
+    {
+      "clips": 220,
+      "id": "h128-s47-accepted-0",
+      "label": "dog",
+      "recall": 0.8454545454545455
+    },
+    {
+      "clips": 406,
+      "id": "h128-s47-accepted-0",
+      "label": "down",
+      "recall": 0.9014778325123153
+    },
+    {
+      "clips": 408,
+      "id": "h128-s47-accepted-0",
+      "label": "eight",
+      "recall": 0.9068627450980392
+    },
+    {
+      "clips": 445,
+      "id": "h128-s47-accepted-0",
+      "label": "five",
+      "recall": 0.9101123595505618
+    },
+    {
+      "clips": 172,
+      "id": "h128-s47-accepted-0",
+      "label": "follow",
+      "recall": 0.8081395348837209
+    },
+    {
+      "clips": 155,
+      "id": "h128-s47-accepted-0",
+      "label": "forward",
+      "recall": 0.6838709677419355
+    },
+    {
+      "clips": 400,
+      "id": "h128-s47-accepted-0",
+      "label": "four",
+      "recall": 0.9125
+    },
+    {
+      "clips": 402,
+      "id": "h128-s47-accepted-0",
+      "label": "go",
+      "recall": 0.8606965174129353
+    },
+    {
+      "clips": 203,
+      "id": "h128-s47-accepted-0",
+      "label": "happy",
+      "recall": 0.8866995073891626
+    },
+    {
+      "clips": 191,
+      "id": "h128-s47-accepted-0",
+      "label": "house",
+      "recall": 0.9109947643979057
+    },
+    {
+      "clips": 161,
+      "id": "h128-s47-accepted-0",
+      "label": "learn",
+      "recall": 0.7577639751552795
+    },
+    {
+      "clips": 412,
+      "id": "h128-s47-accepted-0",
+      "label": "left",
+      "recall": 0.9441747572815534
+    },
+    {
+      "clips": 195,
+      "id": "h128-s47-accepted-0",
+      "label": "marvin",
+      "recall": 0.8923076923076924
+    },
+    {
+      "clips": 408,
+      "id": "h128-s47-accepted-0",
+      "label": "nine",
+      "recall": 0.9044117647058824
+    },
+    {
+      "clips": 405,
+      "id": "h128-s47-accepted-0",
+      "label": "no",
+      "recall": 0.8888888888888888
+    },
+    {
+      "clips": 402,
+      "id": "h128-s47-accepted-0",
+      "label": "off",
+      "recall": 0.9303482587064676
+    },
+    {
+      "clips": 396,
+      "id": "h128-s47-accepted-0",
+      "label": "on",
+      "recall": 0.9040404040404041
+    },
+    {
+      "clips": 399,
+      "id": "h128-s47-accepted-0",
+      "label": "one",
+      "recall": 0.9022556390977443
+    },
+    {
+      "clips": 396,
+      "id": "h128-s47-accepted-0",
+      "label": "right",
+      "recall": 0.9065656565656566
+    },
+    {
+      "clips": 406,
+      "id": "h128-s47-accepted-0",
+      "label": "seven",
+      "recall": 0.9605911330049262
+    },
+    {
+      "clips": 212,
+      "id": "h128-s47-accepted-0",
+      "label": "sheila",
+      "recall": 0.9339622641509434
+    },
+    {
+      "clips": 394,
+      "id": "h128-s47-accepted-0",
+      "label": "six",
+      "recall": 0.9847715736040609
+    },
+    {
+      "clips": 411,
+      "id": "h128-s47-accepted-0",
+      "label": "stop",
+      "recall": 0.9732360097323601
+    },
+    {
+      "clips": 405,
+      "id": "h128-s47-accepted-0",
+      "label": "three",
+      "recall": 0.9012345679012346
+    },
+    {
+      "clips": 193,
+      "id": "h128-s47-accepted-0",
+      "label": "tree",
+      "recall": 0.8238341968911918
+    },
+    {
+      "clips": 424,
+      "id": "h128-s47-accepted-0",
+      "label": "two",
+      "recall": 0.8915094339622641
+    },
+    {
+      "clips": 425,
+      "id": "h128-s47-accepted-0",
+      "label": "up",
+      "recall": 0.9105882352941177
+    },
+    {
+      "clips": 165,
+      "id": "h128-s47-accepted-0",
+      "label": "visual",
+      "recall": 0.9333333333333333
+    },
+    {
+      "clips": 206,
+      "id": "h128-s47-accepted-0",
+      "label": "wow",
+      "recall": 0.8689320388349514
+    },
+    {
+      "clips": 419,
+      "id": "h128-s47-accepted-0",
+      "label": "yes",
+      "recall": 0.9379474940334129
+    },
+    {
+      "clips": 418,
+      "id": "h128-s47-accepted-0",
+      "label": "zero",
+      "recall": 0.9138755980861244
+    },
+    {
+      "clips": 165,
+      "id": "h128-s47-accepted-0.05",
+      "label": "backward",
+      "recall": 0.9151515151515152
+    },
+    {
+      "clips": 207,
+      "id": "h128-s47-accepted-0.05",
+      "label": "bed",
+      "recall": 0.8792270531400966
+    },
+    {
+      "clips": 185,
+      "id": "h128-s47-accepted-0.05",
+      "label": "bird",
+      "recall": 0.8756756756756757
+    },
+    {
+      "clips": 194,
+      "id": "h128-s47-accepted-0.05",
+      "label": "cat",
+      "recall": 0.8505154639175257
+    },
+    {
+      "clips": 220,
+      "id": "h128-s47-accepted-0.05",
+      "label": "dog",
+      "recall": 0.8409090909090909
+    },
+    {
+      "clips": 406,
+      "id": "h128-s47-accepted-0.05",
+      "label": "down",
+      "recall": 0.8940886699507389
+    },
+    {
+      "clips": 408,
+      "id": "h128-s47-accepted-0.05",
+      "label": "eight",
+      "recall": 0.9019607843137255
+    },
+    {
+      "clips": 445,
+      "id": "h128-s47-accepted-0.05",
+      "label": "five",
+      "recall": 0.9146067415730337
+    },
+    {
+      "clips": 172,
+      "id": "h128-s47-accepted-0.05",
+      "label": "follow",
+      "recall": 0.8081395348837209
+    },
+    {
+      "clips": 155,
+      "id": "h128-s47-accepted-0.05",
+      "label": "forward",
+      "recall": 0.6709677419354839
+    },
+    {
+      "clips": 400,
+      "id": "h128-s47-accepted-0.05",
+      "label": "four",
+      "recall": 0.9175
+    },
+    {
+      "clips": 402,
+      "id": "h128-s47-accepted-0.05",
+      "label": "go",
+      "recall": 0.8631840796019901
+    },
+    {
+      "clips": 203,
+      "id": "h128-s47-accepted-0.05",
+      "label": "happy",
+      "recall": 0.8866995073891626
+    },
+    {
+      "clips": 191,
+      "id": "h128-s47-accepted-0.05",
+      "label": "house",
+      "recall": 0.9057591623036649
+    },
+    {
+      "clips": 161,
+      "id": "h128-s47-accepted-0.05",
+      "label": "learn",
+      "recall": 0.7577639751552795
+    },
+    {
+      "clips": 412,
+      "id": "h128-s47-accepted-0.05",
+      "label": "left",
+      "recall": 0.9490291262135923
+    },
+    {
+      "clips": 195,
+      "id": "h128-s47-accepted-0.05",
+      "label": "marvin",
+      "recall": 0.8871794871794871
+    },
+    {
+      "clips": 408,
+      "id": "h128-s47-accepted-0.05",
+      "label": "nine",
+      "recall": 0.9019607843137255
+    },
+    {
+      "clips": 405,
+      "id": "h128-s47-accepted-0.05",
+      "label": "no",
+      "recall": 0.891358024691358
+    },
+    {
+      "clips": 402,
+      "id": "h128-s47-accepted-0.05",
+      "label": "off",
+      "recall": 0.9303482587064676
+    },
+    {
+      "clips": 396,
+      "id": "h128-s47-accepted-0.05",
+      "label": "on",
+      "recall": 0.9090909090909091
+    },
+    {
+      "clips": 399,
+      "id": "h128-s47-accepted-0.05",
+      "label": "one",
+      "recall": 0.8947368421052632
+    },
+    {
+      "clips": 396,
+      "id": "h128-s47-accepted-0.05",
+      "label": "right",
+      "recall": 0.9090909090909091
+    },
+    {
+      "clips": 406,
+      "id": "h128-s47-accepted-0.05",
+      "label": "seven",
+      "recall": 0.9556650246305419
+    },
+    {
+      "clips": 212,
+      "id": "h128-s47-accepted-0.05",
+      "label": "sheila",
+      "recall": 0.9386792452830188
+    },
+    {
+      "clips": 394,
+      "id": "h128-s47-accepted-0.05",
+      "label": "six",
+      "recall": 0.9822335025380711
+    },
+    {
+      "clips": 411,
+      "id": "h128-s47-accepted-0.05",
+      "label": "stop",
+      "recall": 0.9732360097323601
+    },
+    {
+      "clips": 405,
+      "id": "h128-s47-accepted-0.05",
+      "label": "three",
+      "recall": 0.8987654320987655
+    },
+    {
+      "clips": 193,
+      "id": "h128-s47-accepted-0.05",
+      "label": "tree",
+      "recall": 0.8290155440414507
+    },
+    {
+      "clips": 424,
+      "id": "h128-s47-accepted-0.05",
+      "label": "two",
+      "recall": 0.8985849056603774
+    },
+    {
+      "clips": 425,
+      "id": "h128-s47-accepted-0.05",
+      "label": "up",
+      "recall": 0.908235294117647
+    },
+    {
+      "clips": 165,
+      "id": "h128-s47-accepted-0.05",
+      "label": "visual",
+      "recall": 0.9333333333333333
+    },
+    {
+      "clips": 206,
+      "id": "h128-s47-accepted-0.05",
+      "label": "wow",
+      "recall": 0.8689320388349514
+    },
+    {
+      "clips": 419,
+      "id": "h128-s47-accepted-0.05",
+      "label": "yes",
+      "recall": 0.9379474940334129
+    },
+    {
+      "clips": 418,
+      "id": "h128-s47-accepted-0.05",
+      "label": "zero",
+      "recall": 0.9114832535885168
+    },
+    {
+      "clips": 165,
+      "id": "h128-s47-accepted-0.1",
+      "label": "backward",
+      "recall": 0.9212121212121213
+    },
+    {
+      "clips": 207,
+      "id": "h128-s47-accepted-0.1",
+      "label": "bed",
+      "recall": 0.8599033816425121
+    },
+    {
+      "clips": 185,
+      "id": "h128-s47-accepted-0.1",
+      "label": "bird",
+      "recall": 0.8756756756756757
+    },
+    {
+      "clips": 194,
+      "id": "h128-s47-accepted-0.1",
+      "label": "cat",
+      "recall": 0.8711340206185567
+    },
+    {
+      "clips": 220,
+      "id": "h128-s47-accepted-0.1",
+      "label": "dog",
+      "recall": 0.85
+    },
+    {
+      "clips": 406,
+      "id": "h128-s47-accepted-0.1",
+      "label": "down",
+      "recall": 0.8916256157635468
+    },
+    {
+      "clips": 408,
+      "id": "h128-s47-accepted-0.1",
+      "label": "eight",
+      "recall": 0.9044117647058824
+    },
+    {
+      "clips": 445,
+      "id": "h128-s47-accepted-0.1",
+      "label": "five",
+      "recall": 0.9146067415730337
+    },
+    {
+      "clips": 172,
+      "id": "h128-s47-accepted-0.1",
+      "label": "follow",
+      "recall": 0.8081395348837209
+    },
+    {
+      "clips": 155,
+      "id": "h128-s47-accepted-0.1",
+      "label": "forward",
+      "recall": 0.6774193548387096
+    },
+    {
+      "clips": 400,
+      "id": "h128-s47-accepted-0.1",
+      "label": "four",
+      "recall": 0.915
+    },
+    {
+      "clips": 402,
+      "id": "h128-s47-accepted-0.1",
+      "label": "go",
+      "recall": 0.8731343283582089
+    },
+    {
+      "clips": 203,
+      "id": "h128-s47-accepted-0.1",
+      "label": "happy",
+      "recall": 0.8866995073891626
+    },
+    {
+      "clips": 191,
+      "id": "h128-s47-accepted-0.1",
+      "label": "house",
+      "recall": 0.900523560209424
+    },
+    {
+      "clips": 161,
+      "id": "h128-s47-accepted-0.1",
+      "label": "learn",
+      "recall": 0.7701863354037267
+    },
+    {
+      "clips": 412,
+      "id": "h128-s47-accepted-0.1",
+      "label": "left",
+      "recall": 0.9490291262135923
+    },
+    {
+      "clips": 195,
+      "id": "h128-s47-accepted-0.1",
+      "label": "marvin",
+      "recall": 0.882051282051282
+    },
+    {
+      "clips": 408,
+      "id": "h128-s47-accepted-0.1",
+      "label": "nine",
+      "recall": 0.8970588235294118
+    },
+    {
+      "clips": 405,
+      "id": "h128-s47-accepted-0.1",
+      "label": "no",
+      "recall": 0.8888888888888888
+    },
+    {
+      "clips": 402,
+      "id": "h128-s47-accepted-0.1",
+      "label": "off",
+      "recall": 0.9303482587064676
+    },
+    {
+      "clips": 396,
+      "id": "h128-s47-accepted-0.1",
+      "label": "on",
+      "recall": 0.898989898989899
+    },
+    {
+      "clips": 399,
+      "id": "h128-s47-accepted-0.1",
+      "label": "one",
+      "recall": 0.8947368421052632
+    },
+    {
+      "clips": 396,
+      "id": "h128-s47-accepted-0.1",
+      "label": "right",
+      "recall": 0.9065656565656566
+    },
+    {
+      "clips": 406,
+      "id": "h128-s47-accepted-0.1",
+      "label": "seven",
+      "recall": 0.9556650246305419
+    },
+    {
+      "clips": 212,
+      "id": "h128-s47-accepted-0.1",
+      "label": "sheila",
+      "recall": 0.9386792452830188
+    },
+    {
+      "clips": 394,
+      "id": "h128-s47-accepted-0.1",
+      "label": "six",
+      "recall": 0.9822335025380711
+    },
+    {
+      "clips": 411,
+      "id": "h128-s47-accepted-0.1",
+      "label": "stop",
+      "recall": 0.9708029197080292
+    },
+    {
+      "clips": 405,
+      "id": "h128-s47-accepted-0.1",
+      "label": "three",
+      "recall": 0.9037037037037037
+    },
+    {
+      "clips": 193,
+      "id": "h128-s47-accepted-0.1",
+      "label": "tree",
+      "recall": 0.8186528497409327
+    },
+    {
+      "clips": 424,
+      "id": "h128-s47-accepted-0.1",
+      "label": "two",
+      "recall": 0.8985849056603774
+    },
+    {
+      "clips": 425,
+      "id": "h128-s47-accepted-0.1",
+      "label": "up",
+      "recall": 0.9176470588235294
+    },
+    {
+      "clips": 165,
+      "id": "h128-s47-accepted-0.1",
+      "label": "visual",
+      "recall": 0.9333333333333333
+    },
+    {
+      "clips": 206,
+      "id": "h128-s47-accepted-0.1",
+      "label": "wow",
+      "recall": 0.8689320388349514
+    },
+    {
+      "clips": 419,
+      "id": "h128-s47-accepted-0.1",
+      "label": "yes",
+      "recall": 0.9355608591885441
+    },
+    {
+      "clips": 418,
+      "id": "h128-s47-accepted-0.1",
+      "label": "zero",
+      "recall": 0.9090909090909091
+    },
+    {
+      "clips": 165,
+      "id": "h128-s47-accepted-0.2",
+      "label": "backward",
+      "recall": 0.9212121212121213
+    },
+    {
+      "clips": 207,
+      "id": "h128-s47-accepted-0.2",
+      "label": "bed",
+      "recall": 0.8502415458937198
+    },
+    {
+      "clips": 185,
+      "id": "h128-s47-accepted-0.2",
+      "label": "bird",
+      "recall": 0.8756756756756757
+    },
+    {
+      "clips": 194,
+      "id": "h128-s47-accepted-0.2",
+      "label": "cat",
+      "recall": 0.8762886597938144
+    },
+    {
+      "clips": 220,
+      "id": "h128-s47-accepted-0.2",
+      "label": "dog",
+      "recall": 0.8227272727272728
+    },
+    {
+      "clips": 406,
+      "id": "h128-s47-accepted-0.2",
+      "label": "down",
+      "recall": 0.8817733990147784
+    },
+    {
+      "clips": 408,
+      "id": "h128-s47-accepted-0.2",
+      "label": "eight",
+      "recall": 0.8872549019607843
+    },
+    {
+      "clips": 445,
+      "id": "h128-s47-accepted-0.2",
+      "label": "five",
+      "recall": 0.9123595505617977
+    },
+    {
+      "clips": 172,
+      "id": "h128-s47-accepted-0.2",
+      "label": "follow",
+      "recall": 0.7790697674418605
+    },
+    {
+      "clips": 155,
+      "id": "h128-s47-accepted-0.2",
+      "label": "forward",
+      "recall": 0.6645161290322581
+    },
+    {
+      "clips": 400,
+      "id": "h128-s47-accepted-0.2",
+      "label": "four",
+      "recall": 0.9
+    },
+    {
+      "clips": 402,
+      "id": "h128-s47-accepted-0.2",
+      "label": "go",
+      "recall": 0.8606965174129353
+    },
+    {
+      "clips": 203,
+      "id": "h128-s47-accepted-0.2",
+      "label": "happy",
+      "recall": 0.8768472906403941
+    },
+    {
+      "clips": 191,
+      "id": "h128-s47-accepted-0.2",
+      "label": "house",
+      "recall": 0.900523560209424
+    },
+    {
+      "clips": 161,
+      "id": "h128-s47-accepted-0.2",
+      "label": "learn",
+      "recall": 0.7391304347826086
+    },
+    {
+      "clips": 412,
+      "id": "h128-s47-accepted-0.2",
+      "label": "left",
+      "recall": 0.9271844660194175
+    },
+    {
+      "clips": 195,
+      "id": "h128-s47-accepted-0.2",
+      "label": "marvin",
+      "recall": 0.8871794871794871
+    },
+    {
+      "clips": 408,
+      "id": "h128-s47-accepted-0.2",
+      "label": "nine",
+      "recall": 0.8676470588235294
+    },
+    {
+      "clips": 405,
+      "id": "h128-s47-accepted-0.2",
+      "label": "no",
+      "recall": 0.8864197530864197
+    },
+    {
+      "clips": 402,
+      "id": "h128-s47-accepted-0.2",
+      "label": "off",
+      "recall": 0.9253731343283582
+    },
+    {
+      "clips": 396,
+      "id": "h128-s47-accepted-0.2",
+      "label": "on",
+      "recall": 0.8914141414141414
+    },
+    {
+      "clips": 399,
+      "id": "h128-s47-accepted-0.2",
+      "label": "one",
+      "recall": 0.8847117794486216
+    },
+    {
+      "clips": 396,
+      "id": "h128-s47-accepted-0.2",
+      "label": "right",
+      "recall": 0.8838383838383839
+    },
+    {
+      "clips": 406,
+      "id": "h128-s47-accepted-0.2",
+      "label": "seven",
+      "recall": 0.9532019704433498
+    },
+    {
+      "clips": 212,
+      "id": "h128-s47-accepted-0.2",
+      "label": "sheila",
+      "recall": 0.9339622641509434
+    },
+    {
+      "clips": 394,
+      "id": "h128-s47-accepted-0.2",
+      "label": "six",
+      "recall": 0.9796954314720813
+    },
+    {
+      "clips": 411,
+      "id": "h128-s47-accepted-0.2",
+      "label": "stop",
+      "recall": 0.9708029197080292
+    },
+    {
+      "clips": 405,
+      "id": "h128-s47-accepted-0.2",
+      "label": "three",
+      "recall": 0.8839506172839506
+    },
+    {
+      "clips": 193,
+      "id": "h128-s47-accepted-0.2",
+      "label": "tree",
+      "recall": 0.8393782383419689
+    },
+    {
+      "clips": 424,
+      "id": "h128-s47-accepted-0.2",
+      "label": "two",
+      "recall": 0.8962264150943396
+    },
+    {
+      "clips": 425,
+      "id": "h128-s47-accepted-0.2",
+      "label": "up",
+      "recall": 0.908235294117647
+    },
+    {
+      "clips": 165,
+      "id": "h128-s47-accepted-0.2",
+      "label": "visual",
+      "recall": 0.9333333333333333
+    },
+    {
+      "clips": 206,
+      "id": "h128-s47-accepted-0.2",
+      "label": "wow",
+      "recall": 0.8446601941747572
+    },
+    {
+      "clips": 419,
+      "id": "h128-s47-accepted-0.2",
+      "label": "yes",
+      "recall": 0.9355608591885441
+    },
+    {
+      "clips": 418,
+      "id": "h128-s47-accepted-0.2",
+      "label": "zero",
+      "recall": 0.9019138755980861
+    },
+    {
+      "clips": 165,
+      "id": "h128-s47-accepted-0.4",
+      "label": "backward",
+      "recall": 0.9333333333333333
+    },
+    {
+      "clips": 207,
+      "id": "h128-s47-accepted-0.4",
+      "label": "bed",
+      "recall": 0.7632850241545893
+    },
+    {
+      "clips": 185,
+      "id": "h128-s47-accepted-0.4",
+      "label": "bird",
+      "recall": 0.8324324324324325
+    },
+    {
+      "clips": 194,
+      "id": "h128-s47-accepted-0.4",
+      "label": "cat",
+      "recall": 0.8711340206185567
+    },
+    {
+      "clips": 220,
+      "id": "h128-s47-accepted-0.4",
+      "label": "dog",
+      "recall": 0.7
+    },
+    {
+      "clips": 406,
+      "id": "h128-s47-accepted-0.4",
+      "label": "down",
+      "recall": 0.8201970443349754
+    },
+    {
+      "clips": 408,
+      "id": "h128-s47-accepted-0.4",
+      "label": "eight",
+      "recall": 0.8602941176470589
+    },
+    {
+      "clips": 445,
+      "id": "h128-s47-accepted-0.4",
+      "label": "five",
+      "recall": 0.851685393258427
+    },
+    {
+      "clips": 172,
+      "id": "h128-s47-accepted-0.4",
+      "label": "follow",
+      "recall": 0.7325581395348837
+    },
+    {
+      "clips": 155,
+      "id": "h128-s47-accepted-0.4",
+      "label": "forward",
+      "recall": 0.6387096774193548
+    },
+    {
+      "clips": 400,
+      "id": "h128-s47-accepted-0.4",
+      "label": "four",
+      "recall": 0.8925
+    },
+    {
+      "clips": 402,
+      "id": "h128-s47-accepted-0.4",
+      "label": "go",
+      "recall": 0.8407960199004975
+    },
+    {
+      "clips": 203,
+      "id": "h128-s47-accepted-0.4",
+      "label": "happy",
+      "recall": 0.8817733990147784
+    },
+    {
+      "clips": 191,
+      "id": "h128-s47-accepted-0.4",
+      "label": "house",
+      "recall": 0.8638743455497382
+    },
+    {
+      "clips": 161,
+      "id": "h128-s47-accepted-0.4",
+      "label": "learn",
+      "recall": 0.7018633540372671
+    },
+    {
+      "clips": 412,
+      "id": "h128-s47-accepted-0.4",
+      "label": "left",
+      "recall": 0.9320388349514563
+    },
+    {
+      "clips": 195,
+      "id": "h128-s47-accepted-0.4",
+      "label": "marvin",
+      "recall": 0.8512820512820513
+    },
+    {
+      "clips": 408,
+      "id": "h128-s47-accepted-0.4",
+      "label": "nine",
+      "recall": 0.7843137254901961
+    },
+    {
+      "clips": 405,
+      "id": "h128-s47-accepted-0.4",
+      "label": "no",
+      "recall": 0.8666666666666667
+    },
+    {
+      "clips": 402,
+      "id": "h128-s47-accepted-0.4",
+      "label": "off",
+      "recall": 0.900497512437811
+    },
+    {
+      "clips": 396,
+      "id": "h128-s47-accepted-0.4",
+      "label": "on",
+      "recall": 0.8560606060606061
+    },
+    {
+      "clips": 399,
+      "id": "h128-s47-accepted-0.4",
+      "label": "one",
+      "recall": 0.8421052631578947
+    },
+    {
+      "clips": 396,
+      "id": "h128-s47-accepted-0.4",
+      "label": "right",
+      "recall": 0.8712121212121212
+    },
+    {
+      "clips": 406,
+      "id": "h128-s47-accepted-0.4",
+      "label": "seven",
+      "recall": 0.9433497536945813
+    },
+    {
+      "clips": 212,
+      "id": "h128-s47-accepted-0.4",
+      "label": "sheila",
+      "recall": 0.8915094339622641
+    },
+    {
+      "clips": 394,
+      "id": "h128-s47-accepted-0.4",
+      "label": "six",
+      "recall": 0.9746192893401016
+    },
+    {
+      "clips": 411,
+      "id": "h128-s47-accepted-0.4",
+      "label": "stop",
+      "recall": 0.9513381995133819
+    },
+    {
+      "clips": 405,
+      "id": "h128-s47-accepted-0.4",
+      "label": "three",
+      "recall": 0.8567901234567902
+    },
+    {
+      "clips": 193,
+      "id": "h128-s47-accepted-0.4",
+      "label": "tree",
+      "recall": 0.8082901554404145
+    },
+    {
+      "clips": 424,
+      "id": "h128-s47-accepted-0.4",
+      "label": "two",
+      "recall": 0.8820754716981132
+    },
+    {
+      "clips": 425,
+      "id": "h128-s47-accepted-0.4",
+      "label": "up",
+      "recall": 0.8729411764705882
+    },
+    {
+      "clips": 165,
+      "id": "h128-s47-accepted-0.4",
+      "label": "visual",
+      "recall": 0.9090909090909091
+    },
+    {
+      "clips": 206,
+      "id": "h128-s47-accepted-0.4",
+      "label": "wow",
+      "recall": 0.8058252427184466
+    },
+    {
+      "clips": 419,
+      "id": "h128-s47-accepted-0.4",
+      "label": "yes",
+      "recall": 0.9307875894988067
+    },
+    {
+      "clips": 418,
+      "id": "h128-s47-accepted-0.4",
+      "label": "zero",
+      "recall": 0.9019138755980861
+    },
+    {
+      "clips": 165,
+      "id": "h128-s47-sparse-0",
+      "label": "backward",
+      "recall": 0.9151515151515152
+    },
+    {
+      "clips": 207,
+      "id": "h128-s47-sparse-0",
+      "label": "bed",
+      "recall": 0.8840579710144928
+    },
+    {
+      "clips": 185,
+      "id": "h128-s47-sparse-0",
+      "label": "bird",
+      "recall": 0.8756756756756757
+    },
+    {
+      "clips": 194,
+      "id": "h128-s47-sparse-0",
+      "label": "cat",
+      "recall": 0.8505154639175257
+    },
+    {
+      "clips": 220,
+      "id": "h128-s47-sparse-0",
+      "label": "dog",
+      "recall": 0.8454545454545455
+    },
+    {
+      "clips": 406,
+      "id": "h128-s47-sparse-0",
+      "label": "down",
+      "recall": 0.9014778325123153
+    },
+    {
+      "clips": 408,
+      "id": "h128-s47-sparse-0",
+      "label": "eight",
+      "recall": 0.9068627450980392
+    },
+    {
+      "clips": 445,
+      "id": "h128-s47-sparse-0",
+      "label": "five",
+      "recall": 0.9101123595505618
+    },
+    {
+      "clips": 172,
+      "id": "h128-s47-sparse-0",
+      "label": "follow",
+      "recall": 0.8081395348837209
+    },
+    {
+      "clips": 155,
+      "id": "h128-s47-sparse-0",
+      "label": "forward",
+      "recall": 0.6838709677419355
+    },
+    {
+      "clips": 400,
+      "id": "h128-s47-sparse-0",
+      "label": "four",
+      "recall": 0.9125
+    },
+    {
+      "clips": 402,
+      "id": "h128-s47-sparse-0",
+      "label": "go",
+      "recall": 0.8606965174129353
+    },
+    {
+      "clips": 203,
+      "id": "h128-s47-sparse-0",
+      "label": "happy",
+      "recall": 0.8866995073891626
+    },
+    {
+      "clips": 191,
+      "id": "h128-s47-sparse-0",
+      "label": "house",
+      "recall": 0.9109947643979057
+    },
+    {
+      "clips": 161,
+      "id": "h128-s47-sparse-0",
+      "label": "learn",
+      "recall": 0.7577639751552795
+    },
+    {
+      "clips": 412,
+      "id": "h128-s47-sparse-0",
+      "label": "left",
+      "recall": 0.9441747572815534
+    },
+    {
+      "clips": 195,
+      "id": "h128-s47-sparse-0",
+      "label": "marvin",
+      "recall": 0.8923076923076924
+    },
+    {
+      "clips": 408,
+      "id": "h128-s47-sparse-0",
+      "label": "nine",
+      "recall": 0.9044117647058824
+    },
+    {
+      "clips": 405,
+      "id": "h128-s47-sparse-0",
+      "label": "no",
+      "recall": 0.8888888888888888
+    },
+    {
+      "clips": 402,
+      "id": "h128-s47-sparse-0",
+      "label": "off",
+      "recall": 0.9303482587064676
+    },
+    {
+      "clips": 396,
+      "id": "h128-s47-sparse-0",
+      "label": "on",
+      "recall": 0.9040404040404041
+    },
+    {
+      "clips": 399,
+      "id": "h128-s47-sparse-0",
+      "label": "one",
+      "recall": 0.9022556390977443
+    },
+    {
+      "clips": 396,
+      "id": "h128-s47-sparse-0",
+      "label": "right",
+      "recall": 0.9065656565656566
+    },
+    {
+      "clips": 406,
+      "id": "h128-s47-sparse-0",
+      "label": "seven",
+      "recall": 0.9605911330049262
+    },
+    {
+      "clips": 212,
+      "id": "h128-s47-sparse-0",
+      "label": "sheila",
+      "recall": 0.9339622641509434
+    },
+    {
+      "clips": 394,
+      "id": "h128-s47-sparse-0",
+      "label": "six",
+      "recall": 0.9847715736040609
+    },
+    {
+      "clips": 411,
+      "id": "h128-s47-sparse-0",
+      "label": "stop",
+      "recall": 0.9732360097323601
+    },
+    {
+      "clips": 405,
+      "id": "h128-s47-sparse-0",
+      "label": "three",
+      "recall": 0.9012345679012346
+    },
+    {
+      "clips": 193,
+      "id": "h128-s47-sparse-0",
+      "label": "tree",
+      "recall": 0.8238341968911918
+    },
+    {
+      "clips": 424,
+      "id": "h128-s47-sparse-0",
+      "label": "two",
+      "recall": 0.8915094339622641
+    },
+    {
+      "clips": 425,
+      "id": "h128-s47-sparse-0",
+      "label": "up",
+      "recall": 0.9105882352941177
+    },
+    {
+      "clips": 165,
+      "id": "h128-s47-sparse-0",
+      "label": "visual",
+      "recall": 0.9333333333333333
+    },
+    {
+      "clips": 206,
+      "id": "h128-s47-sparse-0",
+      "label": "wow",
+      "recall": 0.8689320388349514
+    },
+    {
+      "clips": 419,
+      "id": "h128-s47-sparse-0",
+      "label": "yes",
+      "recall": 0.9379474940334129
+    },
+    {
+      "clips": 418,
+      "id": "h128-s47-sparse-0",
+      "label": "zero",
+      "recall": 0.9138755980861244
+    },
+    {
+      "clips": 165,
+      "id": "h128-s47-sparse-0.05",
+      "label": "backward",
+      "recall": 0.9151515151515152
+    },
+    {
+      "clips": 207,
+      "id": "h128-s47-sparse-0.05",
+      "label": "bed",
+      "recall": 0.8792270531400966
+    },
+    {
+      "clips": 185,
+      "id": "h128-s47-sparse-0.05",
+      "label": "bird",
+      "recall": 0.8756756756756757
+    },
+    {
+      "clips": 194,
+      "id": "h128-s47-sparse-0.05",
+      "label": "cat",
+      "recall": 0.8505154639175257
+    },
+    {
+      "clips": 220,
+      "id": "h128-s47-sparse-0.05",
+      "label": "dog",
+      "recall": 0.8409090909090909
+    },
+    {
+      "clips": 406,
+      "id": "h128-s47-sparse-0.05",
+      "label": "down",
+      "recall": 0.8940886699507389
+    },
+    {
+      "clips": 408,
+      "id": "h128-s47-sparse-0.05",
+      "label": "eight",
+      "recall": 0.9019607843137255
+    },
+    {
+      "clips": 445,
+      "id": "h128-s47-sparse-0.05",
+      "label": "five",
+      "recall": 0.9146067415730337
+    },
+    {
+      "clips": 172,
+      "id": "h128-s47-sparse-0.05",
+      "label": "follow",
+      "recall": 0.8081395348837209
+    },
+    {
+      "clips": 155,
+      "id": "h128-s47-sparse-0.05",
+      "label": "forward",
+      "recall": 0.6709677419354839
+    },
+    {
+      "clips": 400,
+      "id": "h128-s47-sparse-0.05",
+      "label": "four",
+      "recall": 0.9175
+    },
+    {
+      "clips": 402,
+      "id": "h128-s47-sparse-0.05",
+      "label": "go",
+      "recall": 0.8631840796019901
+    },
+    {
+      "clips": 203,
+      "id": "h128-s47-sparse-0.05",
+      "label": "happy",
+      "recall": 0.8866995073891626
+    },
+    {
+      "clips": 191,
+      "id": "h128-s47-sparse-0.05",
+      "label": "house",
+      "recall": 0.9057591623036649
+    },
+    {
+      "clips": 161,
+      "id": "h128-s47-sparse-0.05",
+      "label": "learn",
+      "recall": 0.7577639751552795
+    },
+    {
+      "clips": 412,
+      "id": "h128-s47-sparse-0.05",
+      "label": "left",
+      "recall": 0.9490291262135923
+    },
+    {
+      "clips": 195,
+      "id": "h128-s47-sparse-0.05",
+      "label": "marvin",
+      "recall": 0.8871794871794871
+    },
+    {
+      "clips": 408,
+      "id": "h128-s47-sparse-0.05",
+      "label": "nine",
+      "recall": 0.9019607843137255
+    },
+    {
+      "clips": 405,
+      "id": "h128-s47-sparse-0.05",
+      "label": "no",
+      "recall": 0.891358024691358
+    },
+    {
+      "clips": 402,
+      "id": "h128-s47-sparse-0.05",
+      "label": "off",
+      "recall": 0.9303482587064676
+    },
+    {
+      "clips": 396,
+      "id": "h128-s47-sparse-0.05",
+      "label": "on",
+      "recall": 0.9090909090909091
+    },
+    {
+      "clips": 399,
+      "id": "h128-s47-sparse-0.05",
+      "label": "one",
+      "recall": 0.8947368421052632
+    },
+    {
+      "clips": 396,
+      "id": "h128-s47-sparse-0.05",
+      "label": "right",
+      "recall": 0.9090909090909091
+    },
+    {
+      "clips": 406,
+      "id": "h128-s47-sparse-0.05",
+      "label": "seven",
+      "recall": 0.9556650246305419
+    },
+    {
+      "clips": 212,
+      "id": "h128-s47-sparse-0.05",
+      "label": "sheila",
+      "recall": 0.9386792452830188
+    },
+    {
+      "clips": 394,
+      "id": "h128-s47-sparse-0.05",
+      "label": "six",
+      "recall": 0.9822335025380711
+    },
+    {
+      "clips": 411,
+      "id": "h128-s47-sparse-0.05",
+      "label": "stop",
+      "recall": 0.9732360097323601
+    },
+    {
+      "clips": 405,
+      "id": "h128-s47-sparse-0.05",
+      "label": "three",
+      "recall": 0.8987654320987655
+    },
+    {
+      "clips": 193,
+      "id": "h128-s47-sparse-0.05",
+      "label": "tree",
+      "recall": 0.8290155440414507
+    },
+    {
+      "clips": 424,
+      "id": "h128-s47-sparse-0.05",
+      "label": "two",
+      "recall": 0.8985849056603774
+    },
+    {
+      "clips": 425,
+      "id": "h128-s47-sparse-0.05",
+      "label": "up",
+      "recall": 0.908235294117647
+    },
+    {
+      "clips": 165,
+      "id": "h128-s47-sparse-0.05",
+      "label": "visual",
+      "recall": 0.9333333333333333
+    },
+    {
+      "clips": 206,
+      "id": "h128-s47-sparse-0.05",
+      "label": "wow",
+      "recall": 0.8689320388349514
+    },
+    {
+      "clips": 419,
+      "id": "h128-s47-sparse-0.05",
+      "label": "yes",
+      "recall": 0.9379474940334129
+    },
+    {
+      "clips": 418,
+      "id": "h128-s47-sparse-0.05",
+      "label": "zero",
+      "recall": 0.9114832535885168
+    },
+    {
+      "clips": 165,
+      "id": "h128-s47-sparse-0.1",
+      "label": "backward",
+      "recall": 0.9212121212121213
+    },
+    {
+      "clips": 207,
+      "id": "h128-s47-sparse-0.1",
+      "label": "bed",
+      "recall": 0.8599033816425121
+    },
+    {
+      "clips": 185,
+      "id": "h128-s47-sparse-0.1",
+      "label": "bird",
+      "recall": 0.8756756756756757
+    },
+    {
+      "clips": 194,
+      "id": "h128-s47-sparse-0.1",
+      "label": "cat",
+      "recall": 0.8711340206185567
+    },
+    {
+      "clips": 220,
+      "id": "h128-s47-sparse-0.1",
+      "label": "dog",
+      "recall": 0.85
+    },
+    {
+      "clips": 406,
+      "id": "h128-s47-sparse-0.1",
+      "label": "down",
+      "recall": 0.8916256157635468
+    },
+    {
+      "clips": 408,
+      "id": "h128-s47-sparse-0.1",
+      "label": "eight",
+      "recall": 0.9044117647058824
+    },
+    {
+      "clips": 445,
+      "id": "h128-s47-sparse-0.1",
+      "label": "five",
+      "recall": 0.9146067415730337
+    },
+    {
+      "clips": 172,
+      "id": "h128-s47-sparse-0.1",
+      "label": "follow",
+      "recall": 0.8081395348837209
+    },
+    {
+      "clips": 155,
+      "id": "h128-s47-sparse-0.1",
+      "label": "forward",
+      "recall": 0.6774193548387096
+    },
+    {
+      "clips": 400,
+      "id": "h128-s47-sparse-0.1",
+      "label": "four",
+      "recall": 0.915
+    },
+    {
+      "clips": 402,
+      "id": "h128-s47-sparse-0.1",
+      "label": "go",
+      "recall": 0.8731343283582089
+    },
+    {
+      "clips": 203,
+      "id": "h128-s47-sparse-0.1",
+      "label": "happy",
+      "recall": 0.8866995073891626
+    },
+    {
+      "clips": 191,
+      "id": "h128-s47-sparse-0.1",
+      "label": "house",
+      "recall": 0.900523560209424
+    },
+    {
+      "clips": 161,
+      "id": "h128-s47-sparse-0.1",
+      "label": "learn",
+      "recall": 0.7701863354037267
+    },
+    {
+      "clips": 412,
+      "id": "h128-s47-sparse-0.1",
+      "label": "left",
+      "recall": 0.9490291262135923
+    },
+    {
+      "clips": 195,
+      "id": "h128-s47-sparse-0.1",
+      "label": "marvin",
+      "recall": 0.882051282051282
+    },
+    {
+      "clips": 408,
+      "id": "h128-s47-sparse-0.1",
+      "label": "nine",
+      "recall": 0.8970588235294118
+    },
+    {
+      "clips": 405,
+      "id": "h128-s47-sparse-0.1",
+      "label": "no",
+      "recall": 0.8888888888888888
+    },
+    {
+      "clips": 402,
+      "id": "h128-s47-sparse-0.1",
+      "label": "off",
+      "recall": 0.9303482587064676
+    },
+    {
+      "clips": 396,
+      "id": "h128-s47-sparse-0.1",
+      "label": "on",
+      "recall": 0.898989898989899
+    },
+    {
+      "clips": 399,
+      "id": "h128-s47-sparse-0.1",
+      "label": "one",
+      "recall": 0.8947368421052632
+    },
+    {
+      "clips": 396,
+      "id": "h128-s47-sparse-0.1",
+      "label": "right",
+      "recall": 0.9065656565656566
+    },
+    {
+      "clips": 406,
+      "id": "h128-s47-sparse-0.1",
+      "label": "seven",
+      "recall": 0.9556650246305419
+    },
+    {
+      "clips": 212,
+      "id": "h128-s47-sparse-0.1",
+      "label": "sheila",
+      "recall": 0.9386792452830188
+    },
+    {
+      "clips": 394,
+      "id": "h128-s47-sparse-0.1",
+      "label": "six",
+      "recall": 0.9822335025380711
+    },
+    {
+      "clips": 411,
+      "id": "h128-s47-sparse-0.1",
+      "label": "stop",
+      "recall": 0.9708029197080292
+    },
+    {
+      "clips": 405,
+      "id": "h128-s47-sparse-0.1",
+      "label": "three",
+      "recall": 0.9037037037037037
+    },
+    {
+      "clips": 193,
+      "id": "h128-s47-sparse-0.1",
+      "label": "tree",
+      "recall": 0.8186528497409327
+    },
+    {
+      "clips": 424,
+      "id": "h128-s47-sparse-0.1",
+      "label": "two",
+      "recall": 0.8985849056603774
+    },
+    {
+      "clips": 425,
+      "id": "h128-s47-sparse-0.1",
+      "label": "up",
+      "recall": 0.9176470588235294
+    },
+    {
+      "clips": 165,
+      "id": "h128-s47-sparse-0.1",
+      "label": "visual",
+      "recall": 0.9333333333333333
+    },
+    {
+      "clips": 206,
+      "id": "h128-s47-sparse-0.1",
+      "label": "wow",
+      "recall": 0.8689320388349514
+    },
+    {
+      "clips": 419,
+      "id": "h128-s47-sparse-0.1",
+      "label": "yes",
+      "recall": 0.9355608591885441
+    },
+    {
+      "clips": 418,
+      "id": "h128-s47-sparse-0.1",
+      "label": "zero",
+      "recall": 0.9090909090909091
+    },
+    {
+      "clips": 165,
+      "id": "h128-s47-sparse-0.2",
+      "label": "backward",
+      "recall": 0.9212121212121213
+    },
+    {
+      "clips": 207,
+      "id": "h128-s47-sparse-0.2",
+      "label": "bed",
+      "recall": 0.8502415458937198
+    },
+    {
+      "clips": 185,
+      "id": "h128-s47-sparse-0.2",
+      "label": "bird",
+      "recall": 0.8756756756756757
+    },
+    {
+      "clips": 194,
+      "id": "h128-s47-sparse-0.2",
+      "label": "cat",
+      "recall": 0.8762886597938144
+    },
+    {
+      "clips": 220,
+      "id": "h128-s47-sparse-0.2",
+      "label": "dog",
+      "recall": 0.8227272727272728
+    },
+    {
+      "clips": 406,
+      "id": "h128-s47-sparse-0.2",
+      "label": "down",
+      "recall": 0.8817733990147784
+    },
+    {
+      "clips": 408,
+      "id": "h128-s47-sparse-0.2",
+      "label": "eight",
+      "recall": 0.8872549019607843
+    },
+    {
+      "clips": 445,
+      "id": "h128-s47-sparse-0.2",
+      "label": "five",
+      "recall": 0.9123595505617977
+    },
+    {
+      "clips": 172,
+      "id": "h128-s47-sparse-0.2",
+      "label": "follow",
+      "recall": 0.7790697674418605
+    },
+    {
+      "clips": 155,
+      "id": "h128-s47-sparse-0.2",
+      "label": "forward",
+      "recall": 0.6645161290322581
+    },
+    {
+      "clips": 400,
+      "id": "h128-s47-sparse-0.2",
+      "label": "four",
+      "recall": 0.9
+    },
+    {
+      "clips": 402,
+      "id": "h128-s47-sparse-0.2",
+      "label": "go",
+      "recall": 0.8606965174129353
+    },
+    {
+      "clips": 203,
+      "id": "h128-s47-sparse-0.2",
+      "label": "happy",
+      "recall": 0.8768472906403941
+    },
+    {
+      "clips": 191,
+      "id": "h128-s47-sparse-0.2",
+      "label": "house",
+      "recall": 0.900523560209424
+    },
+    {
+      "clips": 161,
+      "id": "h128-s47-sparse-0.2",
+      "label": "learn",
+      "recall": 0.7391304347826086
+    },
+    {
+      "clips": 412,
+      "id": "h128-s47-sparse-0.2",
+      "label": "left",
+      "recall": 0.9271844660194175
+    },
+    {
+      "clips": 195,
+      "id": "h128-s47-sparse-0.2",
+      "label": "marvin",
+      "recall": 0.8871794871794871
+    },
+    {
+      "clips": 408,
+      "id": "h128-s47-sparse-0.2",
+      "label": "nine",
+      "recall": 0.8676470588235294
+    },
+    {
+      "clips": 405,
+      "id": "h128-s47-sparse-0.2",
+      "label": "no",
+      "recall": 0.8864197530864197
+    },
+    {
+      "clips": 402,
+      "id": "h128-s47-sparse-0.2",
+      "label": "off",
+      "recall": 0.9253731343283582
+    },
+    {
+      "clips": 396,
+      "id": "h128-s47-sparse-0.2",
+      "label": "on",
+      "recall": 0.8914141414141414
+    },
+    {
+      "clips": 399,
+      "id": "h128-s47-sparse-0.2",
+      "label": "one",
+      "recall": 0.8847117794486216
+    },
+    {
+      "clips": 396,
+      "id": "h128-s47-sparse-0.2",
+      "label": "right",
+      "recall": 0.8838383838383839
+    },
+    {
+      "clips": 406,
+      "id": "h128-s47-sparse-0.2",
+      "label": "seven",
+      "recall": 0.9532019704433498
+    },
+    {
+      "clips": 212,
+      "id": "h128-s47-sparse-0.2",
+      "label": "sheila",
+      "recall": 0.9339622641509434
+    },
+    {
+      "clips": 394,
+      "id": "h128-s47-sparse-0.2",
+      "label": "six",
+      "recall": 0.9796954314720813
+    },
+    {
+      "clips": 411,
+      "id": "h128-s47-sparse-0.2",
+      "label": "stop",
+      "recall": 0.9708029197080292
+    },
+    {
+      "clips": 405,
+      "id": "h128-s47-sparse-0.2",
+      "label": "three",
+      "recall": 0.8839506172839506
+    },
+    {
+      "clips": 193,
+      "id": "h128-s47-sparse-0.2",
+      "label": "tree",
+      "recall": 0.8393782383419689
+    },
+    {
+      "clips": 424,
+      "id": "h128-s47-sparse-0.2",
+      "label": "two",
+      "recall": 0.8962264150943396
+    },
+    {
+      "clips": 425,
+      "id": "h128-s47-sparse-0.2",
+      "label": "up",
+      "recall": 0.908235294117647
+    },
+    {
+      "clips": 165,
+      "id": "h128-s47-sparse-0.2",
+      "label": "visual",
+      "recall": 0.9333333333333333
+    },
+    {
+      "clips": 206,
+      "id": "h128-s47-sparse-0.2",
+      "label": "wow",
+      "recall": 0.8446601941747572
+    },
+    {
+      "clips": 419,
+      "id": "h128-s47-sparse-0.2",
+      "label": "yes",
+      "recall": 0.9355608591885441
+    },
+    {
+      "clips": 418,
+      "id": "h128-s47-sparse-0.2",
+      "label": "zero",
+      "recall": 0.9019138755980861
+    },
+    {
+      "clips": 165,
+      "id": "h128-s47-sparse-0.4",
+      "label": "backward",
+      "recall": 0.9333333333333333
+    },
+    {
+      "clips": 207,
+      "id": "h128-s47-sparse-0.4",
+      "label": "bed",
+      "recall": 0.7632850241545893
+    },
+    {
+      "clips": 185,
+      "id": "h128-s47-sparse-0.4",
+      "label": "bird",
+      "recall": 0.8324324324324325
+    },
+    {
+      "clips": 194,
+      "id": "h128-s47-sparse-0.4",
+      "label": "cat",
+      "recall": 0.8711340206185567
+    },
+    {
+      "clips": 220,
+      "id": "h128-s47-sparse-0.4",
+      "label": "dog",
+      "recall": 0.7
+    },
+    {
+      "clips": 406,
+      "id": "h128-s47-sparse-0.4",
+      "label": "down",
+      "recall": 0.8201970443349754
+    },
+    {
+      "clips": 408,
+      "id": "h128-s47-sparse-0.4",
+      "label": "eight",
+      "recall": 0.8602941176470589
+    },
+    {
+      "clips": 445,
+      "id": "h128-s47-sparse-0.4",
+      "label": "five",
+      "recall": 0.851685393258427
+    },
+    {
+      "clips": 172,
+      "id": "h128-s47-sparse-0.4",
+      "label": "follow",
+      "recall": 0.7325581395348837
+    },
+    {
+      "clips": 155,
+      "id": "h128-s47-sparse-0.4",
+      "label": "forward",
+      "recall": 0.6387096774193548
+    },
+    {
+      "clips": 400,
+      "id": "h128-s47-sparse-0.4",
+      "label": "four",
+      "recall": 0.8925
+    },
+    {
+      "clips": 402,
+      "id": "h128-s47-sparse-0.4",
+      "label": "go",
+      "recall": 0.8407960199004975
+    },
+    {
+      "clips": 203,
+      "id": "h128-s47-sparse-0.4",
+      "label": "happy",
+      "recall": 0.8817733990147784
+    },
+    {
+      "clips": 191,
+      "id": "h128-s47-sparse-0.4",
+      "label": "house",
+      "recall": 0.8638743455497382
+    },
+    {
+      "clips": 161,
+      "id": "h128-s47-sparse-0.4",
+      "label": "learn",
+      "recall": 0.7018633540372671
+    },
+    {
+      "clips": 412,
+      "id": "h128-s47-sparse-0.4",
+      "label": "left",
+      "recall": 0.9320388349514563
+    },
+    {
+      "clips": 195,
+      "id": "h128-s47-sparse-0.4",
+      "label": "marvin",
+      "recall": 0.8512820512820513
+    },
+    {
+      "clips": 408,
+      "id": "h128-s47-sparse-0.4",
+      "label": "nine",
+      "recall": 0.7867647058823529
+    },
+    {
+      "clips": 405,
+      "id": "h128-s47-sparse-0.4",
+      "label": "no",
+      "recall": 0.8666666666666667
+    },
+    {
+      "clips": 402,
+      "id": "h128-s47-sparse-0.4",
+      "label": "off",
+      "recall": 0.900497512437811
+    },
+    {
+      "clips": 396,
+      "id": "h128-s47-sparse-0.4",
+      "label": "on",
+      "recall": 0.8560606060606061
+    },
+    {
+      "clips": 399,
+      "id": "h128-s47-sparse-0.4",
+      "label": "one",
+      "recall": 0.8421052631578947
+    },
+    {
+      "clips": 396,
+      "id": "h128-s47-sparse-0.4",
+      "label": "right",
+      "recall": 0.8712121212121212
+    },
+    {
+      "clips": 406,
+      "id": "h128-s47-sparse-0.4",
+      "label": "seven",
+      "recall": 0.9433497536945813
+    },
+    {
+      "clips": 212,
+      "id": "h128-s47-sparse-0.4",
+      "label": "sheila",
+      "recall": 0.8915094339622641
+    },
+    {
+      "clips": 394,
+      "id": "h128-s47-sparse-0.4",
+      "label": "six",
+      "recall": 0.9746192893401016
+    },
+    {
+      "clips": 411,
+      "id": "h128-s47-sparse-0.4",
+      "label": "stop",
+      "recall": 0.9513381995133819
+    },
+    {
+      "clips": 405,
+      "id": "h128-s47-sparse-0.4",
+      "label": "three",
+      "recall": 0.8567901234567902
+    },
+    {
+      "clips": 193,
+      "id": "h128-s47-sparse-0.4",
+      "label": "tree",
+      "recall": 0.8082901554404145
+    },
+    {
+      "clips": 424,
+      "id": "h128-s47-sparse-0.4",
+      "label": "two",
+      "recall": 0.8820754716981132
+    },
+    {
+      "clips": 425,
+      "id": "h128-s47-sparse-0.4",
+      "label": "up",
+      "recall": 0.8729411764705882
+    },
+    {
+      "clips": 165,
+      "id": "h128-s47-sparse-0.4",
+      "label": "visual",
+      "recall": 0.9090909090909091
+    },
+    {
+      "clips": 206,
+      "id": "h128-s47-sparse-0.4",
+      "label": "wow",
+      "recall": 0.8058252427184466
+    },
+    {
+      "clips": 419,
+      "id": "h128-s47-sparse-0.4",
+      "label": "yes",
+      "recall": 0.9307875894988067
+    },
+    {
+      "clips": 418,
+      "id": "h128-s47-sparse-0.4",
+      "label": "zero",
+      "recall": 0.9019138755980861
+    },
+    {
+      "clips": 165,
+      "id": "summary-s47-summary-0",
+      "label": "backward",
+      "recall": 0.16363636363636364
+    },
+    {
+      "clips": 207,
+      "id": "summary-s47-summary-0",
+      "label": "bed",
+      "recall": 0.3719806763285024
+    },
+    {
+      "clips": 185,
+      "id": "summary-s47-summary-0",
+      "label": "bird",
+      "recall": 0.6432432432432432
+    },
+    {
+      "clips": 194,
+      "id": "summary-s47-summary-0",
+      "label": "cat",
+      "recall": 0.3865979381443299
+    },
+    {
+      "clips": 220,
+      "id": "summary-s47-summary-0",
+      "label": "dog",
+      "recall": 0.2318181818181818
+    },
+    {
+      "clips": 406,
+      "id": "summary-s47-summary-0",
+      "label": "down",
+      "recall": 0.1896551724137931
+    },
+    {
+      "clips": 408,
+      "id": "summary-s47-summary-0",
+      "label": "eight",
+      "recall": 0.625
+    },
+    {
+      "clips": 445,
+      "id": "summary-s47-summary-0",
+      "label": "five",
+      "recall": 0.350561797752809
+    },
+    {
+      "clips": 172,
+      "id": "summary-s47-summary-0",
+      "label": "follow",
+      "recall": 0.23837209302325582
+    },
+    {
+      "clips": 155,
+      "id": "summary-s47-summary-0",
+      "label": "forward",
+      "recall": 0.2129032258064516
+    },
+    {
+      "clips": 400,
+      "id": "summary-s47-summary-0",
+      "label": "four",
+      "recall": 0.5025
+    },
+    {
+      "clips": 402,
+      "id": "summary-s47-summary-0",
+      "label": "go",
+      "recall": 0.32587064676616917
+    },
+    {
+      "clips": 203,
+      "id": "summary-s47-summary-0",
+      "label": "happy",
+      "recall": 0.458128078817734
+    },
+    {
+      "clips": 191,
+      "id": "summary-s47-summary-0",
+      "label": "house",
+      "recall": 0.2774869109947644
+    },
+    {
+      "clips": 161,
+      "id": "summary-s47-summary-0",
+      "label": "learn",
+      "recall": 0.2919254658385093
+    },
+    {
+      "clips": 412,
+      "id": "summary-s47-summary-0",
+      "label": "left",
+      "recall": 0.32281553398058255
+    },
+    {
+      "clips": 195,
+      "id": "summary-s47-summary-0",
+      "label": "marvin",
+      "recall": 0.2153846153846154
+    },
+    {
+      "clips": 408,
+      "id": "summary-s47-summary-0",
+      "label": "nine",
+      "recall": 0.5514705882352942
+    },
+    {
+      "clips": 405,
+      "id": "summary-s47-summary-0",
+      "label": "no",
+      "recall": 0.19753086419753085
+    },
+    {
+      "clips": 402,
+      "id": "summary-s47-summary-0",
+      "label": "off",
+      "recall": 0.42039800995024873
+    },
+    {
+      "clips": 396,
+      "id": "summary-s47-summary-0",
+      "label": "on",
+      "recall": 0.4671717171717172
+    },
+    {
+      "clips": 399,
+      "id": "summary-s47-summary-0",
+      "label": "one",
+      "recall": 0.24060150375939848
+    },
+    {
+      "clips": 396,
+      "id": "summary-s47-summary-0",
+      "label": "right",
+      "recall": 0.24242424242424243
+    },
+    {
+      "clips": 406,
+      "id": "summary-s47-summary-0",
+      "label": "seven",
+      "recall": 0.5320197044334976
+    },
+    {
+      "clips": 212,
+      "id": "summary-s47-summary-0",
+      "label": "sheila",
+      "recall": 0.45754716981132076
+    },
+    {
+      "clips": 394,
+      "id": "summary-s47-summary-0",
+      "label": "six",
+      "recall": 0.7766497461928934
+    },
+    {
+      "clips": 411,
+      "id": "summary-s47-summary-0",
+      "label": "stop",
+      "recall": 0.5425790754257908
+    },
+    {
+      "clips": 405,
+      "id": "summary-s47-summary-0",
+      "label": "three",
+      "recall": 0.4641975308641975
+    },
+    {
+      "clips": 193,
+      "id": "summary-s47-summary-0",
+      "label": "tree",
+      "recall": 0.32124352331606215
+    },
+    {
+      "clips": 424,
+      "id": "summary-s47-summary-0",
+      "label": "two",
+      "recall": 0.4481132075471698
+    },
+    {
+      "clips": 425,
+      "id": "summary-s47-summary-0",
+      "label": "up",
+      "recall": 0.5223529411764706
+    },
+    {
+      "clips": 165,
+      "id": "summary-s47-summary-0",
+      "label": "visual",
+      "recall": 0.3090909090909091
+    },
+    {
+      "clips": 206,
+      "id": "summary-s47-summary-0",
+      "label": "wow",
+      "recall": 0.33980582524271846
+    },
+    {
+      "clips": 419,
+      "id": "summary-s47-summary-0",
+      "label": "yes",
+      "recall": 0.4797136038186158
+    },
+    {
+      "clips": 418,
+      "id": "summary-s47-summary-0",
+      "label": "zero",
+      "recall": 0.4449760765550239
+    },
+    {
+      "clips": 165,
+      "id": "cnn-s47-cnn-0",
+      "label": "backward",
+      "recall": 0.7757575757575758
+    },
+    {
+      "clips": 207,
+      "id": "cnn-s47-cnn-0",
+      "label": "bed",
+      "recall": 0.8164251207729468
+    },
+    {
+      "clips": 185,
+      "id": "cnn-s47-cnn-0",
+      "label": "bird",
+      "recall": 0.8324324324324325
+    },
+    {
+      "clips": 194,
+      "id": "cnn-s47-cnn-0",
+      "label": "cat",
+      "recall": 0.8556701030927835
+    },
+    {
+      "clips": 220,
+      "id": "cnn-s47-cnn-0",
+      "label": "dog",
+      "recall": 0.759090909090909
+    },
+    {
+      "clips": 406,
+      "id": "cnn-s47-cnn-0",
+      "label": "down",
+      "recall": 0.8472906403940886
+    },
+    {
+      "clips": 408,
+      "id": "cnn-s47-cnn-0",
+      "label": "eight",
+      "recall": 0.9166666666666666
+    },
+    {
+      "clips": 445,
+      "id": "cnn-s47-cnn-0",
+      "label": "five",
+      "recall": 0.9325842696629213
+    },
+    {
+      "clips": 172,
+      "id": "cnn-s47-cnn-0",
+      "label": "follow",
+      "recall": 0.7732558139534884
+    },
+    {
+      "clips": 155,
+      "id": "cnn-s47-cnn-0",
+      "label": "forward",
+      "recall": 0.6064516129032258
+    },
+    {
+      "clips": 400,
+      "id": "cnn-s47-cnn-0",
+      "label": "four",
+      "recall": 0.8125
+    },
+    {
+      "clips": 402,
+      "id": "cnn-s47-cnn-0",
+      "label": "go",
+      "recall": 0.7786069651741293
+    },
+    {
+      "clips": 203,
+      "id": "cnn-s47-cnn-0",
+      "label": "happy",
+      "recall": 0.8522167487684729
+    },
+    {
+      "clips": 191,
+      "id": "cnn-s47-cnn-0",
+      "label": "house",
+      "recall": 0.8900523560209425
+    },
+    {
+      "clips": 161,
+      "id": "cnn-s47-cnn-0",
+      "label": "learn",
+      "recall": 0.6459627329192547
+    },
+    {
+      "clips": 412,
+      "id": "cnn-s47-cnn-0",
+      "label": "left",
+      "recall": 0.9101941747572816
+    },
+    {
+      "clips": 195,
+      "id": "cnn-s47-cnn-0",
+      "label": "marvin",
+      "recall": 0.7743589743589744
+    },
+    {
+      "clips": 408,
+      "id": "cnn-s47-cnn-0",
+      "label": "nine",
+      "recall": 0.9117647058823529
+    },
+    {
+      "clips": 405,
+      "id": "cnn-s47-cnn-0",
+      "label": "no",
+      "recall": 0.8617283950617284
+    },
+    {
+      "clips": 402,
+      "id": "cnn-s47-cnn-0",
+      "label": "off",
+      "recall": 0.8407960199004975
+    },
+    {
+      "clips": 396,
+      "id": "cnn-s47-cnn-0",
+      "label": "on",
+      "recall": 0.8813131313131313
+    },
+    {
+      "clips": 399,
+      "id": "cnn-s47-cnn-0",
+      "label": "one",
+      "recall": 0.899749373433584
+    },
+    {
+      "clips": 396,
+      "id": "cnn-s47-cnn-0",
+      "label": "right",
+      "recall": 0.8888888888888888
+    },
+    {
+      "clips": 406,
+      "id": "cnn-s47-cnn-0",
+      "label": "seven",
+      "recall": 0.9211822660098522
+    },
+    {
+      "clips": 212,
+      "id": "cnn-s47-cnn-0",
+      "label": "sheila",
+      "recall": 0.9339622641509434
+    },
+    {
+      "clips": 394,
+      "id": "cnn-s47-cnn-0",
+      "label": "six",
+      "recall": 0.9441624365482234
+    },
+    {
+      "clips": 411,
+      "id": "cnn-s47-cnn-0",
+      "label": "stop",
+      "recall": 0.927007299270073
+    },
+    {
+      "clips": 405,
+      "id": "cnn-s47-cnn-0",
+      "label": "three",
+      "recall": 0.8864197530864197
+    },
+    {
+      "clips": 193,
+      "id": "cnn-s47-cnn-0",
+      "label": "tree",
+      "recall": 0.8186528497409327
+    },
+    {
+      "clips": 424,
+      "id": "cnn-s47-cnn-0",
+      "label": "two",
+      "recall": 0.8608490566037735
+    },
+    {
+      "clips": 425,
+      "id": "cnn-s47-cnn-0",
+      "label": "up",
+      "recall": 0.9152941176470588
+    },
+    {
+      "clips": 165,
+      "id": "cnn-s47-cnn-0",
+      "label": "visual",
+      "recall": 0.8787878787878788
+    },
+    {
+      "clips": 206,
+      "id": "cnn-s47-cnn-0",
+      "label": "wow",
+      "recall": 0.8495145631067961
+    },
+    {
+      "clips": 419,
+      "id": "cnn-s47-cnn-0",
+      "label": "yes",
+      "recall": 0.9498806682577565
+    },
+    {
+      "clips": 418,
+      "id": "cnn-s47-cnn-0",
+      "label": "zero",
+      "recall": 0.8827751196172249
+    }
+  ]
+}

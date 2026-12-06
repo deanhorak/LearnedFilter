@@ -2,6 +2,7 @@
 
 #include <algorithm>
 #include <cmath>
+#include <fstream>
 #include <iomanip>
 #include <iostream>
 #include <stdexcept>
@@ -13,7 +14,8 @@ int main(int argc, char** argv) {
     try {
         if (argc < 4) {
             std::cerr << "Usage: learnedfilter <infer|features> MODEL.lf CLIP.wav "
-                         "[--mode dense|accepted|sparse|hybrid] [--lambda VALUE] [--crossover N]\n";
+                         "[--mode dense|accepted|sparse|hybrid] [--lambda VALUE] [--crossover N] "
+                         "[--rebuild N] [--labels LABELS.txt]\n";
             return 2;
         }
         const std::string command = argv[1];
@@ -22,7 +24,8 @@ int main(int argc, char** argv) {
         const auto pcm = lf::read_wave(argv[3]);
         lf::Mode mode = lf::Mode::Dense;
         float lambda = 0;
-        std::size_t crossover = 0;
+        std::size_t crossover = 0, rebuild = 0;
+        std::vector<std::string> labels;
         bool crossover_supplied = false;
         for (int i = 4; i < argc; i += 2) {
             if (i + 1 >= argc) throw std::invalid_argument("Missing option value");
@@ -38,17 +41,30 @@ int main(int argc, char** argv) {
                 lambda = std::stof(value, &consumed);
                 if (consumed != value.size() || !std::isfinite(lambda) || lambda < 0)
                     throw std::invalid_argument("Invalid lambda");
-            } else if (key == "--crossover") {
+            } else if (key == "--crossover" || key == "--rebuild") {
                 if (value.empty() || value[0] == '-') throw std::invalid_argument("Invalid crossover");
-                crossover = std::stoul(value, &consumed);
+                const auto number = std::stoul(value, &consumed);
                 if (consumed != value.size()) throw std::invalid_argument("Invalid crossover");
-                crossover_supplied = true;
+                if (key == "--crossover") { crossover = number; crossover_supplied = true; }
+                else rebuild = number;
+            } else if (key == "--labels") {
+                std::ifstream stream(value);
+                if (!stream) throw std::invalid_argument("Cannot open label list");
+                std::string label;
+                while (std::getline(stream, label)) {
+                    if (!label.empty() && label.back() == '\r') label.pop_back();
+                    if (label.empty() || label.find_first_not_of("abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789_- ") != std::string::npos)
+                        throw std::invalid_argument("Labels must contain letters, digits, spaces, underscores or hyphens");
+                    labels.push_back(label);
+                }
+                if (labels.size() != bundle.weights.classes)
+                    throw std::invalid_argument("Label count differs from model class count");
             } else throw std::invalid_argument("Unknown option");
         }
         if (mode == lf::Mode::Hybrid && !crossover_supplied)
             throw std::invalid_argument("Hybrid requires an explicit measured --crossover");
         for (float& value : bundle.threshold_scales) value *= lambda;
-        lf::Filter filter(bundle.weights, mode, bundle.threshold_scales, crossover);
+        lf::Filter filter(bundle.weights, mode, bundle.threshold_scales, crossover, rebuild);
         lf::Frontend frontend(bundle.frontend);
         lf::Frame features{};
         std::size_t accepted = 0, dense_frames = 0;
@@ -76,7 +92,9 @@ int main(int argc, char** argv) {
         }
         const auto logits = filter.logits();
         const auto prediction = std::max_element(logits.begin(), logits.end()) - logits.begin();
-        std::cout << "{\"label_index\":" << prediction << ",\"frames\":98,\"dense_backend\":\""
+        std::cout << "{\"label_index\":" << prediction;
+        if (!labels.empty()) std::cout << ",\"label\":\"" << labels[static_cast<std::size_t>(prediction)] << '"';
+        std::cout << ",\"frames\":98,\"dense_backend\":\""
                   << lf::dense_backend() << "\",\"dense_frames\":" << dense_frames
                   << ",\"state_bytes\":" << filter.state_bytes() << ",\"accepted_coordinates\":";
         if (mode == lf::Mode::Dense) std::cout << "null";

@@ -1,0 +1,19 @@
+Start testing: Dec 06 12:23 CST
+----------------------------------------------------------
+1/1 Testing: native_correctness
+1/1 Test: native_correctness
+Command: "/home/dean/Documents/ChatGPT/LearnedFilter/build/sanitize/native_tests"
+Directory: /home/dean/Documents/ChatGPT/LearnedFilter/build/sanitize
+"native_correctness" start time: Dec 06 12:23 CST
+Output:
+----------------------------------------------------------
+Native oracle, invariant, threshold, fallback, quiet-state and reset checks passed; portable_cpp_not_an_optimized_baseline
+<end of output>
+Test time =   6.18 sec
+----------------------------------------------------------
+Test Passed.
+"native_correctness" end time: Dec 06 12:23 CST
+"native_correctness" time elapsed: 00:00:06
+----------------------------------------------------------
+
+End testing: Dec 06 12:23 CST

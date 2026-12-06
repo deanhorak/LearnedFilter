@@ -13,10 +13,13 @@ void Weights::validate() const {
     if (!inputs || !hidden || !classes || inputs > 4096 || hidden > 4096 || classes > 4096 ||
         matrix.size() != hidden * (inputs + hidden) || bias.size() != hidden ||
         readout.size() != classes * hidden || readout_bias.size() != classes ||
-        !std::isfinite(leak) || leak <= 0 || leak > 1) {
+        !std::isfinite(leak) || leak <= 0 || leak > 1 ||
+        (!gate_bias.empty() && gate_bias.size() != hidden) ||
+        !std::isfinite(zeta) || zeta < 0 || zeta > 1 ||
+        !std::isfinite(nu) || nu < 0 || nu > 1) {
         throw std::invalid_argument("Invalid model dimensions or leak");
     }
-    for (const auto* array : {&matrix, &bias, &readout, &readout_bias}) {
+    for (const auto* array : {&matrix, &bias, &readout, &readout_bias, &gate_bias}) {
         if (!std::all_of(array->begin(), array->end(), [](float x) { return std::isfinite(x); }))
             throw std::invalid_argument("Non-finite weights");
     }
@@ -39,7 +42,10 @@ Filter::Filter(const Weights& w, Mode mode, std::span<const float> thresholds,
         !std::all_of(thresholds.begin(), thresholds.end(),
                      [](float x) { return std::isfinite(x) && x >= 0; }))
         throw std::invalid_argument("Invalid thresholds or crossover");
-    h_.resize(w.hidden); q_.resize(joined); a_.resize(w.hidden); u_.resize(joined);
+    h_.resize(w.hidden); activation_.resize(w.hidden);
+    if (!w.gate_bias.empty()) gate_.resize(w.hidden);
+    if (w.mean_pooling) { sum_.resize(w.hidden); pooled_.resize(w.hidden); }
+    q_.resize(joined); a_.resize(w.hidden); u_.resize(joined);
     delta_.resize(joined); indices_.resize(joined); logits_.resize(w.classes);
     thresholds_.assign(thresholds.begin(), thresholds.end());
     reset();
@@ -47,6 +53,8 @@ Filter::Filter(const Weights& w, Mode mode, std::span<const float> thresholds,
 
 void Filter::reset() noexcept {
     std::fill(h_.begin(), h_.end(), 0);
+    std::fill(sum_.begin(), sum_.end(), 0);
+    std::fill(pooled_.begin(), pooled_.end(), 0);
     std::fill(q_.begin(), q_.end(), 0);
     std::fill(u_.begin(), u_.end(), 0);
     std::fill(delta_.begin(), delta_.end(), 0);
@@ -54,6 +62,7 @@ void Filter::reset() noexcept {
     std::copy(w_.bias.begin(), w_.bias.end(), a_.begin());
     frames_ = changed_ = 0;
     dense_ = false;
+    activation_valid_ = false;
 }
 
 void Filter::recompute(std::span<const float> values) noexcept {
@@ -75,6 +84,25 @@ void Filter::step(std::span<const float> frame) {
     // Finite-value validation belongs at the input boundary, outside the hot loop.
     std::copy(frame.begin(), frame.end(), u_.begin());
     std::copy(h_.begin(), h_.end(), u_.begin() + static_cast<std::ptrdiff_t>(w_.inputs));
+    update_affine(u_);
+    if (!activation_valid_) {
+        for (std::size_t i = 0; i < w_.hidden; ++i) {
+            activation_[i] = std::tanh(a_[i]);
+            if (!gate_.empty())
+                gate_[i] = 1.F / (1.F + std::exp(-(a_[i] + w_.gate_bias[i] - w_.bias[i])));
+        }
+        activation_valid_ = true;
+    }
+    for (std::size_t i = 0; i < w_.hidden; ++i) {
+        h_[i] = gate_.empty() ? (1.F - w_.leak) * h_[i] + w_.leak * activation_[i] :
+            gate_[i] * h_[i] + (w_.zeta * (1.F - gate_[i]) + w_.nu) * activation_[i];
+        if (w_.mean_pooling) sum_[i] += h_[i];
+    }
+}
+
+void Filter::update_affine(std::span<const float> joined) {
+    if (joined.size() != u_.size()) throw std::invalid_argument("Wrong affine input width");
+    if (joined.data() != u_.data()) std::copy(joined.begin(), joined.end(), u_.begin());
     ++frames_;
     changed_ = 0;
     if (mode_ == Mode::Dense) {
@@ -102,20 +130,27 @@ void Filter::step(std::span<const float> frame) {
             }
         }
     }
-    for (std::size_t i = 0; i < w_.hidden; ++i)
-        h_[i] = (1.F - w_.leak) * h_[i] + w_.leak * std::tanh(a_[i]);
+    // Reusing tanh(a) is exact only when the stored a did not change. Hidden
+    // state still evolves on every frame, including quiet frames.
+    if (dense_ || changed_) activation_valid_ = false;
 }
 
 std::span<const float> Filter::logits() noexcept {
+    const float* state = h_.data();
+    if (w_.mean_pooling) {
+        const float denominator = static_cast<float>(std::max(std::size_t{1}, frames_));
+        for (std::size_t i = 0; i < w_.hidden; ++i) pooled_[i] = sum_[i] / denominator;
+        state = pooled_.data();
+    }
 #ifdef LEARNEDFILTER_USE_BLAS
     std::copy(w_.readout_bias.begin(), w_.readout_bias.end(), logits_.begin());
     cblas_sgemv(CblasRowMajor, CblasNoTrans, static_cast<int>(w_.classes),
                 static_cast<int>(w_.hidden), 1.F, w_.readout.data(),
-                static_cast<int>(w_.hidden), h_.data(), 1, 1.F, logits_.data(), 1);
+                static_cast<int>(w_.hidden), state, 1, 1.F, logits_.data(), 1);
 #else
     for (std::size_t c = 0; c < w_.classes; ++c) {
         float value = w_.readout_bias[c];
-        for (std::size_t i = 0; i < w_.hidden; ++i) value += w_.readout[c * w_.hidden + i] * h_[i];
+        for (std::size_t i = 0; i < w_.hidden; ++i) value += w_.readout[c * w_.hidden + i] * state[i];
         logits_[c] = value;
     }
 #endif
@@ -124,6 +159,7 @@ std::span<const float> Filter::logits() noexcept {
 
 std::size_t Filter::state_bytes() const noexcept {
     return (h_.size() + q_.size() + a_.size() + u_.size() + delta_.size() + thresholds_.size()
-            + logits_.size()) * sizeof(float) + indices_.size() * sizeof(std::size_t);
+            + logits_.size() + activation_.size() + gate_.size() + sum_.size() + pooled_.size())
+        * sizeof(float) + indices_.size() * sizeof(std::size_t);
 }
 } // namespace learnedfilter
