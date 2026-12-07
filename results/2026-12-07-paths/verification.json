@@ -1,0 +1,25 @@
+{
+  "new_cpp_release_ctest": "passed",
+  "new_cpp_address_and_undefined_sanitizers": "passed; detect_leaks=0",
+  "new_cpp_sanitized_runner_fixture": {
+    "seed": 126,
+    "phase_trials": 1000,
+    "passed": true
+  },
+  "analysis_unit_tests": 3,
+  "legacy_python_tests": 72,
+  "legacy_native_ctest": "passed",
+  "independent_audit": "audit.json; 2,250,000 fixed-context probabilities match exactly",
+  "determinism_seed_47": {
+    "predictions.csv": true,
+    "learning.csv": true,
+    "events.csv": true,
+    "model_states_excluding_cpu_time": true
+  },
+  "main_study_model_example_updates": 3600000,
+  "main_study_cpu_seconds": 5.701149443000001,
+  "additional_checks_model_example_updates": 744000,
+  "additional_checks_cpu_seconds": 1.636966916,
+  "plot_visually_inspected": true,
+  "execution": "local CPU only; no remote experiment jobs"
+}

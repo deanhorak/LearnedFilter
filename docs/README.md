@@ -1,9 +1,15 @@
 # LearnedFilter documentation
 
-LearnedFilter explores a small learned speech recognizer whose internal weighted
-sums can be updated when values change, instead of being recomputed in full at
-every time step. These guides explain both the recognizer and that update rule.
-You do not need to have read the white paper.
+LearnedFilter now studies the formation and maintenance of useful predictive
+paths. Its earlier speech recognizer remains a working conventional baseline.
+You do not need to have read the white paper to follow either experiment.
+
+Start with [Learning which paths deserve to exist](path-learning.md) for the
+current mechanism: event relationships, outcome reinforcement, candidate
+recruitment, removal, budgets and prior art. The
+[completed structural experiment](../results/2026-12-07-paths/README.md) reports
+both the maintenance benefit and the failed overall efficiency criterion.
+The remaining guides below primarily document the speech baseline.
 
 ## Start here
 
@@ -24,7 +30,9 @@ when integrating the C++ library.
 
 | Document | Purpose |
 | --- | --- |
-| [Completed experiment report](../results/2026-12-06-local/README.md) | Measured results, limitations, models and per-clip predictions |
+| [Useful-path experiment report](../results/2026-12-07-paths/README.md) | Structural learning, memory and CPU costs, ablations and all synthetic predictions |
+| [Useful-path plan](../experiments/paths/PLAN.md) | Mechanism and decision rules recorded before development scores |
+| [Speech experiment report](../results/2026-12-06-local/README.md) | Measured results, limitations, models and per-clip predictions |
 | [Dataset preparation](data.md) | Original archive, checksum, audio conventions and split audit |
 | [Local campaign guide](local-campaign.md) | Commands for training, exporting, freezing and evaluating |
 | [Recognition analysis plan](../results/2026-12-06-local/RECOGNITION_PLAN.md) | Rules recorded before held-out scoring |
@@ -33,6 +41,6 @@ when integrating the C++ library.
 | [Roadmap](roadmap.md) | Completed work and open research questions |
 | [Sources](source.md) | White paper and implementation attribution |
 
-The published study is a completed, fixed experiment. The guides explain it;
-they do not change its frozen settings or add new measured results. Project code
+The published studies are completed, fixed experiments. The guides explain them;
+they do not change their frozen settings. Project code
 uses the [MIT license](../LICENSE), with [third-party notices](../THIRD_PARTY_NOTICES.md).

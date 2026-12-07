@@ -3,7 +3,8 @@
 [Documentation index](README.md) · Previous: [Introduction](introduction.md) ·
 Next: [Training and evaluation](training-and-evaluation.md)
 
-This guide starts with the ordinary recognizer and then derives incremental
+The current [structural-learning mechanism](path-learning.md) is documented
+separately. This guide starts with the ordinary speech recognizer and derives incremental
 execution. The equations describe the implementation in
 [filter.cpp](../native/src/filter.cpp); the independent NumPy version is in
 [model.py](../src/learnedfilter/model.py). The explanation uses exact arithmetic

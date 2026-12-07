@@ -2,7 +2,10 @@
 
 [Documentation index](README.md) · Next: [Algorithms](algorithms.md)
 
-LearnedFilter asks whether a small neural network can recognize spoken words
+This guide covers the conventional speech baseline. For the current structural
+learning experiment, start with [Learning which paths deserve to exist](path-learning.md).
+
+The speech baseline asks whether a small neural network can recognize spoken words
 while reusing calculations that have changed very little. The first experiment
 does two things: it trains a working recognizer, then checks how much of its
 internal updating can be omitted without materially reducing accuracy.

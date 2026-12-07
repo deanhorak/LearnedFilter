@@ -3,7 +3,11 @@
 [Documentation index](README.md) · [Algorithm walkthrough](algorithms.md) ·
 [Using the models](using-models.md)
 
-The inference path is C++20. Python is an offline research tool and independent
+This guide covers the speech baseline. The separate
+[path-learning guide](path-learning.md) documents the current structural learner,
+whose learning and prediction both run in C++20.
+
+The speech inference path is C++20. Python is an offline research tool and independent
 reference implementation. There is no Python dependency in the native executable.
 
 The published recognizer has 40 input features, a 128-unit FastGRNN recurrent

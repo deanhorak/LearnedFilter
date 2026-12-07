@@ -1,0 +1,102 @@
+[
+  {
+    "seed": 11,
+    "independent_probability_comparisons": 450000,
+    "maximum_absolute_error": 0.0,
+    "structural_replay": {
+      "adaptive": {
+        "events": 974,
+        "final_active": 64
+      },
+      "grow_only": {
+        "events": 64,
+        "final_active": 64
+      },
+      "support_only": {
+        "events": 64,
+        "final_active": 64
+      }
+    },
+    "passed": true
+  },
+  {
+    "seed": 23,
+    "independent_probability_comparisons": 450000,
+    "maximum_absolute_error": 0.0,
+    "structural_replay": {
+      "adaptive": {
+        "events": 976,
+        "final_active": 64
+      },
+      "grow_only": {
+        "events": 64,
+        "final_active": 64
+      },
+      "support_only": {
+        "events": 64,
+        "final_active": 64
+      }
+    },
+    "passed": true
+  },
+  {
+    "seed": 47,
+    "independent_probability_comparisons": 450000,
+    "maximum_absolute_error": 0.0,
+    "structural_replay": {
+      "adaptive": {
+        "events": 956,
+        "final_active": 62
+      },
+      "grow_only": {
+        "events": 64,
+        "final_active": 64
+      },
+      "support_only": {
+        "events": 64,
+        "final_active": 64
+      }
+    },
+    "passed": true
+  },
+  {
+    "seed": 71,
+    "independent_probability_comparisons": 450000,
+    "maximum_absolute_error": 0.0,
+    "structural_replay": {
+      "adaptive": {
+        "events": 937,
+        "final_active": 61
+      },
+      "grow_only": {
+        "events": 64,
+        "final_active": 64
+      },
+      "support_only": {
+        "events": 64,
+        "final_active": 64
+      }
+    },
+    "passed": true
+  },
+  {
+    "seed": 89,
+    "independent_probability_comparisons": 450000,
+    "maximum_absolute_error": 0.0,
+    "structural_replay": {
+      "adaptive": {
+        "events": 1020,
+        "final_active": 64
+      },
+      "grow_only": {
+        "events": 64,
+        "final_active": 64
+      },
+      "support_only": {
+        "events": 64,
+        "final_active": 64
+      }
+    },
+    "passed": true
+  }
+]

@@ -42,5 +42,12 @@ The owner clarified that the least-power principle is biological motivation,
 not a request to minimize this PC's electrical consumption. Friston's
 [free-energy formulation](https://discovery.ucl.ac.uk/id/eprint/10085950/3/Friston%20Free%20energy%20chapter.pdf)
 concerns a variational statistical objective; it is not interchangeable with
-watts measured at a power socket. The current supervised recurrent experiment
+watts measured at a power socket. The supervised recurrent speech experiment
 does not itself implement active inference or test the free-energy principle.
+
+The subsequent [useful-path experiment](path-learning.md) follows the owner's
+request to study formation, reinforcement and removal of predictive relationships.
+Its exact utility, admission and maintenance rules are project choices, not rules
+attributed to the white paper or to Friston. They are closely related to established
+variable-memory sequence models and structural adaptation; the guide cites the
+relevant primary literature. Algorithmic originality remains unestablished.

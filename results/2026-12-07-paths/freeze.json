@@ -1,0 +1,50 @@
+{
+  "frozen_at_utc": "2026-12-07T00:22:19.667883+00:00",
+  "reference": "fixed3",
+  "eligible_fixed": [
+    "fixed3",
+    "fixed4"
+  ],
+  "evaluation_seeds": [
+    47,
+    71,
+    89
+  ],
+  "validation_sha256": "d480a724a3f0b7fe95b51a6606d1b2f6c33cef2fb508b9e8cc102ddf72948cb9",
+  "plan_sha256": "d1aba7a9f3d07ffd75da2c654197ee85ff7c63a970b8536f4bf22c1ce4bbc956",
+  "source_sha256": {
+    "experiments/paths/PLAN.md": "d1aba7a9f3d07ffd75da2c654197ee85ff7c63a970b8536f4bf22c1ce4bbc956",
+    "experiments/paths/CMakeLists.txt": "2238d680d873083cbddd3118ffb35e9b071be69a875781897b463e0d3f7b415a",
+    "experiments/paths/experiment.cpp": "df41b9726cbf959f49c394651a2c6a00e09f2985e75caf5046cba878a55e8492",
+    "experiments/paths/analyze.py": "67630039abe5b1315576ad44c3f378856518193736eb8a9811c31358ba5d196b",
+    "experiments/paths/test_analysis.py": "446a7180057b3bb9e6521758dab5ed303ff1c8cc545ae7e8be35587a5cd2b68f",
+    "native/include/learnedfilter/paths.hpp": "10025a05d7e9aa78fe045bb6543a0f8785469c6d6456e12181f46cf9f2502e92",
+    "native/src/paths.cpp": "6791fcd5f70f35262aee2bf03495c168e0738df71e24521710b100ddc261d346",
+    "native/tests/test_paths.cpp": "8a44ba555d756a0eb7ca99533c12dcc5c0442a880111b6f8589df3371a8b6861"
+  },
+  "binary_path": "build/paths/learnedfilter_paths_experiment",
+  "binary_sha256": "a32310c3662caa7367fb3b14439882d4c296ec4292560bec79ebfa57b013aa3b",
+  "base_git_commit": "2ddf9dd42886fd4732f2fb1b961148f252aff33c",
+  "compiler": "c++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0",
+  "platform": "Linux-6.8.0-147-generic-x86_64-with-glibc2.39",
+  "cpu": "Intel(R) Xeon(R) CPU E5-2695 v2 @ 2.40GHz",
+  "analysis_numpy": "1.26.4",
+  "local_processing_only": true,
+  "parameters": {
+    "alphabet": 16,
+    "depth": 4,
+    "active_budget": 64,
+    "candidate_budget": 128,
+    "min_visits": 24,
+    "stale_trials": 4096,
+    "maintenance_period": 64,
+    "decay": 0.99,
+    "prior": 2.0,
+    "utility_rate": 0.05,
+    "rent": 0.02,
+    "phase_trials": 30000,
+    "bootstrap_block": 500,
+    "bootstrap_draws": 10000,
+    "bootstrap_seed": 20261207
+  }
+}

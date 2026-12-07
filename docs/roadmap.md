@@ -1,5 +1,12 @@
 # Experiment status and next work
 
+The current focus is **formation and maintenance of useful predictive paths**.
+The [first structural experiment](../results/2026-12-07-paths/README.md) is complete:
+maintenance improves adaptation over growth without removal, but the primary
+accuracy/memory criterion fails and candidate search is expensive. The
+[mechanism guide](path-learning.md) explains the concrete C++ rules and prior art.
+Originality and overall efficiency remain unestablished.
+
 The first local 35-word speech experiment is complete. Its
 [report](../results/2026-12-06-local/README.md) establishes clean-speech recognition
 and accuracy preservation while omitting about 60% of coordinate updates.
@@ -17,21 +24,30 @@ Electrical optimization is an optional later study; power hooks remain in the co
 | Fitted-model numerical fidelity | Strict gate failed; discrepancy documented | FP32 sparse accumulation exceeds the original 1e-5 absolute tolerance; rebuilding every eight frames reduces drift but does not pass |
 | Measurement hooks | Implemented | Resident PCM, paced/fast replay, stage timing, activity sweeps, paired blocks and qualified local RAPL adapter |
 | Electrical efficiency | Deferred | No wall meter; no machine-power objective or energy-savings conclusion in this study |
-| Continuous adaptation | Deferred | Separate training is accepted for the first experiment; deployment-time plasticity needs its own stability and forgetting tests |
+| Symbolic online structural learning | Implemented and evaluated | Explicit suffix relationships, decayed outcome counts, prospective utility, bounded recruitment, removal and replacement; three fresh streams |
+| Maintenance benefit | Passed within the symbolic workload | Adaptive beats grow-only in both post-change late windows for every seed |
+| Overall structural efficiency | Failed | 77.65% smaller payload than selected fixed context model, but accuracy criterion fails in five of nine comparisons and measured CPU time increases |
+| Online speech adaptation | Deferred | The symbolic mechanism does not yet learn acoustic representations or adapt the working speech recognizer |
 
-The [recognition plan](../results/2026-12-06-local/RECOGNITION_PLAN.md) defines the
-current decision rules. The [local campaign guide](local-campaign.md) gives the
-commands. Preserve unsuccessful fits and total search costs alongside successful
+The [path experiment plan](../experiments/paths/PLAN.md) defines structural-study
+decision rules. The [recognition plan](../results/2026-12-06-local/RECOGNITION_PLAN.md)
+and [local campaign guide](local-campaign.md) document the speech experiment and
+its commands. Preserve unsuccessful fits and total search costs alongside successful
 models. Do not use held-out scores to choose the architecture or thresholds.
 
 ## Follow-on experiments
 
+- Reduce candidate-search work and churn, distinguish stored evidence from active
+  structure, and compare against strong variable-memory/context-tree baselines.
+  Preserve the failed first efficiency result; changed mechanisms need new frozen
+  choices and fresh streams. Test broader dependencies and representations before
+  transferring the mechanism to speech or action-dependent rewards.
 - Test noise augmentation and threshold-aware training using fresh validation
   decisions and a new held-out evaluation. Charge extra training costs and compare
   against the same dense weights. The published test set has already been inspected.
-- Study controlled online plasticity with an explicit learning signal, adaptation
-  schedule, stability criterion and retained-speaker evaluation. The river analogy
-  motivates this direction; the present supervised fit does not establish it.
+- Extend structural adaptation to a speech representation with an explicit learning
+  signal, adaptation schedule, stability criterion and retained-speaker evaluation.
+  The current symbolic test and conventional speech fit do not establish this.
 - Resolve any fitted-weight FP64 tolerance failures before making timing claims.
   Compare compensated or higher-precision accumulators and periodic rebuilds,
   preserving accepted values and accounting for their costs.

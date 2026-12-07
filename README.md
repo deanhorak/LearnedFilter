@@ -1,19 +1,52 @@
 # LearnedFilter
 
-C++ experiments in recurrent learned filters and incremental speech recognition,
+C++ experiments in learning useful predictive paths and incremental speech recognition,
 based on [A learned filter for a standard PC](https://drive.google.com/file/d/1b8DwH6WYjKXo9hqXewyhRhuuGL2ptPFm/view).
 
-The first experiment learns to recognize 35 spoken words from one-second audio.
-It tests whether cached weighted sums can be updated only when input or hidden
-coordinates change enough, while preserving recognition. Biological efficiency
-motivates the project; minimizing this PC's electrical consumption is not its goal.
-Separate supervised training is used first. Continuous adaptation is future work.
+The current experiment makes **formation and maintenance of useful paths** the
+learning problem. Experience reinforces outcome associations, recruits paths
+that improve later predictions, and removes paths whose benefit no longer
+justifies their complexity charge. The learner is C++20, using explicit event
+contexts and bounded candidate storage. It has no neural layers or backpropagation.
+Biological efficiency motivates the project; minimizing this PC's electrical
+consumption is not its goal.
 
-**New to this work?** Start with the [plain-language introduction](docs/introduction.md)
-and [documentation guide](docs/README.md). They explain how sound becomes a word,
-how the network learns, and how a cached weighted sum can be updated incrementally.
-The [algorithm walkthrough](docs/algorithms.md) includes a worked numerical example;
-the [model guide](docs/using-models.md) explains commands and output fields.
+**New to this work?** Start with the [path-learning guide](docs/path-learning.md)
+and [documentation index](docs/README.md). They explain the mechanism, its prior
+art, and what the experiments do and do not establish.
+
+**Useful-path experiment complete.** On fresh synthetic streams, maintenance
+improved late accuracy over a grow-only control by **5.80–7.18 percentage points
+after a rule change** and **0.82–2.88 points after restoration**. Peak learning-state
+payload was **77.65% smaller** than the validation-selected fixed-context model.
+However, the overall efficiency gate **failed**: accuracy preservation failed in
+five of nine phase/seed comparisons, and instrumented CPU time was **38.3–45.5×
+the reference's**. Candidate search is expensive. These results support further
+study of the mechanism; they establish neither overall efficiency nor originality.
+See the [complete report, predictions and event logs](results/2026-12-07-paths/README.md).
+
+Build and run the standalone structural learner locally, without BLAS or a GPU:
+
+```bash
+cmake -S experiments/paths -B build/paths -DCMAKE_BUILD_TYPE=Release
+cmake --build build/paths --parallel
+ctest --test-dir build/paths --output-on-failure
+build/paths/learnedfilter_paths_experiment --seed 11 --out runs/paths-demo
+```
+
+The [reproduction guide](docs/path-learning.md#build-and-reproduce-locally) includes
+validation, freezing, fresh-stream evaluation and analysis. This controlled
+symbolic experiment does not yet learn an acoustic representation or improve
+speech recognition. All experimental processing is local.
+
+## Working speech baseline
+
+The first experiment recognizes 35 spoken words from one-second audio and tests
+incremental updates to cached weighted sums. It is a conventional FastGRNN and
+incremental-inference baseline, not evidence for a new learning algorithm.
+Its [plain-language introduction](docs/introduction.md),
+[algorithm walkthrough](docs/algorithms.md) and [model guide](docs/using-models.md)
+remain available, along with the trained models and power-measurement hooks.
 
 **First local experiment complete.** Across three training seeds, the C++
 incremental recognizer achieved **89.39–90.24% accuracy** on 11,005 held-out clips
@@ -28,7 +61,7 @@ absolute tolerance. Recognition preservation does not establish exact numerical
 equivalence, faster execution or energy savings. All experimental processing ran
 on the local machine.
 
-## Build the C++ runtime
+## Build the speech runtime
 
 Requirements: a C++20 compiler, CMake 3.22+, and an LP64 BLAS library with CBLAS
 headers. Ubuntu packages are `build-essential`, `cmake`, and `libopenblas-dev`.

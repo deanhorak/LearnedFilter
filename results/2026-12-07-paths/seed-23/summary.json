@@ -1,0 +1,493 @@
+{
+  "seed": 23,
+  "models": {
+    "root": {
+      "bytes": 136,
+      "peak_bytes": 136,
+      "cpu_seconds": 0.007696819000000001,
+      "contexts": 1,
+      "counters": {
+        "trials": 0,
+        "proposals": 0,
+        "promotions": 0,
+        "utility_removals": 0,
+        "stale_removals": 0,
+        "replacements": 0,
+        "candidate_evictions": 0,
+        "lookups": 0,
+        "maintenance_visits": 0
+      },
+      "phases": [
+        {
+          "full": {
+            "accuracy_percent": 50.26666666666667,
+            "log_loss_nats": 0.6952111682386093
+          },
+          "first2000": {
+            "accuracy_percent": 51.1,
+            "log_loss_nats": 0.6957738534554341
+          },
+          "last5000": {
+            "accuracy_percent": 51.92,
+            "log_loss_nats": 0.6939578568149318
+          }
+        },
+        {
+          "full": {
+            "accuracy_percent": 49.836666666666666,
+            "log_loss_nats": 0.6956888073111485
+          },
+          "first2000": {
+            "accuracy_percent": 50.849999999999994,
+            "log_loss_nats": 0.6957214730948178
+          },
+          "last5000": {
+            "accuracy_percent": 49.32,
+            "log_loss_nats": 0.6957303702168512
+          }
+        },
+        {
+          "full": {
+            "accuracy_percent": 49.843333333333334,
+            "log_loss_nats": 0.6957544007898803
+          },
+          "first2000": {
+            "accuracy_percent": 51.449999999999996,
+            "log_loss_nats": 0.6950477819312539
+          },
+          "last5000": {
+            "accuracy_percent": 50.06,
+            "log_loss_nats": 0.6960513596765843
+          }
+        }
+      ]
+    },
+    "fixed1": {
+      "bytes": 392,
+      "peak_bytes": 392,
+      "cpu_seconds": 0.008308061000000002,
+      "contexts": 17,
+      "counters": {
+        "trials": 0,
+        "proposals": 0,
+        "promotions": 0,
+        "utility_removals": 0,
+        "stale_removals": 0,
+        "replacements": 0,
+        "candidate_evictions": 0,
+        "lookups": 0,
+        "maintenance_visits": 0
+      },
+      "phases": [
+        {
+          "full": {
+            "accuracy_percent": 85.56666666666666,
+            "log_loss_nats": 0.27978413279147757
+          },
+          "first2000": {
+            "accuracy_percent": 85.45,
+            "log_loss_nats": 0.31023206706864404
+          },
+          "last5000": {
+            "accuracy_percent": 86.14,
+            "log_loss_nats": 0.2670640540604526
+          }
+        },
+        {
+          "full": {
+            "accuracy_percent": 85.36,
+            "log_loss_nats": 0.2824517639704106
+          },
+          "first2000": {
+            "accuracy_percent": 86.45,
+            "log_loss_nats": 0.3109288624339119
+          },
+          "last5000": {
+            "accuracy_percent": 85.34,
+            "log_loss_nats": 0.27428754535902705
+          }
+        },
+        {
+          "full": {
+            "accuracy_percent": 85.18333333333334,
+            "log_loss_nats": 0.2819022098195851
+          },
+          "first2000": {
+            "accuracy_percent": 84.3,
+            "log_loss_nats": 0.3479032264614078
+          },
+          "last5000": {
+            "accuracy_percent": 85.72,
+            "log_loss_nats": 0.2688274670479854
+          }
+        }
+      ]
+    },
+    "fixed2": {
+      "bytes": 4488,
+      "peak_bytes": 4488,
+      "cpu_seconds": 0.008235018,
+      "contexts": 273,
+      "counters": {
+        "trials": 0,
+        "proposals": 0,
+        "promotions": 0,
+        "utility_removals": 0,
+        "stale_removals": 0,
+        "replacements": 0,
+        "candidate_evictions": 0,
+        "lookups": 0,
+        "maintenance_visits": 0
+      },
+      "phases": [
+        {
+          "full": {
+            "accuracy_percent": 90.95,
+            "log_loss_nats": 0.2240971419875397
+          },
+          "first2000": {
+            "accuracy_percent": 90.05,
+            "log_loss_nats": 0.2742529620271066
+          },
+          "last5000": {
+            "accuracy_percent": 91.42,
+            "log_loss_nats": 0.2028392094051193
+          }
+        },
+        {
+          "full": {
+            "accuracy_percent": 85.91666666666666,
+            "log_loss_nats": 0.29718296794966786
+          },
+          "first2000": {
+            "accuracy_percent": 79.35,
+            "log_loss_nats": 0.4863239990513637
+          },
+          "last5000": {
+            "accuracy_percent": 91.3,
+            "log_loss_nats": 0.2390846313558487
+          }
+        },
+        {
+          "full": {
+            "accuracy_percent": 87.18666666666667,
+            "log_loss_nats": 0.26837844923910953
+          },
+          "first2000": {
+            "accuracy_percent": 78.14999999999999,
+            "log_loss_nats": 0.3603588512272625
+          },
+          "last5000": {
+            "accuracy_percent": 91.34,
+            "log_loss_nats": 0.2271357131231868
+          }
+        }
+      ]
+    },
+    "fixed3": {
+      "bytes": 70024,
+      "peak_bytes": 70024,
+      "cpu_seconds": 0.009323164000000002,
+      "contexts": 4369,
+      "counters": {
+        "trials": 0,
+        "proposals": 0,
+        "promotions": 0,
+        "utility_removals": 0,
+        "stale_removals": 0,
+        "replacements": 0,
+        "candidate_evictions": 0,
+        "lookups": 0,
+        "maintenance_visits": 0
+      },
+      "phases": [
+        {
+          "full": {
+            "accuracy_percent": 93.90333333333334,
+            "log_loss_nats": 0.20848162372042886
+          },
+          "first2000": {
+            "accuracy_percent": 92.45,
+            "log_loss_nats": 0.24907636315589668
+          },
+          "last5000": {
+            "accuracy_percent": 94.19999999999999,
+            "log_loss_nats": 0.19693964840909978
+          }
+        },
+        {
+          "full": {
+            "accuracy_percent": 85.22333333333333,
+            "log_loss_nats": 0.33997986701030575
+          },
+          "first2000": {
+            "accuracy_percent": 82.8,
+            "log_loss_nats": 0.572352922183368
+          },
+          "last5000": {
+            "accuracy_percent": 88.88000000000001,
+            "log_loss_nats": 0.2698428081358804
+          }
+        },
+        {
+          "full": {
+            "accuracy_percent": 91.02666666666667,
+            "log_loss_nats": 0.24993996899443652
+          },
+          "first2000": {
+            "accuracy_percent": 86.45,
+            "log_loss_nats": 0.30022429596115296
+          },
+          "last5000": {
+            "accuracy_percent": 93.7,
+            "log_loss_nats": 0.22206408201487807
+          }
+        }
+      ]
+    },
+    "fixed4": {
+      "bytes": 1118600,
+      "peak_bytes": 1118600,
+      "cpu_seconds": 0.010335632000000004,
+      "contexts": 69905,
+      "counters": {
+        "trials": 0,
+        "proposals": 0,
+        "promotions": 0,
+        "utility_removals": 0,
+        "stale_removals": 0,
+        "replacements": 0,
+        "candidate_evictions": 0,
+        "lookups": 0,
+        "maintenance_visits": 0
+      },
+      "phases": [
+        {
+          "full": {
+            "accuracy_percent": 93.74333333333334,
+            "log_loss_nats": 0.2136275771677661
+          },
+          "first2000": {
+            "accuracy_percent": 92.5,
+            "log_loss_nats": 0.24863015615938286
+          },
+          "last5000": {
+            "accuracy_percent": 94.06,
+            "log_loss_nats": 0.2063592605196358
+          }
+        },
+        {
+          "full": {
+            "accuracy_percent": 85.39333333333333,
+            "log_loss_nats": 0.3583391254224087
+          },
+          "first2000": {
+            "accuracy_percent": 82.5,
+            "log_loss_nats": 0.5887745557567289
+          },
+          "last5000": {
+            "accuracy_percent": 88.14,
+            "log_loss_nats": 0.28828828969656717
+          }
+        },
+        {
+          "full": {
+            "accuracy_percent": 90.28,
+            "log_loss_nats": 0.2646675451285996
+          },
+          "first2000": {
+            "accuracy_percent": 87.5,
+            "log_loss_nats": 0.31545578100829946
+          },
+          "last5000": {
+            "accuracy_percent": 92.42,
+            "log_loss_nats": 0.23322856345147525
+          }
+        }
+      ]
+    },
+    "adaptive": {
+      "bytes": 15648,
+      "peak_bytes": 15648,
+      "cpu_seconds": 0.361888472,
+      "contexts": 64,
+      "counters": {
+        "trials": 90000,
+        "proposals": 89547,
+        "promotions": 520,
+        "utility_removals": 313,
+        "stale_removals": 13,
+        "replacements": 130,
+        "candidate_evictions": 88834,
+        "lookups": 1584854,
+        "maintenance_visits": 16875739
+      },
+      "phases": [
+        {
+          "full": {
+            "accuracy_percent": 90.72333333333333,
+            "log_loss_nats": 0.21787109345764402
+          },
+          "first2000": {
+            "accuracy_percent": 77.9,
+            "log_loss_nats": 0.38139114466401686
+          },
+          "last5000": {
+            "accuracy_percent": 93.42,
+            "log_loss_nats": 0.18422911075999196
+          }
+        },
+        {
+          "full": {
+            "accuracy_percent": 90.54666666666667,
+            "log_loss_nats": 0.22498009034372304
+          },
+          "first2000": {
+            "accuracy_percent": 83.89999999999999,
+            "log_loss_nats": 0.3531920550498401
+          },
+          "last5000": {
+            "accuracy_percent": 92.46,
+            "log_loss_nats": 0.20065187332627304
+          }
+        },
+        {
+          "full": {
+            "accuracy_percent": 90.28666666666668,
+            "log_loss_nats": 0.22269775130857458
+          },
+          "first2000": {
+            "accuracy_percent": 82.19999999999999,
+            "log_loss_nats": 0.3597578016642459
+          },
+          "last5000": {
+            "accuracy_percent": 92.75999999999999,
+            "log_loss_nats": 0.18546753519948994
+          }
+        }
+      ]
+    },
+    "grow_only": {
+      "bytes": 15648,
+      "peak_bytes": 15648,
+      "cpu_seconds": 0.35045018000000006,
+      "contexts": 64,
+      "counters": {
+        "trials": 90000,
+        "proposals": 89727,
+        "promotions": 64,
+        "utility_removals": 0,
+        "stale_removals": 0,
+        "replacements": 0,
+        "candidate_evictions": 89535,
+        "lookups": 1586607,
+        "maintenance_visits": 16923663
+      },
+      "phases": [
+        {
+          "full": {
+            "accuracy_percent": 89.34666666666666,
+            "log_loss_nats": 0.2332662777509407
+          },
+          "first2000": {
+            "accuracy_percent": 78.25,
+            "log_loss_nats": 0.3805181834640722
+          },
+          "last5000": {
+            "accuracy_percent": 91.02,
+            "log_loss_nats": 0.21030412637509094
+          }
+        },
+        {
+          "full": {
+            "accuracy_percent": 85.56333333333333,
+            "log_loss_nats": 0.2839444505387232
+          },
+          "first2000": {
+            "accuracy_percent": 84.35000000000001,
+            "log_loss_nats": 0.3423188217811262
+          },
+          "last5000": {
+            "accuracy_percent": 87.24,
+            "log_loss_nats": 0.26223596515612607
+          }
+        },
+        {
+          "full": {
+            "accuracy_percent": 89.45666666666666,
+            "log_loss_nats": 0.23219483833487242
+          },
+          "first2000": {
+            "accuracy_percent": 86.5,
+            "log_loss_nats": 0.3012745139176481
+          },
+          "last5000": {
+            "accuracy_percent": 91.16,
+            "log_loss_nats": 0.21360941364250893
+          }
+        }
+      ]
+    },
+    "support_only": {
+      "bytes": 15648,
+      "peak_bytes": 15648,
+      "cpu_seconds": 0.3580587660000001,
+      "contexts": 64,
+      "counters": {
+        "trials": 90000,
+        "proposals": 89734,
+        "promotions": 64,
+        "utility_removals": 0,
+        "stale_removals": 0,
+        "replacements": 0,
+        "candidate_evictions": 89542,
+        "lookups": 1586730,
+        "maintenance_visits": 16979307
+      },
+      "phases": [
+        {
+          "full": {
+            "accuracy_percent": 88.51666666666667,
+            "log_loss_nats": 0.2414310840444138
+          },
+          "first2000": {
+            "accuracy_percent": 77.7,
+            "log_loss_nats": 0.38372199012015656
+          },
+          "last5000": {
+            "accuracy_percent": 90.0,
+            "log_loss_nats": 0.22117823611592202
+          }
+        },
+        {
+          "full": {
+            "accuracy_percent": 86.23666666666666,
+            "log_loss_nats": 0.2760639445474243
+          },
+          "first2000": {
+            "accuracy_percent": 85.55,
+            "log_loss_nats": 0.32603661438551873
+          },
+          "last5000": {
+            "accuracy_percent": 87.36,
+            "log_loss_nats": 0.26020053187719
+          }
+        },
+        {
+          "full": {
+            "accuracy_percent": 88.51333333333334,
+            "log_loss_nats": 0.2420012589679937
+          },
+          "first2000": {
+            "accuracy_percent": 86.1,
+            "log_loss_nats": 0.3156892375441331
+          },
+          "last5000": {
+            "accuracy_percent": 89.86,
+            "log_loss_nats": 0.22311273248464972
+          }
+        }
+      ]
+    }
+  }
+}
