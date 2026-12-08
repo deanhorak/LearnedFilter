@@ -3,15 +3,23 @@
 C++ experiments in learning useful predictive paths and incremental speech recognition,
 based on [A learned filter for a standard PC](https://drive.google.com/file/d/1b8DwH6WYjKXo9hqXewyhRhuuGL2ptPFm/view).
 
-The current experiment makes **formation and maintenance of useful paths** the
-learning problem. Experience reinforces outcome associations, recruits paths
+The research goal is **a new learning mechanism that achieves high accuracy with
+less computation than strong existing algorithms on ordinary computers**.
+Biological computation supplies hypotheses; familiar algorithms and optimized
+reimplementations serve as controls. The [research direction](docs/research-direction.md)
+records the owner's clarification, the prior-art audit and the narrower question
+now under investigation. No breakthrough has been demonstrated.
+
+The completed structural experiments study **formation and maintenance of useful
+paths**. Experience reinforces outcome associations, recruits paths
 that improve later predictions, and removes paths whose benefit no longer
 justifies their complexity charge. The learner is C++20, using explicit event
 contexts and bounded candidate storage. It has no neural layers or backpropagation.
 Biological efficiency motivates the project; minimizing this PC's electrical
 consumption is not its goal.
 
-**New to this work?** Start with the [current path-learning guide](docs/path-learning-v2.md)
+**New to this work?** Start with the [research direction](docs/research-direction.md),
+[implemented path-learning guide](docs/path-learning-v2.md)
 and [documentation index](docs/README.md). They explain the mechanism, its prior
 art, and what the experiments do and do not establish.
 

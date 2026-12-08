@@ -1,6 +1,14 @@
 # Experiment status and next work
 
-The current focus is **formation and maintenance of useful predictive paths**.
+The research objective is **a new high-accuracy learned filter that outperforms
+strong existing algorithms in computational cost on ordinary computers**.
+The [research direction and prior-art audit](research-direction.md) supersedes
+the earlier suggestion to adopt a context mixture as the research destination.
+Known algorithms remain controls. The immediate research milestone is a specific,
+distinguishable learning rule with a falsifiable advantage, not another implementation
+of familiar sparse relationships or conditional computation.
+
+The completed structural work studies formation and maintenance of useful paths.
 The [second structural experiment](../results/2026-12-08-paths2/README.md) is complete:
 indexed queues preserve decisions and cut CPU by 64–69%; bounded recruitment,
 directed growth and dormant retention have been tested against fixed-context and

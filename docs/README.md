@@ -1,11 +1,14 @@
 # LearnedFilter documentation
 
-LearnedFilter now studies the formation and maintenance of useful predictive
-paths. Its earlier speech recognizer remains a working conventional baseline.
+LearnedFilter seeks a new learning mechanism with a demonstrated accuracy and
+computation advantage on ordinary computers. Start with the
+[research direction and prior-art audit](research-direction.md) for the clarified
+goal. Its useful-path studies and earlier speech recognizer remain experimental
+evidence and controls; neither establishes a breakthrough.
 You do not need to have read the white paper to follow either experiment.
 
-Start with [Useful paths with bounded work and retained evidence](path-learning-v2.md)
-for the current mechanism: indexed maintenance, directed recruitment, dormant
+Read [Useful paths with bounded work and retained evidence](path-learning-v2.md)
+for the implemented mechanism: indexed maintenance, directed recruitment, dormant
 relationships and a stronger context-mixture comparison. The
 [second structural experiment](../results/2026-12-08-paths2/README.md) reports an
 exact-prediction implementation speedup, a limited retention benefit and the
