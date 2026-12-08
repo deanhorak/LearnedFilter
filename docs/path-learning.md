@@ -1,5 +1,9 @@
 # Learning which paths deserve to exist
 
+This guide documents version 1 and its unchanged experiment. The
+[version-2 guide](path-learning-v2.md) covers indexed maintenance, bounded and
+directed recruitment, dormant evidence and the subsequent completed experiment.
+
 LearnedFilter now includes an experiment in **forming, strengthening and removing
 predictive relationships**. Its C++ learner stores a small set of useful event
 sequences. It predicts an outcome, observes what happened, and changes both its

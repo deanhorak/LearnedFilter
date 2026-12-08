@@ -1,0 +1,107 @@
+[
+  {
+    "seed": 101,
+    "workload": "switch",
+    "probabilities_checked": 90000,
+    "max_absolute_error": 0.0,
+    "structure_accounting_pass": true
+  },
+  {
+    "seed": 101,
+    "workload": "gaps",
+    "probabilities_checked": 90000,
+    "max_absolute_error": 0.0,
+    "structure_accounting_pass": true
+  },
+  {
+    "seed": 101,
+    "workload": "noise",
+    "probabilities_checked": 90000,
+    "max_absolute_error": 0.0,
+    "structure_accounting_pass": true
+  },
+  {
+    "seed": 211,
+    "workload": "switch",
+    "probabilities_checked": 90000,
+    "max_absolute_error": 0.0,
+    "structure_accounting_pass": true
+  },
+  {
+    "seed": 211,
+    "workload": "gaps",
+    "probabilities_checked": 90000,
+    "max_absolute_error": 0.0,
+    "structure_accounting_pass": true
+  },
+  {
+    "seed": 211,
+    "workload": "noise",
+    "probabilities_checked": 90000,
+    "max_absolute_error": 0.0,
+    "structure_accounting_pass": true
+  },
+  {
+    "seed": 307,
+    "workload": "switch",
+    "probabilities_checked": 90000,
+    "max_absolute_error": 0.0,
+    "structure_accounting_pass": true
+  },
+  {
+    "seed": 307,
+    "workload": "gaps",
+    "probabilities_checked": 90000,
+    "max_absolute_error": 0.0,
+    "structure_accounting_pass": true
+  },
+  {
+    "seed": 307,
+    "workload": "noise",
+    "probabilities_checked": 90000,
+    "max_absolute_error": 0.0,
+    "structure_accounting_pass": true
+  },
+  {
+    "seed": 401,
+    "workload": "switch",
+    "probabilities_checked": 90000,
+    "max_absolute_error": 0.0,
+    "structure_accounting_pass": true
+  },
+  {
+    "seed": 401,
+    "workload": "gaps",
+    "probabilities_checked": 90000,
+    "max_absolute_error": 0.0,
+    "structure_accounting_pass": true
+  },
+  {
+    "seed": 401,
+    "workload": "noise",
+    "probabilities_checked": 90000,
+    "max_absolute_error": 0.0,
+    "structure_accounting_pass": true
+  },
+  {
+    "seed": 503,
+    "workload": "switch",
+    "probabilities_checked": 90000,
+    "max_absolute_error": 0.0,
+    "structure_accounting_pass": true
+  },
+  {
+    "seed": 503,
+    "workload": "gaps",
+    "probabilities_checked": 90000,
+    "max_absolute_error": 0.0,
+    "structure_accounting_pass": true
+  },
+  {
+    "seed": 503,
+    "workload": "noise",
+    "probabilities_checked": 90000,
+    "max_absolute_error": 0.0,
+    "structure_accounting_pass": true
+  }
+]

@@ -1,0 +1,2630 @@
+[
+  {
+    "seed": 211,
+    "workload": "switch",
+    "models": {
+      "fixed1": {
+        "bytes": 392,
+        "peak_bytes": 392,
+        "active": 0,
+        "candidate": 0,
+        "dormant": 0,
+        "loop_cpu": [
+          0.0044319830000000004,
+          0.004447662000000019,
+          0.004429500999999725
+        ],
+        "construction_cpu": [
+          3.473000000003834e-06,
+          2.5809999999459876e-06,
+          2.7430000000272514e-06
+        ],
+        "frozen_prediction_cpu": [
+          0.002389331999999994,
+          0.002209305999999911,
+          0.0022121599999995745
+        ],
+        "counters": {
+          "proposals": 0,
+          "promotions": 0,
+          "utility_removals": 0,
+          "stale_removals": 0,
+          "replacements": 0,
+          "candidate_evictions": 0,
+          "lookups": 0,
+          "maintenance_visits": 0,
+          "heap_comparisons": 0,
+          "heap_repairs": 0,
+          "opportunities": 0,
+          "gated": 0,
+          "retirements": 0,
+          "reactivations": 0,
+          "forgotten": 0,
+          "dormant_scores": 0
+        },
+        "median_cpu": 0.0044319830000000004,
+        "median_frozen_prediction_cpu": 0.0022121599999995745,
+        "full_stream_log_loss": 0.2806193370901714,
+        "phases": [
+          {
+            "full": {
+              "accuracy": 85.10333333333332,
+              "log_loss": 0.2798052190838373
+            },
+            "first2000": {
+              "accuracy": 85.2,
+              "log_loss": 0.2908057408935505
+            },
+            "last5000": {
+              "accuracy": 84.76,
+              "log_loss": 0.288314215900048
+            }
+          },
+          {
+            "full": {
+              "accuracy": 85.06666666666666,
+              "log_loss": 0.281330872035242
+            },
+            "first2000": {
+              "accuracy": 83.89999999999999,
+              "log_loss": 0.34962271036930737
+            },
+            "last5000": {
+              "accuracy": 86.04,
+              "log_loss": 0.2786205688139523
+            }
+          },
+          {
+            "full": {
+              "accuracy": 85.09,
+              "log_loss": 0.2807219201514348
+            },
+            "first2000": {
+              "accuracy": 83.3,
+              "log_loss": 0.35225175527135416
+            },
+            "last5000": {
+              "accuracy": 85.64,
+              "log_loss": 0.26837343347887127
+            }
+          }
+        ]
+      },
+      "fixed2": {
+        "bytes": 4488,
+        "peak_bytes": 4488,
+        "active": 0,
+        "candidate": 0,
+        "dormant": 0,
+        "loop_cpu": [
+          0.005588663000000049,
+          0.006069161000000101,
+          0.005699781000000126
+        ],
+        "construction_cpu": [
+          3.25599999995152e-06,
+          3.0899999998723615e-06,
+          3.3960000000998747e-06
+        ],
+        "frozen_prediction_cpu": [
+          0.0028177310000000455,
+          0.0037768950000001134,
+          0.003990213999999881
+        ],
+        "counters": {
+          "proposals": 0,
+          "promotions": 0,
+          "utility_removals": 0,
+          "stale_removals": 0,
+          "replacements": 0,
+          "candidate_evictions": 0,
+          "lookups": 0,
+          "maintenance_visits": 0,
+          "heap_comparisons": 0,
+          "heap_repairs": 0,
+          "opportunities": 0,
+          "gated": 0,
+          "retirements": 0,
+          "reactivations": 0,
+          "forgotten": 0,
+          "dormant_scores": 0
+        },
+        "median_cpu": 0.005699781000000126,
+        "median_frozen_prediction_cpu": 0.0037768950000001134,
+        "full_stream_log_loss": 0.2621355040274541,
+        "phases": [
+          {
+            "full": {
+              "accuracy": 90.93,
+              "log_loss": 0.2224995062153397
+            },
+            "first2000": {
+              "accuracy": 90.35,
+              "log_loss": 0.24716763873998443
+            },
+            "last5000": {
+              "accuracy": 90.5,
+              "log_loss": 0.22377351070885876
+            }
+          },
+          {
+            "full": {
+              "accuracy": 86.15333333333334,
+              "log_loss": 0.2959458140825473
+            },
+            "first2000": {
+              "accuracy": 78.5,
+              "log_loss": 0.5289458260057172
+            },
+            "last5000": {
+              "accuracy": 91.24,
+              "log_loss": 0.23801380788834722
+            }
+          },
+          {
+            "full": {
+              "accuracy": 86.96000000000001,
+              "log_loss": 0.2679611917844753
+            },
+            "first2000": {
+              "accuracy": 78.10000000000001,
+              "log_loss": 0.36142984657013005
+            },
+            "last5000": {
+              "accuracy": 91.32000000000001,
+              "log_loss": 0.22297891407249162
+            }
+          }
+        ]
+      },
+      "fixed3": {
+        "bytes": 70024,
+        "peak_bytes": 70024,
+        "active": 0,
+        "candidate": 0,
+        "dormant": 0,
+        "loop_cpu": [
+          0.007487675000000003,
+          0.006752225999999917,
+          0.007621188999999973
+        ],
+        "construction_cpu": [
+          4.029300000000027e-05,
+          8.424999999867566e-06,
+          6.742000000059534e-06
+        ],
+        "frozen_prediction_cpu": [
+          0.003826881000000004,
+          0.003390934999999873,
+          0.0034637010000002633
+        ],
+        "counters": {
+          "proposals": 0,
+          "promotions": 0,
+          "utility_removals": 0,
+          "stale_removals": 0,
+          "replacements": 0,
+          "candidate_evictions": 0,
+          "lookups": 0,
+          "maintenance_visits": 0,
+          "heap_comparisons": 0,
+          "heap_repairs": 0,
+          "opportunities": 0,
+          "gated": 0,
+          "retirements": 0,
+          "reactivations": 0,
+          "forgotten": 0,
+          "dormant_scores": 0
+        },
+        "median_cpu": 0.007487675000000003,
+        "median_frozen_prediction_cpu": 0.0034637010000002633,
+        "full_stream_log_loss": 0.26790337853467444,
+        "phases": [
+          {
+            "full": {
+              "accuracy": 93.92,
+              "log_loss": 0.2092638272599062
+            },
+            "first2000": {
+              "accuracy": 93.30000000000001,
+              "log_loss": 0.22157872261202896
+            },
+            "last5000": {
+              "accuracy": 93.54,
+              "log_loss": 0.22257793256278566
+            }
+          },
+          {
+            "full": {
+              "accuracy": 84.91,
+              "log_loss": 0.3426070665539425
+            },
+            "first2000": {
+              "accuracy": 81.05,
+              "log_loss": 0.6256030652767867
+            },
+            "last5000": {
+              "accuracy": 89.28,
+              "log_loss": 0.27369109555181714
+            }
+          },
+          {
+            "full": {
+              "accuracy": 91.00666666666667,
+              "log_loss": 0.2518392417901747
+            },
+            "first2000": {
+              "accuracy": 85.45,
+              "log_loss": 0.29922380122920594
+            },
+            "last5000": {
+              "accuracy": 93.46,
+              "log_loss": 0.22633965418234175
+            }
+          }
+        ]
+      },
+      "fixed4": {
+        "bytes": 1118600,
+        "peak_bytes": 1118600,
+        "active": 0,
+        "candidate": 0,
+        "dormant": 0,
+        "loop_cpu": [
+          0.008749425,
+          0.008664170999999943,
+          0.007753040000000322
+        ],
+        "construction_cpu": [
+          0.0006578619999999995,
+          0.00013503399999992283,
+          0.00013407699999978817
+        ],
+        "frozen_prediction_cpu": [
+          0.005033988999999999,
+          0.004624643999999956,
+          0.004327018000000127
+        ],
+        "counters": {
+          "proposals": 0,
+          "promotions": 0,
+          "utility_removals": 0,
+          "stale_removals": 0,
+          "replacements": 0,
+          "candidate_evictions": 0,
+          "lookups": 0,
+          "maintenance_visits": 0,
+          "heap_comparisons": 0,
+          "heap_repairs": 0,
+          "opportunities": 0,
+          "gated": 0,
+          "retirements": 0,
+          "reactivations": 0,
+          "forgotten": 0,
+          "dormant_scores": 0
+        },
+        "median_cpu": 0.008664170999999943,
+        "median_frozen_prediction_cpu": 0.004624643999999956,
+        "full_stream_log_loss": 0.2805918991941939,
+        "phases": [
+          {
+            "full": {
+              "accuracy": 93.78999999999999,
+              "log_loss": 0.2148220614760028
+            },
+            "first2000": {
+              "accuracy": 93.30000000000001,
+              "log_loss": 0.22178642864325174
+            },
+            "last5000": {
+              "accuracy": 93.44,
+              "log_loss": 0.23323941263757278
+            }
+          },
+          {
+            "full": {
+              "accuracy": 84.96000000000001,
+              "log_loss": 0.3618740281203336
+            },
+            "first2000": {
+              "accuracy": 80.7,
+              "log_loss": 0.6485007789333708
+            },
+            "last5000": {
+              "accuracy": 88.3,
+              "log_loss": 0.29232392843223814
+            }
+          },
+          {
+            "full": {
+              "accuracy": 90.22333333333333,
+              "log_loss": 0.26507960798624536
+            },
+            "first2000": {
+              "accuracy": 86.3,
+              "log_loss": 0.31027019745432244
+            },
+            "last5000": {
+              "accuracy": 91.88,
+              "log_loss": 0.24142301845206016
+            }
+          }
+        ]
+      },
+      "mixture": {
+        "bytes": 1677832,
+        "peak_bytes": 1677832,
+        "active": 0,
+        "candidate": 0,
+        "dormant": 0,
+        "loop_cpu": [
+          0.015321037000000003,
+          0.013478780000000024,
+          0.015828069999999972
+        ],
+        "construction_cpu": [
+          0.000969405999999999,
+          0.0009700280000000117,
+          0.0002036059999999118
+        ],
+        "frozen_prediction_cpu": [
+          0.006575260000000006,
+          0.005970446999999934,
+          0.006252946000000037
+        ],
+        "counters": {
+          "proposals": 0,
+          "promotions": 0,
+          "utility_removals": 0,
+          "stale_removals": 0,
+          "replacements": 0,
+          "candidate_evictions": 0,
+          "lookups": 0,
+          "maintenance_visits": 0,
+          "heap_comparisons": 0,
+          "heap_repairs": 0,
+          "opportunities": 0,
+          "gated": 0,
+          "retirements": 0,
+          "reactivations": 0,
+          "forgotten": 0,
+          "dormant_scores": 0
+        },
+        "median_cpu": 0.015321037000000003,
+        "median_frozen_prediction_cpu": 0.006252946000000037,
+        "full_stream_log_loss": 0.20181695145548462,
+        "phases": [
+          {
+            "full": {
+              "accuracy": 93.82333333333334,
+              "log_loss": 0.18120072340992813
+            },
+            "first2000": {
+              "accuracy": 93.4,
+              "log_loss": 0.21644711169751554
+            },
+            "last5000": {
+              "accuracy": 93.36,
+              "log_loss": 0.18824571706948204
+            }
+          },
+          {
+            "full": {
+              "accuracy": 91.34,
+              "log_loss": 0.21717772324841836
+            },
+            "first2000": {
+              "accuracy": 85.9,
+              "log_loss": 0.33987390032400555
+            },
+            "last5000": {
+              "accuracy": 94.26,
+              "log_loss": 0.18969392914056585
+            }
+          },
+          {
+            "full": {
+              "accuracy": 92.13333333333334,
+              "log_loss": 0.20707240770810736
+            },
+            "first2000": {
+              "accuracy": 85.1,
+              "log_loss": 0.30035701500265044
+            },
+            "last5000": {
+              "accuracy": 93.88,
+              "log_loss": 0.1819158898121192
+            }
+          }
+        ]
+      },
+      "legacy": {
+        "bytes": 15576,
+        "peak_bytes": 15648,
+        "active": 63,
+        "candidate": 128,
+        "dormant": 0,
+        "loop_cpu": [
+          0.3804765560000001,
+          0.36376193499999987,
+          0.3514644200000001
+        ],
+        "construction_cpu": [
+          4.7360000000051805e-06,
+          4.482999999888548e-06,
+          3.7860000001721517e-06
+        ],
+        "frozen_prediction_cpu": [
+          0.014541634999999942,
+          0.014512666000000118,
+          0.014002671000000078
+        ],
+        "counters": {
+          "proposals": 89626,
+          "promotions": 502,
+          "utility_removals": 235,
+          "stale_removals": 10,
+          "replacements": 194,
+          "candidate_evictions": 88916,
+          "lookups": 1584777,
+          "maintenance_visits": 17091512,
+          "heap_comparisons": 0,
+          "heap_repairs": 0,
+          "opportunities": 0,
+          "gated": 0,
+          "retirements": 0,
+          "reactivations": 0,
+          "forgotten": 0,
+          "dormant_scores": 0
+        },
+        "median_cpu": 0.36376193499999987,
+        "median_frozen_prediction_cpu": 0.014512666000000118,
+        "full_stream_log_loss": 0.22012268049300748,
+        "phases": [
+          {
+            "full": {
+              "accuracy": 90.47666666666667,
+              "log_loss": 0.22272185946063816
+            },
+            "first2000": {
+              "accuracy": 78.45,
+              "log_loss": 0.3585853169334066
+            },
+            "last5000": {
+              "accuracy": 92.10000000000001,
+              "log_loss": 0.2061119236578971
+            }
+          },
+          {
+            "full": {
+              "accuracy": 90.77333333333333,
+              "log_loss": 0.2201833799969191
+            },
+            "first2000": {
+              "accuracy": 82.69999999999999,
+              "log_loss": 0.35281219926615653
+            },
+            "last5000": {
+              "accuracy": 92.92,
+              "log_loss": 0.19771233043428793
+            }
+          },
+          {
+            "full": {
+              "accuracy": 90.96666666666667,
+              "log_loss": 0.21746280202146528
+            },
+            "first2000": {
+              "accuracy": 82.35,
+              "log_loss": 0.3634234729646379
+            },
+            "last5000": {
+              "accuracy": 92.9,
+              "log_loss": 0.18251364160870726
+            }
+          }
+        ]
+      },
+      "indexed": {
+        "bytes": 31376,
+        "peak_bytes": 31496,
+        "active": 63,
+        "candidate": 128,
+        "dormant": 0,
+        "loop_cpu": [
+          0.129821113,
+          0.12738337100000008,
+          0.12726494099999996
+        ],
+        "construction_cpu": [
+          5.4369999999970275e-06,
+          4.637000000196068e-06,
+          6.093999999956523e-06
+        ],
+        "frozen_prediction_cpu": [
+          0.014658603999999992,
+          0.014587983000000193,
+          0.01471036899999989
+        ],
+        "counters": {
+          "proposals": 89626,
+          "promotions": 502,
+          "utility_removals": 235,
+          "stale_removals": 10,
+          "replacements": 194,
+          "candidate_evictions": 88916,
+          "lookups": 1943903,
+          "maintenance_visits": 264202,
+          "heap_comparisons": 3680067,
+          "heap_repairs": 841309,
+          "opportunities": 0,
+          "gated": 0,
+          "retirements": 0,
+          "reactivations": 0,
+          "forgotten": 0,
+          "dormant_scores": 0
+        },
+        "median_cpu": 0.12738337100000008,
+        "median_frozen_prediction_cpu": 0.014658603999999992,
+        "full_stream_log_loss": 0.22012268049300748,
+        "phases": [
+          {
+            "full": {
+              "accuracy": 90.47666666666667,
+              "log_loss": 0.22272185946063816
+            },
+            "first2000": {
+              "accuracy": 78.45,
+              "log_loss": 0.3585853169334066
+            },
+            "last5000": {
+              "accuracy": 92.10000000000001,
+              "log_loss": 0.2061119236578971
+            }
+          },
+          {
+            "full": {
+              "accuracy": 90.77333333333333,
+              "log_loss": 0.2201833799969191
+            },
+            "first2000": {
+              "accuracy": 82.69999999999999,
+              "log_loss": 0.35281219926615653
+            },
+            "last5000": {
+              "accuracy": 92.92,
+              "log_loss": 0.19771233043428793
+            }
+          },
+          {
+            "full": {
+              "accuracy": 90.96666666666667,
+              "log_loss": 0.21746280202146528
+            },
+            "first2000": {
+              "accuracy": 82.35,
+              "log_loss": 0.3634234729646379
+            },
+            "last5000": {
+              "accuracy": 92.9,
+              "log_loss": 0.18251364160870726
+            }
+          }
+        ]
+      },
+      "bounded": {
+        "bytes": 31496,
+        "peak_bytes": 31496,
+        "active": 64,
+        "candidate": 128,
+        "dormant": 0,
+        "loop_cpu": [
+          0.09777179400000002,
+          0.09686392500000007,
+          0.09651271800000005
+        ],
+        "construction_cpu": [
+          4.659999999989672e-06,
+          5.421000000005449e-06,
+          4.446999999796475e-06
+        ],
+        "frozen_prediction_cpu": [
+          0.014750887000000046,
+          0.014507046000000301,
+          0.014400597999999931
+        ],
+        "counters": {
+          "proposals": 11188,
+          "promotions": 488,
+          "utility_removals": 213,
+          "stale_removals": 9,
+          "replacements": 202,
+          "candidate_evictions": 10497,
+          "lookups": 1503359,
+          "maintenance_visits": 449993,
+          "heap_comparisons": 899248,
+          "heap_repairs": 366206,
+          "opportunities": 11250,
+          "gated": 0,
+          "retirements": 0,
+          "reactivations": 0,
+          "forgotten": 0,
+          "dormant_scores": 0
+        },
+        "median_cpu": 0.09686392500000007,
+        "median_frozen_prediction_cpu": 0.014507046000000301,
+        "full_stream_log_loss": 0.22598355017953156,
+        "phases": [
+          {
+            "full": {
+              "accuracy": 89.34,
+              "log_loss": 0.23556464819663003
+            },
+            "first2000": {
+              "accuracy": 69.69999999999999,
+              "log_loss": 0.46625269260931046
+            },
+            "last5000": {
+              "accuracy": 91.84,
+              "log_loss": 0.20921824935621458
+            }
+          },
+          {
+            "full": {
+              "accuracy": 90.9,
+              "log_loss": 0.2202944405709263
+            },
+            "first2000": {
+              "accuracy": 82.35,
+              "log_loss": 0.37706179451472727
+            },
+            "last5000": {
+              "accuracy": 93.22,
+              "log_loss": 0.19346270438238558
+            }
+          },
+          {
+            "full": {
+              "accuracy": 90.51666666666667,
+              "log_loss": 0.2220915617710383
+            },
+            "first2000": {
+              "accuracy": 81.89999999999999,
+              "log_loss": 0.368933362544309
+            },
+            "last5000": {
+              "accuracy": 92.72,
+              "log_loss": 0.18717818975925923
+            }
+          }
+        ]
+      },
+      "directed": {
+        "bytes": 31496,
+        "peak_bytes": 31496,
+        "active": 64,
+        "candidate": 128,
+        "dormant": 0,
+        "loop_cpu": [
+          0.10991834900000003,
+          0.10968818699999983,
+          0.10459280699999995
+        ],
+        "construction_cpu": [
+          6.543999999997219e-06,
+          4.957000000027634e-06,
+          6.0339999996550375e-06
+        ],
+        "frozen_prediction_cpu": [
+          0.014867135000000031,
+          0.0154739559999999,
+          0.014516608000000097
+        ],
+        "counters": {
+          "proposals": 2730,
+          "promotions": 421,
+          "utility_removals": 204,
+          "stale_removals": 12,
+          "replacements": 141,
+          "candidate_evictions": 2021,
+          "lookups": 1815598,
+          "maintenance_visits": 449937,
+          "heap_comparisons": 539286,
+          "heap_repairs": 289057,
+          "opportunities": 11250,
+          "gated": 8512,
+          "retirements": 0,
+          "reactivations": 0,
+          "forgotten": 0,
+          "dormant_scores": 0
+        },
+        "median_cpu": 0.10968818699999983,
+        "median_frozen_prediction_cpu": 0.014867135000000031,
+        "full_stream_log_loss": 0.21683390811166722,
+        "phases": [
+          {
+            "full": {
+              "accuracy": 89.84333333333333,
+              "log_loss": 0.22739845651408966
+            },
+            "first2000": {
+              "accuracy": 65.0,
+              "log_loss": 0.5346748970763626
+            },
+            "last5000": {
+              "accuracy": 92.94,
+              "log_loss": 0.19534474985822267
+            }
+          },
+          {
+            "full": {
+              "accuracy": 91.22333333333333,
+              "log_loss": 0.21529873002982647
+            },
+            "first2000": {
+              "accuracy": 81.39999999999999,
+              "log_loss": 0.3887727735081927
+            },
+            "last5000": {
+              "accuracy": 94.04,
+              "log_loss": 0.1842032372440481
+            }
+          },
+          {
+            "full": {
+              "accuracy": 91.73333333333333,
+              "log_loss": 0.20780453779108563
+            },
+            "first2000": {
+              "accuracy": 82.85,
+              "log_loss": 0.3642098675627192
+            },
+            "last5000": {
+              "accuracy": 93.56,
+              "log_loss": 0.17402566791719495
+            }
+          }
+        ]
+      },
+      "retained": {
+        "bytes": 41736,
+        "peak_bytes": 41736,
+        "active": 64,
+        "candidate": 128,
+        "dormant": 64,
+        "loop_cpu": [
+          0.10562139400000004,
+          0.10547970600000012,
+          0.10020645500000036
+        ],
+        "construction_cpu": [
+          5.42800000002952e-06,
+          4.608999999877739e-06,
+          5.3610000003700975e-06
+        ],
+        "frozen_prediction_cpu": [
+          0.014411360000000095,
+          0.01434081999999992,
+          0.013854188999999906
+        ],
+        "counters": {
+          "proposals": 2687,
+          "promotions": 384,
+          "utility_removals": 154,
+          "stale_removals": 12,
+          "replacements": 154,
+          "candidate_evictions": 2100,
+          "lookups": 1816158,
+          "maintenance_visits": 449937,
+          "heap_comparisons": 627177,
+          "heap_repairs": 334020,
+          "opportunities": 11250,
+          "gated": 8545,
+          "retirements": 320,
+          "reactivations": 141,
+          "forgotten": 115,
+          "dormant_scores": 39938
+        },
+        "median_cpu": 0.10547970600000012,
+        "median_frozen_prediction_cpu": 0.01434081999999992,
+        "full_stream_log_loss": 0.21286645212408697,
+        "phases": [
+          {
+            "full": {
+              "accuracy": 90.17666666666668,
+              "log_loss": 0.22443321275316838
+            },
+            "first2000": {
+              "accuracy": 65.0,
+              "log_loss": 0.5346748970763626
+            },
+            "last5000": {
+              "accuracy": 93.17999999999999,
+              "log_loss": 0.1914033679068502
+            }
+          },
+          {
+            "full": {
+              "accuracy": 90.89333333333333,
+              "log_loss": 0.21991147791148666
+            },
+            "first2000": {
+              "accuracy": 81.25,
+              "log_loss": 0.3983653176945147
+            },
+            "last5000": {
+              "accuracy": 93.5,
+              "log_loss": 0.18821756157406766
+            }
+          },
+          {
+            "full": {
+              "accuracy": 92.60000000000001,
+              "log_loss": 0.19425466570760588
+            },
+            "first2000": {
+              "accuracy": 86.05000000000001,
+              "log_loss": 0.3120153728825332
+            },
+            "last5000": {
+              "accuracy": 93.7,
+              "log_loss": 0.170353956486806
+            }
+          }
+        ]
+      }
+    }
+  },
+  {
+    "seed": 211,
+    "workload": "gaps",
+    "models": {
+      "fixed1": {
+        "bytes": 392,
+        "peak_bytes": 392,
+        "active": 0,
+        "candidate": 0,
+        "dormant": 0,
+        "loop_cpu": [
+          0.004431869999999893,
+          0.004436980999999562,
+          0.00443878799999986
+        ],
+        "construction_cpu": [
+          2.8100000002417858e-06,
+          2.675000000174066e-06,
+          2.546000000158699e-06
+        ],
+        "frozen_prediction_cpu": [
+          0.002206696000000008,
+          0.002399730999999683,
+          0.0022107089999998664
+        ],
+        "counters": {
+          "proposals": 0,
+          "promotions": 0,
+          "utility_removals": 0,
+          "stale_removals": 0,
+          "replacements": 0,
+          "candidate_evictions": 0,
+          "lookups": 0,
+          "maintenance_visits": 0,
+          "heap_comparisons": 0,
+          "heap_repairs": 0,
+          "opportunities": 0,
+          "gated": 0,
+          "retirements": 0,
+          "reactivations": 0,
+          "forgotten": 0,
+          "dormant_scores": 0
+        },
+        "median_cpu": 0.004436980999999562,
+        "median_frozen_prediction_cpu": 0.0022107089999998664,
+        "full_stream_log_loss": 0.2804651657940626,
+        "phases": [
+          {
+            "full": {
+              "accuracy": 85.07333333333334,
+              "log_loss": 0.27982357288811727
+            },
+            "first2000": {
+              "accuracy": 84.6,
+              "log_loss": 0.291273105579544
+            },
+            "last5000": {
+              "accuracy": 84.94,
+              "log_loss": 0.2883979746899563
+            }
+          },
+          {
+            "full": {
+              "accuracy": 85.25,
+              "log_loss": 0.2814574708232503
+            },
+            "first2000": {
+              "accuracy": 83.89999999999999,
+              "log_loss": 0.35123626811218295
+            },
+            "last5000": {
+              "accuracy": 85.32,
+              "log_loss": 0.27913583333197856
+            }
+          },
+          {
+            "full": {
+              "accuracy": 84.90666666666667,
+              "log_loss": 0.2801144536708203
+            },
+            "first2000": {
+              "accuracy": 84.65,
+              "log_loss": 0.3430588892225041
+            },
+            "last5000": {
+              "accuracy": 85.16,
+              "log_loss": 0.2688094343561526
+            }
+          }
+        ]
+      },
+      "fixed2": {
+        "bytes": 4488,
+        "peak_bytes": 4488,
+        "active": 0,
+        "candidate": 0,
+        "dormant": 0,
+        "loop_cpu": [
+          0.005566020999999921,
+          0.005579840999999419,
+          0.005575333000000349
+        ],
+        "construction_cpu": [
+          2.708000000239963e-06,
+          3.2420000000144e-06,
+          3.256000000284587e-06
+        ],
+        "frozen_prediction_cpu": [
+          0.0028641389999997102,
+          0.0028417710000008256,
+          0.0028085430000004408
+        ],
+        "counters": {
+          "proposals": 0,
+          "promotions": 0,
+          "utility_removals": 0,
+          "stale_removals": 0,
+          "replacements": 0,
+          "candidate_evictions": 0,
+          "lookups": 0,
+          "maintenance_visits": 0,
+          "heap_comparisons": 0,
+          "heap_repairs": 0,
+          "opportunities": 0,
+          "gated": 0,
+          "retirements": 0,
+          "reactivations": 0,
+          "forgotten": 0,
+          "dormant_scores": 0
+        },
+        "median_cpu": 0.005575333000000349,
+        "median_frozen_prediction_cpu": 0.0028417710000008256,
+        "full_stream_log_loss": 0.3100074301840919,
+        "phases": [
+          {
+            "full": {
+              "accuracy": 85.14666666666668,
+              "log_loss": 0.2907444349867174
+            },
+            "first2000": {
+              "accuracy": 85.45,
+              "log_loss": 0.30390996964443334
+            },
+            "last5000": {
+              "accuracy": 84.78,
+              "log_loss": 0.2916195399822509
+            }
+          },
+          {
+            "full": {
+              "accuracy": 85.20666666666666,
+              "log_loss": 0.3280372982527287
+            },
+            "first2000": {
+              "accuracy": 82.75,
+              "log_loss": 0.46319271464336376
+            },
+            "last5000": {
+              "accuracy": 85.11999999999999,
+              "log_loss": 0.29291126112994886
+            }
+          },
+          {
+            "full": {
+              "accuracy": 85.1,
+              "log_loss": 0.31124055731282957
+            },
+            "first2000": {
+              "accuracy": 84.2,
+              "log_loss": 0.3718539243877345
+            },
+            "last5000": {
+              "accuracy": 85.82,
+              "log_loss": 0.2775714663989601
+            }
+          }
+        ]
+      },
+      "fixed3": {
+        "bytes": 70024,
+        "peak_bytes": 70024,
+        "active": 0,
+        "candidate": 0,
+        "dormant": 0,
+        "loop_cpu": [
+          0.006770080000000345,
+          0.0075306549999991645,
+          0.006759079000000057
+        ],
+        "construction_cpu": [
+          1.0517999999848371e-05,
+          1.7181999999671405e-05,
+          8.940999999929033e-06
+        ],
+        "frozen_prediction_cpu": [
+          0.00339644700000008,
+          0.003975299999999571,
+          0.0038504979999993694
+        ],
+        "counters": {
+          "proposals": 0,
+          "promotions": 0,
+          "utility_removals": 0,
+          "stale_removals": 0,
+          "replacements": 0,
+          "candidate_evictions": 0,
+          "lookups": 0,
+          "maintenance_visits": 0,
+          "heap_comparisons": 0,
+          "heap_repairs": 0,
+          "opportunities": 0,
+          "gated": 0,
+          "retirements": 0,
+          "reactivations": 0,
+          "forgotten": 0,
+          "dormant_scores": 0
+        },
+        "median_cpu": 0.006770080000000345,
+        "median_frozen_prediction_cpu": 0.0038504979999993694,
+        "full_stream_log_loss": 0.27326686925818905,
+        "phases": [
+          {
+            "full": {
+              "accuracy": 92.97,
+              "log_loss": 0.23199080077656853
+            },
+            "first2000": {
+              "accuracy": 89.05,
+              "log_loss": 0.2729706652083771
+            },
+            "last5000": {
+              "accuracy": 93.5,
+              "log_loss": 0.22896422262538
+            }
+          },
+          {
+            "full": {
+              "accuracy": 84.91666666666666,
+              "log_loss": 0.336120313149398
+            },
+            "first2000": {
+              "accuracy": 81.6,
+              "log_loss": 0.5473640680475778
+            },
+            "last5000": {
+              "accuracy": 88.84,
+              "log_loss": 0.27641856318959973
+            }
+          },
+          {
+            "full": {
+              "accuracy": 90.89666666666668,
+              "log_loss": 0.25168949384860057
+            },
+            "first2000": {
+              "accuracy": 86.95,
+              "log_loss": 0.2954886671806597
+            },
+            "last5000": {
+              "accuracy": 93.38,
+              "log_loss": 0.22046786511474
+            }
+          }
+        ]
+      },
+      "fixed4": {
+        "bytes": 1118600,
+        "peak_bytes": 1118600,
+        "active": 0,
+        "candidate": 0,
+        "dormant": 0,
+        "loop_cpu": [
+          0.007776609000000434,
+          0.007766611999999284,
+          0.007878011999999934
+        ],
+        "construction_cpu": [
+          0.0006242749999998409,
+          0.00014283800000036706,
+          0.00014617599999944275
+        ],
+        "frozen_prediction_cpu": [
+          0.004307605999999797,
+          0.004326338000000263,
+          0.004359366000000087
+        ],
+        "counters": {
+          "proposals": 0,
+          "promotions": 0,
+          "utility_removals": 0,
+          "stale_removals": 0,
+          "replacements": 0,
+          "candidate_evictions": 0,
+          "lookups": 0,
+          "maintenance_visits": 0,
+          "heap_comparisons": 0,
+          "heap_repairs": 0,
+          "opportunities": 0,
+          "gated": 0,
+          "retirements": 0,
+          "reactivations": 0,
+          "forgotten": 0,
+          "dormant_scores": 0
+        },
+        "median_cpu": 0.007776609000000434,
+        "median_frozen_prediction_cpu": 0.004326338000000263,
+        "full_stream_log_loss": 0.2853453734366866,
+        "phases": [
+          {
+            "full": {
+              "accuracy": 92.81666666666666,
+              "log_loss": 0.23618632690434943
+            },
+            "first2000": {
+              "accuracy": 89.05,
+              "log_loss": 0.27312060868577265
+            },
+            "last5000": {
+              "accuracy": 93.34,
+              "log_loss": 0.23773478717606011
+            }
+          },
+          {
+            "full": {
+              "accuracy": 85.07000000000001,
+              "log_loss": 0.35413441824493164
+            },
+            "first2000": {
+              "accuracy": 81.25,
+              "log_loss": 0.5674394869853412
+            },
+            "last5000": {
+              "accuracy": 88.38000000000001,
+              "log_loss": 0.292239917015993
+            }
+          },
+          {
+            "full": {
+              "accuracy": 89.99666666666667,
+              "log_loss": 0.26571537516077864
+            },
+            "first2000": {
+              "accuracy": 87.55,
+              "log_loss": 0.30776633729710934
+            },
+            "last5000": {
+              "accuracy": 91.58,
+              "log_loss": 0.2370290185181654
+            }
+          }
+        ]
+      },
+      "mixture": {
+        "bytes": 1677832,
+        "peak_bytes": 1677832,
+        "active": 0,
+        "candidate": 0,
+        "dormant": 0,
+        "loop_cpu": [
+          0.013575390000000187,
+          0.014464718000000154,
+          0.013464735999999533
+        ],
+        "construction_cpu": [
+          0.0009150459999998084,
+          0.0009305319999999284,
+          0.0001985100000005957
+        ],
+        "frozen_prediction_cpu": [
+          0.0060319159999999705,
+          0.007500559000000351,
+          0.006200151999999903
+        ],
+        "counters": {
+          "proposals": 0,
+          "promotions": 0,
+          "utility_removals": 0,
+          "stale_removals": 0,
+          "replacements": 0,
+          "candidate_evictions": 0,
+          "lookups": 0,
+          "maintenance_visits": 0,
+          "heap_comparisons": 0,
+          "heap_repairs": 0,
+          "opportunities": 0,
+          "gated": 0,
+          "retirements": 0,
+          "reactivations": 0,
+          "forgotten": 0,
+          "dormant_scores": 0
+        },
+        "median_cpu": 0.013575390000000187,
+        "median_frozen_prediction_cpu": 0.006200151999999903,
+        "full_stream_log_loss": 0.21894514092337228,
+        "phases": [
+          {
+            "full": {
+              "accuracy": 92.82333333333334,
+              "log_loss": 0.20675450012666238
+            },
+            "first2000": {
+              "accuracy": 88.85,
+              "log_loss": 0.2633304993704717
+            },
+            "last5000": {
+              "accuracy": 93.22,
+              "log_loss": 0.19869779069943333
+            }
+          },
+          {
+            "full": {
+              "accuracy": 89.34,
+              "log_loss": 0.2358902861528061
+            },
+            "first2000": {
+              "accuracy": 85.65,
+              "log_loss": 0.340880788102064
+            },
+            "last5000": {
+              "accuracy": 91.06,
+              "log_loss": 0.2143457192370517
+            }
+          },
+          {
+            "full": {
+              "accuracy": 91.58,
+              "log_loss": 0.2141906364906483
+            },
+            "first2000": {
+              "accuracy": 85.65,
+              "log_loss": 0.31373347425238995
+            },
+            "last5000": {
+              "accuracy": 92.9,
+              "log_loss": 0.19149766594604767
+            }
+          }
+        ]
+      },
+      "legacy": {
+        "bytes": 13632,
+        "peak_bytes": 15648,
+        "active": 36,
+        "candidate": 128,
+        "dormant": 0,
+        "loop_cpu": [
+          0.36287463400000064,
+          0.37680496899999927,
+          0.3489268499999998
+        ],
+        "construction_cpu": [
+          3.482999999970815e-06,
+          4.366999999838583e-06,
+          4.323999999833461e-06
+        ],
+        "frozen_prediction_cpu": [
+          0.013424192000000446,
+          0.014244728999999623,
+          0.01452710299999982
+        ],
+        "counters": {
+          "proposals": 89733,
+          "promotions": 491,
+          "utility_removals": 439,
+          "stale_removals": 14,
+          "replacements": 2,
+          "candidate_evictions": 89045,
+          "lookups": 1582391,
+          "maintenance_visits": 15655977,
+          "heap_comparisons": 0,
+          "heap_repairs": 0,
+          "opportunities": 0,
+          "gated": 0,
+          "retirements": 0,
+          "reactivations": 0,
+          "forgotten": 0,
+          "dormant_scores": 0
+        },
+        "median_cpu": 0.36287463400000064,
+        "median_frozen_prediction_cpu": 0.014244728999999623,
+        "full_stream_log_loss": 0.25491598561436013,
+        "phases": [
+          {
+            "full": {
+              "accuracy": 87.5,
+              "log_loss": 0.2573057789511626
+            },
+            "first2000": {
+              "accuracy": 78.25,
+              "log_loss": 0.358087603030831
+            },
+            "last5000": {
+              "accuracy": 87.28,
+              "log_loss": 0.26028381322931543
+            }
+          },
+          {
+            "full": {
+              "accuracy": 87.89333333333333,
+              "log_loss": 0.254375071595312
+            },
+            "first2000": {
+              "accuracy": 83.65,
+              "log_loss": 0.3439289177372503
+            },
+            "last5000": {
+              "accuracy": 88.62,
+              "log_loss": 0.2488020723848701
+            }
+          },
+          {
+            "full": {
+              "accuracy": 87.57666666666667,
+              "log_loss": 0.2530671062966058
+            },
+            "first2000": {
+              "accuracy": 83.65,
+              "log_loss": 0.33772575388146764
+            },
+            "last5000": {
+              "accuracy": 88.28,
+              "log_loss": 0.23894436898815638
+            }
+          }
+        ]
+      },
+      "indexed": {
+        "bytes": 28136,
+        "peak_bytes": 31496,
+        "active": 36,
+        "candidate": 128,
+        "dormant": 0,
+        "loop_cpu": [
+          0.11838627399999968,
+          0.11902918700000065,
+          0.11749694199999983
+        ],
+        "construction_cpu": [
+          5.61600000015261e-06,
+          4.78599999986784e-06,
+          5.63499999994832e-06
+        ],
+        "frozen_prediction_cpu": [
+          0.013570033999999787,
+          0.013612239000000415,
+          0.013549234000000077
+        ],
+        "counters": {
+          "proposals": 89733,
+          "promotions": 491,
+          "utility_removals": 439,
+          "stale_removals": 14,
+          "replacements": 2,
+          "candidate_evictions": 89045,
+          "lookups": 1941977,
+          "maintenance_visits": 243452,
+          "heap_comparisons": 3606099,
+          "heap_repairs": 832745,
+          "opportunities": 0,
+          "gated": 0,
+          "retirements": 0,
+          "reactivations": 0,
+          "forgotten": 0,
+          "dormant_scores": 0
+        },
+        "median_cpu": 0.11838627399999968,
+        "median_frozen_prediction_cpu": 0.013570033999999787,
+        "full_stream_log_loss": 0.25491598561436013,
+        "phases": [
+          {
+            "full": {
+              "accuracy": 87.5,
+              "log_loss": 0.2573057789511626
+            },
+            "first2000": {
+              "accuracy": 78.25,
+              "log_loss": 0.358087603030831
+            },
+            "last5000": {
+              "accuracy": 87.28,
+              "log_loss": 0.26028381322931543
+            }
+          },
+          {
+            "full": {
+              "accuracy": 87.89333333333333,
+              "log_loss": 0.254375071595312
+            },
+            "first2000": {
+              "accuracy": 83.65,
+              "log_loss": 0.3439289177372503
+            },
+            "last5000": {
+              "accuracy": 88.62,
+              "log_loss": 0.2488020723848701
+            }
+          },
+          {
+            "full": {
+              "accuracy": 87.57666666666667,
+              "log_loss": 0.2530671062966058
+            },
+            "first2000": {
+              "accuracy": 83.65,
+              "log_loss": 0.33772575388146764
+            },
+            "last5000": {
+              "accuracy": 88.28,
+              "log_loss": 0.23894436898815638
+            }
+          }
+        ]
+      },
+      "bounded": {
+        "bytes": 29456,
+        "peak_bytes": 31496,
+        "active": 47,
+        "candidate": 128,
+        "dormant": 0,
+        "loop_cpu": [
+          0.09025122099999994,
+          0.0933855819999998,
+          0.08975840000000002
+        ],
+        "construction_cpu": [
+          5.301999999929308e-06,
+          7.853000000501709e-06,
+          5.584000000169453e-06
+        ],
+        "frozen_prediction_cpu": [
+          0.014156379999999302,
+          0.013363825999999968,
+          0.01406080399999965
+        ],
+        "counters": {
+          "proposals": 11203,
+          "promotions": 504,
+          "utility_removals": 436,
+          "stale_removals": 11,
+          "replacements": 10,
+          "candidate_evictions": 10515,
+          "lookups": 1503087,
+          "maintenance_visits": 449993,
+          "heap_comparisons": 867838,
+          "heap_repairs": 355210,
+          "opportunities": 11250,
+          "gated": 0,
+          "retirements": 0,
+          "reactivations": 0,
+          "forgotten": 0,
+          "dormant_scores": 0
+        },
+        "median_cpu": 0.09025122099999994,
+        "median_frozen_prediction_cpu": 0.01406080399999965,
+        "full_stream_log_loss": 0.2599382926456238,
+        "phases": [
+          {
+            "full": {
+              "accuracy": 86.64666666666668,
+              "log_loss": 0.26788711687482647
+            },
+            "first2000": {
+              "accuracy": 70.3,
+              "log_loss": 0.46549531870453603
+            },
+            "last5000": {
+              "accuracy": 87.03999999999999,
+              "log_loss": 0.2581847081918146
+            }
+          },
+          {
+            "full": {
+              "accuracy": 87.66666666666667,
+              "log_loss": 0.25585871687559564
+            },
+            "first2000": {
+              "accuracy": 84.05,
+              "log_loss": 0.33770225480248156
+            },
+            "last5000": {
+              "accuracy": 88.74,
+              "log_loss": 0.24333137897608467
+            }
+          },
+          {
+            "full": {
+              "accuracy": 87.59666666666666,
+              "log_loss": 0.25606904418644916
+            },
+            "first2000": {
+              "accuracy": 83.1,
+              "log_loss": 0.3480607181737185
+            },
+            "last5000": {
+              "accuracy": 88.24,
+              "log_loss": 0.2396302452375863
+            }
+          }
+        ]
+      },
+      "directed": {
+        "bytes": 30056,
+        "peak_bytes": 31496,
+        "active": 52,
+        "candidate": 128,
+        "dormant": 0,
+        "loop_cpu": [
+          0.10042666199999983,
+          0.1058693289999999,
+          0.10050503399999933
+        ],
+        "construction_cpu": [
+          4.125999999882168e-06,
+          4.274000000137335e-06,
+          5.0119999999154174e-06
+        ],
+        "frozen_prediction_cpu": [
+          0.014463177999999743,
+          0.015026697999999783,
+          0.01448014899999972
+        ],
+        "counters": {
+          "proposals": 3459,
+          "promotions": 452,
+          "utility_removals": 380,
+          "stale_removals": 20,
+          "replacements": 0,
+          "candidate_evictions": 2766,
+          "lookups": 1819746,
+          "maintenance_visits": 449937,
+          "heap_comparisons": 562254,
+          "heap_repairs": 290082,
+          "opportunities": 11250,
+          "gated": 7785,
+          "retirements": 0,
+          "reactivations": 0,
+          "forgotten": 0,
+          "dormant_scores": 0
+        },
+        "median_cpu": 0.10050503399999933,
+        "median_frozen_prediction_cpu": 0.01448014899999972,
+        "full_stream_log_loss": 0.25845849962837175,
+        "phases": [
+          {
+            "full": {
+              "accuracy": 86.69,
+              "log_loss": 0.2671801749812891
+            },
+            "first2000": {
+              "accuracy": 66.8,
+              "log_loss": 0.5183702824132197
+            },
+            "last5000": {
+              "accuracy": 87.4,
+              "log_loss": 0.25862206280664735
+            }
+          },
+          {
+            "full": {
+              "accuracy": 87.89,
+              "log_loss": 0.25337086186794533
+            },
+            "first2000": {
+              "accuracy": 83.85000000000001,
+              "log_loss": 0.35029879821733195
+            },
+            "last5000": {
+              "accuracy": 88.2,
+              "log_loss": 0.24605360718188
+            }
+          },
+          {
+            "full": {
+              "accuracy": 87.64333333333333,
+              "log_loss": 0.2548244620358808
+            },
+            "first2000": {
+              "accuracy": 83.35000000000001,
+              "log_loss": 0.345127668940142
+            },
+            "last5000": {
+              "accuracy": 88.36,
+              "log_loss": 0.23655776681548377
+            }
+          }
+        ]
+      },
+      "retained": {
+        "bytes": 40536,
+        "peak_bytes": 41496,
+        "active": 54,
+        "candidate": 128,
+        "dormant": 64,
+        "loop_cpu": [
+          0.1002115830000001,
+          0.10097831099999954,
+          0.10143186599999954
+        ],
+        "construction_cpu": [
+          4.676999999730924e-06,
+          5.24899999998496e-06,
+          6.29200000012986e-06
+        ],
+        "frozen_prediction_cpu": [
+          0.014409644000000554,
+          0.014155340000000294,
+          0.014136083000000355
+        ],
+        "counters": {
+          "proposals": 3448,
+          "promotions": 499,
+          "utility_removals": 424,
+          "stale_removals": 20,
+          "replacements": 1,
+          "candidate_evictions": 2853,
+          "lookups": 1820997,
+          "maintenance_visits": 449937,
+          "heap_comparisons": 659241,
+          "heap_repairs": 329217,
+          "opportunities": 11250,
+          "gated": 7782,
+          "retirements": 445,
+          "reactivations": 216,
+          "forgotten": 165,
+          "dormant_scores": 36863
+        },
+        "median_cpu": 0.10097831099999954,
+        "median_frozen_prediction_cpu": 0.014155340000000294,
+        "full_stream_log_loss": 0.2579777393070762,
+        "phases": [
+          {
+            "full": {
+              "accuracy": 86.69,
+              "log_loss": 0.2668464585679127
+            },
+            "first2000": {
+              "accuracy": 66.8,
+              "log_loss": 0.5183702824132197
+            },
+            "last5000": {
+              "accuracy": 87.3,
+              "log_loss": 0.25784050727588065
+            }
+          },
+          {
+            "full": {
+              "accuracy": 87.87333333333333,
+              "log_loss": 0.2571472412916771
+            },
+            "first2000": {
+              "accuracy": 82.8,
+              "log_loss": 0.3765206370821538
+            },
+            "last5000": {
+              "accuracy": 88.66000000000001,
+              "log_loss": 0.24308305487711723
+            }
+          },
+          {
+            "full": {
+              "accuracy": 87.83999999999999,
+              "log_loss": 0.24993951806163858
+            },
+            "first2000": {
+              "accuracy": 85.95,
+              "log_loss": 0.3047347549643125
+            },
+            "last5000": {
+              "accuracy": 88.22,
+              "log_loss": 0.2390836587171998
+            }
+          }
+        ]
+      }
+    }
+  },
+  {
+    "seed": 211,
+    "workload": "noise",
+    "models": {
+      "fixed1": {
+        "bytes": 392,
+        "peak_bytes": 392,
+        "active": 0,
+        "candidate": 0,
+        "dormant": 0,
+        "loop_cpu": [
+          0.004416430000000027,
+          0.00446790800000052,
+          0.004437171999999379
+        ],
+        "construction_cpu": [
+          2.6439999993854713e-06,
+          2.0759999994623968e-06,
+          2.9050000005526044e-06
+        ],
+        "frozen_prediction_cpu": [
+          0.0022232190000002205,
+          0.002213327999999848,
+          0.0022625519999994737
+        ],
+        "counters": {
+          "proposals": 0,
+          "promotions": 0,
+          "utility_removals": 0,
+          "stale_removals": 0,
+          "replacements": 0,
+          "candidate_evictions": 0,
+          "lookups": 0,
+          "maintenance_visits": 0,
+          "heap_comparisons": 0,
+          "heap_repairs": 0,
+          "opportunities": 0,
+          "gated": 0,
+          "retirements": 0,
+          "reactivations": 0,
+          "forgotten": 0,
+          "dormant_scores": 0
+        },
+        "median_cpu": 0.004437171999999379,
+        "median_frozen_prediction_cpu": 0.0022232190000002205,
+        "full_stream_log_loss": 0.6959523101906565,
+        "phases": [
+          {
+            "full": {
+              "accuracy": 49.95333333333333,
+              "log_loss": 0.6963994521284237
+            },
+            "first2000": {
+              "accuracy": 48.85,
+              "log_loss": 0.7090216504633622
+            },
+            "last5000": {
+              "accuracy": 50.88,
+              "log_loss": 0.6949708521078157
+            }
+          },
+          {
+            "full": {
+              "accuracy": 50.12,
+              "log_loss": 0.6956637519723166
+            },
+            "first2000": {
+              "accuracy": 50.9,
+              "log_loss": 0.6947224334702475
+            },
+            "last5000": {
+              "accuracy": 49.76,
+              "log_loss": 0.6961325140266561
+            }
+          },
+          {
+            "full": {
+              "accuracy": 49.75,
+              "log_loss": 0.6957937264712294
+            },
+            "first2000": {
+              "accuracy": 48.9,
+              "log_loss": 0.695457856160622
+            },
+            "last5000": {
+              "accuracy": 50.260000000000005,
+              "log_loss": 0.6954573436413197
+            }
+          }
+        ]
+      },
+      "fixed2": {
+        "bytes": 4488,
+        "peak_bytes": 4488,
+        "active": 0,
+        "candidate": 0,
+        "dormant": 0,
+        "loop_cpu": [
+          0.005584296000000322,
+          0.005593795999999429,
+          0.005578929000000343
+        ],
+        "construction_cpu": [
+          2.8819999995377543e-06,
+          3.4200000005313314e-06,
+          2.9389999998130634e-06
+        ],
+        "frozen_prediction_cpu": [
+          0.0028204650000001052,
+          0.0028127890000000377,
+          0.002928467999998574
+        ],
+        "counters": {
+          "proposals": 0,
+          "promotions": 0,
+          "utility_removals": 0,
+          "stale_removals": 0,
+          "replacements": 0,
+          "candidate_evictions": 0,
+          "lookups": 0,
+          "maintenance_visits": 0,
+          "heap_comparisons": 0,
+          "heap_repairs": 0,
+          "opportunities": 0,
+          "gated": 0,
+          "retirements": 0,
+          "reactivations": 0,
+          "forgotten": 0,
+          "dormant_scores": 0
+        },
+        "median_cpu": 0.005584296000000322,
+        "median_frozen_prediction_cpu": 0.0028204650000001052,
+        "full_stream_log_loss": 0.7004637719470672,
+        "phases": [
+          {
+            "full": {
+              "accuracy": 49.95,
+              "log_loss": 0.7085903296176153
+            },
+            "first2000": {
+              "accuracy": 49.1,
+              "log_loss": 0.7602406691386184
+            },
+            "last5000": {
+              "accuracy": 49.78,
+              "log_loss": 0.697127503524448
+            }
+          },
+          {
+            "full": {
+              "accuracy": 49.57,
+              "log_loss": 0.6970203963593586
+            },
+            "first2000": {
+              "accuracy": 50.949999999999996,
+              "log_loss": 0.6954068957896106
+            },
+            "last5000": {
+              "accuracy": 50.03999999999999,
+              "log_loss": 0.6951976047998866
+            }
+          },
+          {
+            "full": {
+              "accuracy": 50.526666666666664,
+              "log_loss": 0.6957805898642282
+            },
+            "first2000": {
+              "accuracy": 52.2,
+              "log_loss": 0.6940979653006345
+            },
+            "last5000": {
+              "accuracy": 50.019999999999996,
+              "log_loss": 0.6962403930449514
+            }
+          }
+        ]
+      },
+      "fixed3": {
+        "bytes": 70024,
+        "peak_bytes": 70024,
+        "active": 0,
+        "candidate": 0,
+        "dormant": 0,
+        "loop_cpu": [
+          0.006706292000000502,
+          0.0067475500000000466,
+          0.006784632000000457
+        ],
+        "construction_cpu": [
+          6.905000000223538e-06,
+          3.089500000008627e-05,
+          9.444999999885795e-06
+        ],
+        "frozen_prediction_cpu": [
+          0.0034789939999999575,
+          0.0033930569999993665,
+          0.0034031930000004706
+        ],
+        "counters": {
+          "proposals": 0,
+          "promotions": 0,
+          "utility_removals": 0,
+          "stale_removals": 0,
+          "replacements": 0,
+          "candidate_evictions": 0,
+          "lookups": 0,
+          "maintenance_visits": 0,
+          "heap_comparisons": 0,
+          "heap_repairs": 0,
+          "opportunities": 0,
+          "gated": 0,
+          "retirements": 0,
+          "reactivations": 0,
+          "forgotten": 0,
+          "dormant_scores": 0
+        },
+        "median_cpu": 0.0067475500000000466,
+        "median_frozen_prediction_cpu": 0.0034031930000004706,
+        "full_stream_log_loss": 0.7376928844084422,
+        "phases": [
+          {
+            "full": {
+              "accuracy": 49.71,
+              "log_loss": 0.7597421961803155
+            },
+            "first2000": {
+              "accuracy": 49.1,
+              "log_loss": 0.7770883708691877
+            },
+            "last5000": {
+              "accuracy": 49.46,
+              "log_loss": 0.7452697893936838
+            }
+          },
+          {
+            "full": {
+              "accuracy": 49.843333333333334,
+              "log_loss": 0.734212786492342
+            },
+            "first2000": {
+              "accuracy": 50.64999999999999,
+              "log_loss": 0.7395649093375178
+            },
+            "last5000": {
+              "accuracy": 50.5,
+              "log_loss": 0.7233638112707653
+            }
+          },
+          {
+            "full": {
+              "accuracy": 49.89,
+              "log_loss": 0.719123670552669
+            },
+            "first2000": {
+              "accuracy": 50.949999999999996,
+              "log_loss": 0.7211194811296177
+            },
+            "last5000": {
+              "accuracy": 50.12,
+              "log_loss": 0.7142516902780748
+            }
+          }
+        ]
+      },
+      "fixed4": {
+        "bytes": 1118600,
+        "peak_bytes": 1118600,
+        "active": 0,
+        "candidate": 0,
+        "dormant": 0,
+        "loop_cpu": [
+          0.007931959000000433,
+          0.008023936000000731,
+          0.007831403000000847
+        ],
+        "construction_cpu": [
+          0.0006149980000005328,
+          0.00012795099999962645,
+          0.00012948100000009788
+        ],
+        "frozen_prediction_cpu": [
+          0.004460617999999528,
+          0.004329429000000218,
+          0.00441898500000093
+        ],
+        "counters": {
+          "proposals": 0,
+          "promotions": 0,
+          "utility_removals": 0,
+          "stale_removals": 0,
+          "replacements": 0,
+          "candidate_evictions": 0,
+          "lookups": 0,
+          "maintenance_visits": 0,
+          "heap_comparisons": 0,
+          "heap_repairs": 0,
+          "opportunities": 0,
+          "gated": 0,
+          "retirements": 0,
+          "reactivations": 0,
+          "forgotten": 0,
+          "dormant_scores": 0
+        },
+        "median_cpu": 0.007931959000000433,
+        "median_frozen_prediction_cpu": 0.00441898500000093,
+        "full_stream_log_loss": 0.7697582379782962,
+        "phases": [
+          {
+            "full": {
+              "accuracy": 49.77333333333333,
+              "log_loss": 0.7769824517668296
+            },
+            "first2000": {
+              "accuracy": 49.0,
+              "log_loss": 0.7784309110265243
+            },
+            "last5000": {
+              "accuracy": 49.16,
+              "log_loss": 0.7746147786188694
+            }
+          },
+          {
+            "full": {
+              "accuracy": 50.129999999999995,
+              "log_loss": 0.7662155752265958
+            },
+            "first2000": {
+              "accuracy": 50.6,
+              "log_loss": 0.7615208384849251
+            },
+            "last5000": {
+              "accuracy": 50.82,
+              "log_loss": 0.7629594607188042
+            }
+          },
+          {
+            "full": {
+              "accuracy": 49.8,
+              "log_loss": 0.7660766869414632
+            },
+            "first2000": {
+              "accuracy": 50.5,
+              "log_loss": 0.7620423762202159
+            },
+            "last5000": {
+              "accuracy": 50.32,
+              "log_loss": 0.7658553033247774
+            }
+          }
+        ]
+      },
+      "mixture": {
+        "bytes": 1677832,
+        "peak_bytes": 1677832,
+        "active": 0,
+        "candidate": 0,
+        "dormant": 0,
+        "loop_cpu": [
+          0.013496757999999609,
+          0.013676558000000227,
+          0.013862997000000377
+        ],
+        "construction_cpu": [
+          0.0009224840000001677,
+          0.0009110319999994232,
+          0.00021421799999998825
+        ],
+        "frozen_prediction_cpu": [
+          0.006232125000000366,
+          0.005968790999999918,
+          0.006041205000000716
+        ],
+        "counters": {
+          "proposals": 0,
+          "promotions": 0,
+          "utility_removals": 0,
+          "stale_removals": 0,
+          "replacements": 0,
+          "candidate_evictions": 0,
+          "lookups": 0,
+          "maintenance_visits": 0,
+          "heap_comparisons": 0,
+          "heap_repairs": 0,
+          "opportunities": 0,
+          "gated": 0,
+          "retirements": 0,
+          "reactivations": 0,
+          "forgotten": 0,
+          "dormant_scores": 0
+        },
+        "median_cpu": 0.013676558000000227,
+        "median_frozen_prediction_cpu": 0.006041205000000716,
+        "full_stream_log_loss": 0.6952570520797214,
+        "phases": [
+          {
+            "full": {
+              "accuracy": 49.86333333333333,
+              "log_loss": 0.6952953558398905
+            },
+            "first2000": {
+              "accuracy": 50.0,
+              "log_loss": 0.6978261102553375
+            },
+            "last5000": {
+              "accuracy": 51.5,
+              "log_loss": 0.6939136388185623
+            }
+          },
+          {
+            "full": {
+              "accuracy": 49.473333333333336,
+              "log_loss": 0.695311771750713
+            },
+            "first2000": {
+              "accuracy": 51.0,
+              "log_loss": 0.694220607106468
+            },
+            "last5000": {
+              "accuracy": 49.74,
+              "log_loss": 0.6952250538595016
+            }
+          },
+          {
+            "full": {
+              "accuracy": 50.05333333333334,
+              "log_loss": 0.6951640286485608
+            },
+            "first2000": {
+              "accuracy": 50.7,
+              "log_loss": 0.6945698035378141
+            },
+            "last5000": {
+              "accuracy": 49.88,
+              "log_loss": 0.695276364858061
+            }
+          }
+        ]
+      },
+      "legacy": {
+        "bytes": 12840,
+        "peak_bytes": 14280,
+        "active": 25,
+        "candidate": 128,
+        "dormant": 0,
+        "loop_cpu": [
+          0.33840163200000006,
+          0.3385434010000008,
+          0.3420235429999998
+        ],
+        "construction_cpu": [
+          4.145000000121968e-06,
+          4.506999999875916e-06,
+          3.756999999993127e-06
+        ],
+        "frozen_prediction_cpu": [
+          0.012395810000000118,
+          0.012356912999999636,
+          0.012463414000000839
+        ],
+        "counters": {
+          "proposals": 90000,
+          "promotions": 864,
+          "utility_removals": 839,
+          "stale_removals": 0,
+          "replacements": 0,
+          "candidate_evictions": 88976,
+          "lookups": 1573069,
+          "maintenance_visits": 14177804,
+          "heap_comparisons": 0,
+          "heap_repairs": 0,
+          "opportunities": 0,
+          "gated": 0,
+          "retirements": 0,
+          "reactivations": 0,
+          "forgotten": 0,
+          "dormant_scores": 0
+        },
+        "median_cpu": 0.3385434010000008,
+        "median_frozen_prediction_cpu": 0.012395810000000118,
+        "full_stream_log_loss": 0.6985956469021869,
+        "phases": [
+          {
+            "full": {
+              "accuracy": 50.02333333333333,
+              "log_loss": 0.6982273728790941
+            },
+            "first2000": {
+              "accuracy": 51.0,
+              "log_loss": 0.6981001269035068
+            },
+            "last5000": {
+              "accuracy": 50.480000000000004,
+              "log_loss": 0.6960978918731778
+            }
+          },
+          {
+            "full": {
+              "accuracy": 49.86333333333333,
+              "log_loss": 0.698985793924012
+            },
+            "first2000": {
+              "accuracy": 50.55,
+              "log_loss": 0.7002471422717078
+            },
+            "last5000": {
+              "accuracy": 49.94,
+              "log_loss": 0.699176569174119
+            }
+          },
+          {
+            "full": {
+              "accuracy": 50.00333333333333,
+              "log_loss": 0.698573773903455
+            },
+            "first2000": {
+              "accuracy": 50.7,
+              "log_loss": 0.6975971921368107
+            },
+            "last5000": {
+              "accuracy": 50.12,
+              "log_loss": 0.6983507561400498
+            }
+          }
+        ]
+      },
+      "indexed": {
+        "bytes": 26816,
+        "peak_bytes": 29216,
+        "active": 25,
+        "candidate": 128,
+        "dormant": 0,
+        "loop_cpu": [
+          0.11668940199999955,
+          0.11223383499999962,
+          0.11302974100000007
+        ],
+        "construction_cpu": [
+          5.677999999065264e-06,
+          4.048000000977936e-06,
+          4.767999998378514e-06
+        ],
+        "frozen_prediction_cpu": [
+          0.012481911000000068,
+          0.012403040999998893,
+          0.01242672699999936
+        ],
+        "counters": {
+          "proposals": 90000,
+          "promotions": 864,
+          "utility_removals": 839,
+          "stale_removals": 0,
+          "replacements": 0,
+          "candidate_evictions": 88976,
+          "lookups": 1934491,
+          "maintenance_visits": 220869,
+          "heap_comparisons": 3544589,
+          "heap_repairs": 798623,
+          "opportunities": 0,
+          "gated": 0,
+          "retirements": 0,
+          "reactivations": 0,
+          "forgotten": 0,
+          "dormant_scores": 0
+        },
+        "median_cpu": 0.11302974100000007,
+        "median_frozen_prediction_cpu": 0.01242672699999936,
+        "full_stream_log_loss": 0.6985956469021869,
+        "phases": [
+          {
+            "full": {
+              "accuracy": 50.02333333333333,
+              "log_loss": 0.6982273728790941
+            },
+            "first2000": {
+              "accuracy": 51.0,
+              "log_loss": 0.6981001269035068
+            },
+            "last5000": {
+              "accuracy": 50.480000000000004,
+              "log_loss": 0.6960978918731778
+            }
+          },
+          {
+            "full": {
+              "accuracy": 49.86333333333333,
+              "log_loss": 0.698985793924012
+            },
+            "first2000": {
+              "accuracy": 50.55,
+              "log_loss": 0.7002471422717078
+            },
+            "last5000": {
+              "accuracy": 49.94,
+              "log_loss": 0.699176569174119
+            }
+          },
+          {
+            "full": {
+              "accuracy": 50.00333333333333,
+              "log_loss": 0.698573773903455
+            },
+            "first2000": {
+              "accuracy": 50.7,
+              "log_loss": 0.6975971921368107
+            },
+            "last5000": {
+              "accuracy": 50.12,
+              "log_loss": 0.6983507561400498
+            }
+          }
+        ]
+      },
+      "bounded": {
+        "bytes": 26456,
+        "peak_bytes": 29456,
+        "active": 22,
+        "candidate": 128,
+        "dormant": 0,
+        "loop_cpu": [
+          0.0838689429999997,
+          0.08347459400000012,
+          0.08444479500000135
+        ],
+        "construction_cpu": [
+          4.062000000359944e-06,
+          5.064999999859765e-06,
+          4.829999999955703e-06
+        ],
+        "frozen_prediction_cpu": [
+          0.012027214999999813,
+          0.011965637000001195,
+          0.012092747000000514
+        ],
+        "counters": {
+          "proposals": 11250,
+          "promotions": 825,
+          "utility_removals": 803,
+          "stale_removals": 0,
+          "replacements": 0,
+          "candidate_evictions": 10276,
+          "lookups": 1502537,
+          "maintenance_visits": 449993,
+          "heap_comparisons": 830214,
+          "heap_repairs": 309478,
+          "opportunities": 11250,
+          "gated": 0,
+          "retirements": 0,
+          "reactivations": 0,
+          "forgotten": 0,
+          "dormant_scores": 0
+        },
+        "median_cpu": 0.0838689429999997,
+        "median_frozen_prediction_cpu": 0.012027214999999813,
+        "full_stream_log_loss": 0.6982959456152305,
+        "phases": [
+          {
+            "full": {
+              "accuracy": 49.75666666666667,
+              "log_loss": 0.6990775956476699
+            },
+            "first2000": {
+              "accuracy": 50.74999999999999,
+              "log_loss": 0.6980452530228316
+            },
+            "last5000": {
+              "accuracy": 49.74,
+              "log_loss": 0.697879509036947
+            }
+          },
+          {
+            "full": {
+              "accuracy": 49.81,
+              "log_loss": 0.6978808683293488
+            },
+            "first2000": {
+              "accuracy": 52.05,
+              "log_loss": 0.6951650169708462
+            },
+            "last5000": {
+              "accuracy": 50.0,
+              "log_loss": 0.6976077291770713
+            }
+          },
+          {
+            "full": {
+              "accuracy": 50.03999999999999,
+              "log_loss": 0.6979293728686726
+            },
+            "first2000": {
+              "accuracy": 50.74999999999999,
+              "log_loss": 0.696670917281442
+            },
+            "last5000": {
+              "accuracy": 49.559999999999995,
+              "log_loss": 0.6986413885769936
+            }
+          }
+        ]
+      },
+      "directed": {
+        "bytes": 27656,
+        "peak_bytes": 29336,
+        "active": 32,
+        "candidate": 128,
+        "dormant": 0,
+        "loop_cpu": [
+          0.09679812799999965,
+          0.09661622699999928,
+          0.09684953699999888
+        ],
+        "construction_cpu": [
+          5.01800000041186e-06,
+          4.259999999867148e-06,
+          5.100000000979321e-06
+        ],
+        "frozen_prediction_cpu": [
+          0.012434673000000451,
+          0.012469869000000244,
+          0.012489038999998314
+        ],
+        "counters": {
+          "proposals": 11195,
+          "promotions": 838,
+          "utility_removals": 806,
+          "stale_removals": 0,
+          "replacements": 0,
+          "candidate_evictions": 10207,
+          "lookups": 1862270,
+          "maintenance_visits": 449937,
+          "heap_comparisons": 822588,
+          "heap_repairs": 308173,
+          "opportunities": 11250,
+          "gated": 55,
+          "retirements": 0,
+          "reactivations": 0,
+          "forgotten": 0,
+          "dormant_scores": 0
+        },
+        "median_cpu": 0.09679812799999965,
+        "median_frozen_prediction_cpu": 0.012469869000000244,
+        "full_stream_log_loss": 0.6985783175084241,
+        "phases": [
+          {
+            "full": {
+              "accuracy": 49.89333333333333,
+              "log_loss": 0.6986352276829385
+            },
+            "first2000": {
+              "accuracy": 50.64999999999999,
+              "log_loss": 0.6977396708212186
+            },
+            "last5000": {
+              "accuracy": 49.9,
+              "log_loss": 0.6984119434020247
+            }
+          },
+          {
+            "full": {
+              "accuracy": 49.75666666666667,
+              "log_loss": 0.6980366085616501
+            },
+            "first2000": {
+              "accuracy": 51.65,
+              "log_loss": 0.6968126344865819
+            },
+            "last5000": {
+              "accuracy": 49.96,
+              "log_loss": 0.6985206371856664
+            }
+          },
+          {
+            "full": {
+              "accuracy": 50.02333333333333,
+              "log_loss": 0.6990631162806841
+            },
+            "first2000": {
+              "accuracy": 50.05,
+              "log_loss": 0.6975067289175645
+            },
+            "last5000": {
+              "accuracy": 49.6,
+              "log_loss": 0.69988904272059
+            }
+          }
+        ]
+      },
+      "retained": {
+        "bytes": 38976,
+        "peak_bytes": 40896,
+        "active": 41,
+        "candidate": 128,
+        "dormant": 64,
+        "loop_cpu": [
+          0.0962215629999994,
+          0.0951306719999998,
+          0.09606437500000098
+        ],
+        "construction_cpu": [
+          5.276999999637155e-06,
+          4.799999999249849e-06,
+          5.827000000735438e-06
+        ],
+        "frozen_prediction_cpu": [
+          0.012499031999999133,
+          0.012372835999999054,
+          0.01240183699999875
+        ],
+        "counters": {
+          "proposals": 11195,
+          "promotions": 1026,
+          "utility_removals": 985,
+          "stale_removals": 0,
+          "replacements": 0,
+          "candidate_evictions": 10703,
+          "lookups": 1866380,
+          "maintenance_visits": 449937,
+          "heap_comparisons": 954185,
+          "heap_repairs": 381341,
+          "opportunities": 11250,
+          "gated": 55,
+          "retirements": 985,
+          "reactivations": 702,
+          "forgotten": 219,
+          "dormant_scores": 85065
+        },
+        "median_cpu": 0.09606437500000098,
+        "median_frozen_prediction_cpu": 0.01240183699999875,
+        "full_stream_log_loss": 0.6974028282628075,
+        "phases": [
+          {
+            "full": {
+              "accuracy": 50.17333333333334,
+              "log_loss": 0.697143029756129
+            },
+            "first2000": {
+              "accuracy": 50.64999999999999,
+              "log_loss": 0.6977396708212186
+            },
+            "last5000": {
+              "accuracy": 50.080000000000005,
+              "log_loss": 0.6958669236630278
+            }
+          },
+          {
+            "full": {
+              "accuracy": 49.196666666666665,
+              "log_loss": 0.6981206371449163
+            },
+            "first2000": {
+              "accuracy": 51.15,
+              "log_loss": 0.6969406018534198
+            },
+            "last5000": {
+              "accuracy": 49.34,
+              "log_loss": 0.6981471798635407
+            }
+          },
+          {
+            "full": {
+              "accuracy": 50.096666666666664,
+              "log_loss": 0.6969448178873774
+            },
+            "first2000": {
+              "accuracy": 51.65,
+              "log_loss": 0.6942707028915233
+            },
+            "last5000": {
+              "accuracy": 49.44,
+              "log_loss": 0.6984115676609914
+            }
+          }
+        ]
+      }
+    }
+  }
+]

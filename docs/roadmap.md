@@ -1,10 +1,13 @@
 # Experiment status and next work
 
 The current focus is **formation and maintenance of useful predictive paths**.
-The [first structural experiment](../results/2026-12-07-paths/README.md) is complete:
-maintenance improves adaptation over growth without removal, but the primary
-accuracy/memory criterion fails and candidate search is expensive. The
-[mechanism guide](path-learning.md) explains the concrete C++ rules and prior art.
+The [second structural experiment](../results/2026-12-08-paths2/README.md) is complete:
+indexed queues preserve decisions and cut CPU by 64–69%; bounded recruitment,
+directed growth and dormant retention have been tested against fixed-context and
+conditional context-mixture controls. Retention helps returning rules but can
+harm intervening ones; error alone does not suppress wasted search on noise.
+The overall efficiency criterion still fails. The
+[mechanism guide](path-learning-v2.md) explains the concrete C++ rules and prior art.
 Originality and overall efficiency remain unestablished.
 
 The first local 35-word speech experiment is complete. Its
@@ -27,6 +30,10 @@ Electrical optimization is an optional later study; power hooks remain in the co
 | Symbolic online structural learning | Implemented and evaluated | Explicit suffix relationships, decayed outcome counts, prospective utility, bounded recruitment, removal and replacement; three fresh streams |
 | Maintenance benefit | Passed within the symbolic workload | Adaptive beats grow-only in both post-change late windows for every seed |
 | Overall structural efficiency | Failed | 77.65% smaller payload than selected fixed context model, but accuracy criterion fails in five of nine comparisons and measured CPU time increases |
+| Indexed maintenance | Passed v2 implementation gate | 2.80–3.25× faster than original with exact study probabilities and final exported records; additional heap memory charged |
+| Bounded and directed recruitment | Implemented; directed gate failed | Fewer proposals on structured data, but only 0.48–0.50% reduction on noise; error-probe work also costs CPU |
+| Dormant evidence | Implemented; full retention gate failed | Early recovery of returning rules improves, but changed-rule harm and one inconclusive restoration comparison remain |
+| Overall structural efficiency v2 | Failed | 97.51–97.61% smaller payload than selected mixture; 5.92–8.15× CPU and accuracy bounds fail |
 | Online speech adaptation | Deferred | The symbolic mechanism does not yet learn acoustic representations or adapt the working speech recognizer |
 
 The [path experiment plan](../experiments/paths/PLAN.md) defines structural-study
@@ -37,11 +44,16 @@ models. Do not use held-out scores to choose the architecture or thresholds.
 
 ## Follow-on experiments
 
-- Reduce candidate-search work and churn, distinguish stored evidence from active
-  structure, and compare against strong variable-memory/context-tree baselines.
-  Preserve the failed first efficiency result; changed mechanisms need new frozen
-  choices and fresh streams. Test broader dependencies and representations before
-  transferring the mechanism to speech or action-dependent rewards.
+- Test shared relationships that can skip irrelevant context, using demonstrated
+  future predictive improvement to decide whether exploration earns its cost.
+  Version 2 shows that high error alone is inadequate and exact suffixes waste
+  capacity on irrelevant tokens. Compare against complete published skip/context-tree
+  and bounded-memory methods, not just our conditional-mixture control.
+- Test when retained evidence should be trusted, explicitly guarding against the
+  intervening-rule harm found in version 2. Preserve both failed efficiency results;
+  changed mechanisms require new frozen choices and unopened streams. Startup,
+  change and restoration all belong in the gate before transfer to speech or
+  action-dependent rewards.
 - Test noise augmentation and threshold-aware training using fresh validation
   decisions and a new held-out evaluation. Charge extra training costs and compare
   against the same dense weights. The published test set has already been inspected.

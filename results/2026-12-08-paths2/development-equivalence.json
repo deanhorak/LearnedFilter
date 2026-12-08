@@ -1,0 +1,17 @@
+[
+  {
+    "workload": "switch",
+    "predictions_identical": true,
+    "all_exported_records_identical": true
+  },
+  {
+    "workload": "gaps",
+    "predictions_identical": true,
+    "all_exported_records_identical": true
+  },
+  {
+    "workload": "noise",
+    "predictions_identical": true,
+    "all_exported_records_identical": true
+  }
+]

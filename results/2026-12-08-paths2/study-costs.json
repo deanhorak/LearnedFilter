@@ -1,0 +1,12 @@
+{
+  "streams": 15,
+  "unique_examples": 1350000,
+  "models_per_stream": 10,
+  "timing_repeats": 3,
+  "training_updates": 40500000,
+  "frozen_prediction_replays": 40500000,
+  "loop_cpu_seconds_sum": 36.94451737800002,
+  "construction_cpu_seconds_sum": 0.04366819399999292,
+  "frozen_prediction_cpu_seconds_sum": 4.030277404999996,
+  "excluded": "Initial development attempt (8.1 million additional training updates and frozen predictions), generation, serialization, analysis, tests and compilation. This is measured model work, not total project CPU or wall time."
+}

@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-08",
+  "processing": "Local machine only; commit uses [skip ci]",
+  "python": {
+    "command": "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 LEARNEDFILTER_NATIVE_BIN=$PWD/build/release/learnedfilter .venv/bin/python -m pytest -q tests experiments/paths2/test_analysis.py",
+    "passed": 75
+  },
+  "ctest": {
+    "passed": [
+      "build/release: native_correctness",
+      "build/paths: paths_correctness",
+      "build/paths2: paths2_correctness",
+      "build/paths2-sanitize: paths2_correctness"
+    ],
+    "sanitizers": "AddressSanitizer and UndefinedBehaviorSanitizer; ASAN_OPTIONS=detect_leaks=0"
+  },
+  "sanitized_runner": {
+    "seed": 17,
+    "phase_trials": 1000,
+    "workloads": [
+      "switch",
+      "gaps",
+      "noise"
+    ],
+    "models": 10,
+    "repeats": 3,
+    "passed": true,
+    "directory": "runs/paths2-sanitizer-runner"
+  },
+  "independent_mixture_audit": {
+    "probabilities": 1350000,
+    "max_absolute_error": 0.0,
+    "structure_accounting_and_budgets_pass": true
+  },
+  "study_replay": {
+    "legacy_indexed_exact_predictions_and_exported_records": true,
+    "all_model_repeats_exact_predictions_and_exported_records": true,
+    "study_streams": 15
+  },
+  "integrity": {
+    "all_frozen_source_and_executable_hashes_match": true,
+    "development_and_validation_summary_hashes_match": true,
+    "previous_study_checksum_manifests_pass": true,
+    "compression_roundtrip_pass": true
+  },
+  "lint": "ruff check experiments/paths2 and ruff format --check experiments/paths2 passed",
+  "visual_inspection": "learning.png and costs.png inspected; readable labels and correct scales",
+  "limitations": [
+    "Leak detector disabled",
+    "Exported path records are not complete checkpoints",
+    "Timings are local and instrumented",
+    "Bootstrap bounds are descriptive, not simultaneous guarantees"
+  ]
+}

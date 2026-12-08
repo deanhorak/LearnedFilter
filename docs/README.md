@@ -4,11 +4,14 @@ LearnedFilter now studies the formation and maintenance of useful predictive
 paths. Its earlier speech recognizer remains a working conventional baseline.
 You do not need to have read the white paper to follow either experiment.
 
-Start with [Learning which paths deserve to exist](path-learning.md) for the
-current mechanism: event relationships, outcome reinforcement, candidate
-recruitment, removal, budgets and prior art. The
-[completed structural experiment](../results/2026-12-07-paths/README.md) reports
-both the maintenance benefit and the failed overall efficiency criterion.
+Start with [Useful paths with bounded work and retained evidence](path-learning-v2.md)
+for the current mechanism: indexed maintenance, directed recruitment, dormant
+relationships and a stronger context-mixture comparison. The
+[second structural experiment](../results/2026-12-08-paths2/README.md) reports an
+exact-prediction implementation speedup, a limited retention benefit and the
+failed overall efficiency criterion. The
+[first mechanism guide](path-learning.md) explains the underlying count and
+utility rules; its [original results](../results/2026-12-07-paths/README.md) remain fixed.
 The remaining guides below primarily document the speech baseline.
 
 ## Start here
@@ -30,6 +33,8 @@ when integrating the C++ library.
 
 | Document | Purpose |
 | --- | --- |
+| [Useful-path v2 report](../results/2026-12-08-paths2/README.md) | Indexed speedup, directed growth, retention, irrelevant context, noise and complete fresh-stream evidence |
+| [Useful-path v2 plan](../experiments/paths2/PLAN.md) | Prespecified interventions and gates, including the documented development optimization |
 | [Useful-path experiment report](../results/2026-12-07-paths/README.md) | Structural learning, memory and CPU costs, ablations and all synthetic predictions |
 | [Useful-path plan](../experiments/paths/PLAN.md) | Mechanism and decision rules recorded before development scores |
 | [Speech experiment report](../results/2026-12-06-local/README.md) | Measured results, limitations, models and per-clip predictions |

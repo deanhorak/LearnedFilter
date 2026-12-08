@@ -1,0 +1,64 @@
+{
+  "frozen_at_utc": "2026-12-08T14:27:39.135457+00:00",
+  "references": {
+    "switch": "mixture",
+    "gaps": "mixture",
+    "noise": "mixture"
+  },
+  "source_sha256": {
+    "native/include/learnedfilter/paths.hpp": "10025a05d7e9aa78fe045bb6543a0f8785469c6d6456e12181f46cf9f2502e92",
+    "native/src/paths.cpp": "6791fcd5f70f35262aee2bf03495c168e0738df71e24521710b100ddc261d346",
+    "native/include/learnedfilter/paths2.hpp": "9eae9b1490cfa62f8d58a9e780a6e5d53bc2c76b96e5da61d72186723353ce42",
+    "native/src/paths2.cpp": "56a022cfe92306798ce27e801ff152224e8be5891a4fa04e45f989a4a176e049",
+    "native/tests/test_paths2.cpp": "ce9304fe6c0af5252efae5744de6dcc169deec22d734abbff165c7bee9886a96",
+    "experiments/paths2/CMakeLists.txt": "3bfc137754ffd0ebb759592d05696afdb62d1a1473b61ebf904d349187fbead5",
+    "experiments/paths2/experiment.cpp": "4f89a1a05c312db801d7e893a7ecf663e509e59ad9274ad00d06c736b14d9efe",
+    "experiments/paths2/PLAN.md": "bae1a889ae75cba44c80a904e9acc62fff6c43a7223dffc77502bd6cc3301f4f",
+    "experiments/paths2/analyze.py": "965040760fd132e825e164154f7b4fb5adcf35d3783516185f21b4ebfc5928f9",
+    "experiments/paths2/test_analysis.py": "4404c1548a87d4283597c731b53ec9e3e351fcd065acdb320a311c61c9d0a9d4"
+  },
+  "binary": "build/paths2/paths2_experiment",
+  "binary_sha256": "84bb3739f486140ffb9471e0ef406355047061aa07054667debd151195ee5339",
+  "validation_sha256": "b5e0497dbaa9c9bbfedac3aa1bc8b4432f1b2defa27fc9924f0454ba32b50757",
+  "development_sha256": "3f2b7b1dad7f4f69692126637e8cdbc627bf7981b18e4c3937fdb91c8447cfb6",
+  "evaluation_seeds": [
+    307,
+    401,
+    503
+  ],
+  "workloads": [
+    "switch",
+    "gaps",
+    "noise"
+  ],
+  "base_commit": "e1e3fafb5b4c723bdf73bb6ec648a7bd3df55554",
+  "compiler": "c++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0",
+  "platform": "Linux-6.8.0-147-generic-x86_64-with-glibc2.39",
+  "numpy": "1.26.4",
+  "cpu": "Intel(R) Xeon(R) CPU E5-2695 v2 @ 2.40GHz",
+  "parameters": {
+    "active": 64,
+    "candidate": 128,
+    "dormant": 64,
+    "admission_period": 8,
+    "exploration_period": 64,
+    "error_threshold": 0.12,
+    "probe_min_visits": 32,
+    "error_rate": 0.05,
+    "reactivation_visits": 8,
+    "dormant_trials": 65536,
+    "decay": 0.99,
+    "prior": 2,
+    "utility_rate": 0.05,
+    "rent": 0.02,
+    "candidate_min_visits": 24,
+    "stale_trials": 4096,
+    "depth": 4,
+    "alphabet": 16,
+    "mixture_switch": 0.001,
+    "mixture_prior": 1,
+    "timing_repeats": 3,
+    "bootstrap_draws": 10000,
+    "bootstrap_seed": 20261208
+  }
+}

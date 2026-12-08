@@ -11,11 +11,23 @@ contexts and bounded candidate storage. It has no neural layers or backpropagati
 Biological efficiency motivates the project; minimizing this PC's electrical
 consumption is not its goal.
 
-**New to this work?** Start with the [path-learning guide](docs/path-learning.md)
+**New to this work?** Start with the [current path-learning guide](docs/path-learning-v2.md)
 and [documentation index](docs/README.md). They explain the mechanism, its prior
 art, and what the experiments do and do not establish.
 
-**Useful-path experiment complete.** On fresh synthetic streams, maintenance
+**Second useful-path experiment complete.** Indexed queues made the original
+learner **2.80–3.25× faster with identical predictions**. Bounded recruitment,
+error-directed growth and dormant-path retention are implemented and evaluated
+locally. Retention improves early recovery of a returning rule by **3.75–4.20
+percentage points** on the original symbolic workload, but sometimes harms
+adaptation to the intervening rule. Error-directed growth does not suppress
+wasted proposals on random labels. The overall efficiency criterion **failed**:
+the primary learner uses about **97.5% less payload** than the validation-selected
+context-mixture reference, but takes **5.92–8.15× its loop CPU time** and fails the
+accuracy-preservation requirement. See the
+[complete report and evidence](results/2026-12-08-paths2/README.md).
+
+**First useful-path experiment.** On fresh synthetic streams, maintenance
 improved late accuracy over a grow-only control by **5.80–7.18 percentage points
 after a rule change** and **0.82–2.88 points after restoration**. Peak learning-state
 payload was **77.65% smaller** than the validation-selected fixed-context model.
@@ -28,13 +40,14 @@ See the [complete report, predictions and event logs](results/2026-12-07-paths/R
 Build and run the standalone structural learner locally, without BLAS or a GPU:
 
 ```bash
-cmake -S experiments/paths -B build/paths -DCMAKE_BUILD_TYPE=Release
-cmake --build build/paths --parallel
-ctest --test-dir build/paths --output-on-failure
-build/paths/learnedfilter_paths_experiment --seed 11 --out runs/paths-demo
+cmake -S experiments/paths2 -B build/paths2 -DCMAKE_BUILD_TYPE=Release
+cmake --build build/paths2 --parallel
+ctest --test-dir build/paths2 --output-on-failure
+build/paths2/paths2_experiment --seed 17 --phase-trials 1000 --out runs/paths2-demo
 ```
 
-The [reproduction guide](docs/path-learning.md#build-and-reproduce-locally) includes
+The Linux runner uses CPU affinity and thread CPU clocks. The
+[reproduction guide](docs/path-learning-v2.md#build-and-reproduce-locally) includes
 validation, freezing, fresh-stream evaluation and analysis. This controlled
 symbolic experiment does not yet learn an acoustic representation or improve
 speech recognition. All experimental processing is local.
